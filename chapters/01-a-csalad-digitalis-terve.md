@@ -1,6 +1,6 @@
 ---
 chapter-title: "A család digitális terve"
-summary: "Hat kérdés, amivel egy család eldönti, milyen eszközt és milyen beállítást kapjon a gyerek — és miért nem elég a szülői felügyelet."
+summary: "Hat kérdés, amelyekkel egy család eldöntheti, milyen eszközt és beállítást kapjon a gyerek – és miért nem elég önmagában a szülői felügyelet."
 chapter: 1
 part: "I"
 audience: [szulo, pedagogus, serdulo-15-18]
@@ -28,236 +28,257 @@ reviewer: "[TODO]"
 
 # A család digitális terve
 
-Egy tizenegy éves azt kéri a szüleitől, hogy kapjon saját telefont. Az osztálytársai este
-tíz óra után is játékokban beszélgetnek. A szülő nem tudja, mit mondjon. Nem akarja
-kizárni a gyereket a társaságból, azt sem akarja, hogy idegenek írjanak neki.
+Egy tizenegy éves gyerek saját telefont kér a szüleitől. Az osztálytársai este tíz után
+is a játékok chatjén beszélgetnek. A szülő tanácstalan: nem akarja kizárni a gyereket a
+társaságból, de azt sem szeretné, hogy idegenek írogassanak neki.
 
-Helyes válasz nincs erre. Van viszont módszer, és a könyv ezzel kezdődik.
+Erre nincs egyetlen jó válasz. Módszer viszont van – ezzel kezdődik ez a könyv.
 
-## Honnan ismered?
+## Előbb a kérdés, aztán a beállítás
 
-Az internetes biztonságról szóló tanácsok általában egy alkalmazásnál kezdődnek: ezt
-kapcsold ki, azt tiltsd le. Aztán három hónap múlva jön egy újabb app, amin mindez nincs
-ott.
+Az internetes biztonságról szóló tanácsok legtöbbször egy alkalmazásnál indulnak: ezt
+kapcsold ki, azt tiltsd le. Aztán három hónap múlva megjelenik egy új felület, és
+kezdhetjük elölről.
 
-A másik kiindulás az, amit a könyv végig követ. Előbb döntsd el, **mit** védesz meg és
-**ki ellen**, azután válassz eszközt. Ez nem csak a fiókokra tartozik. Családi szinten is
-működik, és nem vesz el több időt, mint egy vacsora.
+Mi másfelől közelítjük meg a kérdést. Előbb döntsd el, **mit** akarsz megvédeni és
+**kitől vagy mitől**, és csak utána válassz eszközt. Ez nem csak jelszavaknál és
+fiókoknál működik. Családi szinten is beválik, és megvan egy közös vacsora alatt.
 
-> **Figyelem:** Nem lehet mindent és mindig védeni. Aki ilyet ígér, az vagy nem érti a
-> témát, vagy valamit el akar adni.
+> **Figyelem:** Nem lehet mindenkit minden helyzetben megvédeni. Aki ilyet ígér, az vagy
+> nem ért hozzá, vagy el akar adni valamit.
 
 ## Hat kérdés
 
-A kérdés-sor a biztonsági tervezésből jön,[^1] de egy családban is ugyanúgy használható.
+Ez a hat kérdés az informatikai biztonsági tervezésből (*threat modeling*) származik,[^1]
+de egy családban ugyanúgy használható.
 
-![Ábra: hat kérdés egy családi tervhez — mit védünk, ki ellen, milyen súlyos a kár, mennyire valószínű, mennyit ér meg, kik a szövetségesek](figures/01-csaladi-terv.svg)
+![Ábra: hat kérdés egy családi tervhez – mit védünk, kitől, mekkora a kár, mennyire valószínű, mennyit ér meg, kik a szövetségesek](figures/01-csaladi-terv.svg)
 
-Végy egy valódi helyzetet, és válaszold meg rá a hat kérdést.
+Válassz egy konkrét helyzetet, és menj végig rajtuk:
 
 | Kérdés | Példa egy tizenegy évesnél |
 |---|---|
-| Mit védünk? | A gyereket és a napját: hogy aludjon éjjel, ne adjon ki pénzt, és ne beszélgetjen idegennel. |
-| Ki ellen? | A játékon belüli chat, az ismeretlen játékos, a beépített bolt, a reklámipar, és maga a játék, amelyik visszaszoktat. |
-| Milyen súlyos, ha nem sikerül? | Nagyon változó: párszáz forint egy felesleges játékbeli cuccra, de az is lehet, hogy hónapokig ír valaki, akit nem ismer. |
-| Mennyire valószínű? | Chaten keresztül keresik meg. Ezt nem kell találgatni: kérdezd meg a gyereket és az osztálytársait. |
-| Mennyit ér meg? | Egy estét, hogy végigpróbáld a játékot, és beállítsd, amit lehet. |
-| Kik a szövetségesek? | A többi szülő az osztályban, az osztályfőnök, a gyerek nagytestvére, aki már tudja, hol a hurok. |
+| Mit védünk? | A gyerek nyugalmát, magánéletét és alvását: este pihenjen, ne költsön el pénzt feleslegesen, és ne beszélgessen idegenekkel. |
+| Kitől vagy mitől? | Ismeretlen játékosoktól a chaten, a játékon belüli bolttól, az adatgyűjtő reklámcégektől, és magának a játéknak a felépítésétől, amely minél tovább bent akarja tartani. |
+| Mekkora a kár, ha baj történik? | A pár száz forintos, felesleges játékbeli vásárlástól egészen addig, hogy valaki hónapokig épít ki bizalmat a gyerekkel rossz szándékkal. |
+| Mennyire valószínű? | Bizonyos játékokban gyakoriak az idegenek üzenetei. Nem kell találgatni: kérdezd meg a gyereket és a barátait, mi szokott történni. |
+| Mennyit ér meg? | Annyit mindenképp, hogy egy este leülj, kipróbáld a játékot, és átnézd a beállításait. |
+| Kik a szövetségesek? | A párod, a nagyszülők, a többi szülő az osztályból, az osztályfőnök, vagy egy idősebb testvér, aki már ismeri a játékot. |
 
-Ez a lista nem arra való, hogy megválaszoljuk egyszer, aztán fiókba tesszük. Ami jó egy
-hatévesnál, tízévesen már semmit nem ér, tizenöt évesen pedig árt.
+Ezt a hat kérdést nem elég egyszer megválaszolni, aztán eltenni a fiókba. Ami működik egy
+hatévesnél, az tízévesen már kevés, tizenöt évesen pedig inkább árt. Érdemes időről időre
+újra elővenni – már csak azért is, mert közben kialakul a bizalom, és a gyerek hamarabb
+szól, ha valami furcsával találkozik.
 
 ## Mire jó a szülői felügyelet, és mire nem
 
-A beállításokat nem egy helyen kell keresni. Három szint van.[^1]
+A szülői felügyelet nem egyetlen kapcsoló. Három szinten működik:[^1]
 
-**A router szintje.** Otthon, a hálózaton szűrsz. Blokkolhatsz kategóriákat — felnőttoldalakat,
-szerencsejátékot — és leállíthatsz reklámokat. Két határa van. Az első, hogy a
-mobilnetre nem megy, mert az nem a te hálózatod. A második, hogy a modern eszközök
-véletlenszerű címet használnak, így alig követhető, melyik készülék melyik. A routeres
-szűrés gyakran havi díjas előfizetés.
+**A router szintje.** Itt az otthoni hálózaton szűrsz. Letilthatsz bizonyos
+kategóriákat – például felnőttoldalakat vagy szerencsejátékot –, és blokkolhatsz
+reklámokat. Két komoly korlátja van. Egyrészt a mobilnetre nem hat, mert ott már nem a te
+hálózatodon van a telefon. Másrészt a modern készülékek véletlenszerű hálózati címet
+(MAC-címet) használnak, ezért a router sokszor nem tudja megkülönböztetni, melyik eszköz
+kié. Ráadásul sok router ezt csak havi díjas előfizetéssel adja.
 
-**Az eszköz szintje.** iPhone, Android, Windows, konzol beépített családvédelme. Itt
-állítható az időkorlát, az alkalmazásbolt, a vásárlás tiltása, a képernyőidő, és hogy ki
-hívhatja. Ide tartozik a tartózkodási hely követése is.
+**Az eszköz szintje.** Az iPhone, az Android, a Windows és a játékkonzolok beépített
+családi beállításai. Itt szabályozhatod a képernyőidőt, az alkalmazásboltot, a vásárlások
+tiltását, és azt is, ki hívhatja vagy keresheti a gyereket. Ide tartozik a
+helymeghatározás is.
 
-> **Szülőknek:** a hely követése neked is döntés, nem csak technika. Mondd el, miért
-> kéred, és azt is, mikor hagyod abba. Tizenhat évesen sok gyereknek ez már nem védelem,
-> hanem ellenőrzés.
+> **Szülőknek:** A helyzetkövetés nem pusztán technikai kérdés. Beszéljétek meg, miért
+> kéred, és azt is, mikor kapcsoljátok ki. Tizenhat évesen sok fiatal ezt már nem
+> biztonságnak, hanem megfigyelésnek éli meg.
 
-**Az alkalmazás szintje.** A játéknak és az oldalnak saját beállításai vannak: ki üzenhet,
-ki láthatja a profilt, meddig megy a chat. Ahol a gyerek megjelenik egy játékban vagy
-oldalon, oda külön be kell menned.
+**Az alkalmazás szintje.** Az eszközszintű korlátozás nem lát bele az alkalmazások
+belsejébe. A játékoknak és közösségi oldalaknak saját beállításaik vannak: ki írhat a
+gyereknek, ki láthatja a profilját, milyen szűrők futnak a chaten. Minden fontosabb
+felületen külön érdemes végignézni ezeket.
 
-Ami viszont nem változik, bármelyik szintet is választod: a gyerekek gyorsan megtanulják a
-megkerülést, a fogásokat pedig ki is cserélik egymás közt. A szűrők szélesek. Egy durva
-kategóriazár gyakran azt az oldalt is blokkolja, ahol a gyerek egy betegségről vagy a
-magánéletéről olvasna.
+Egy dolog azonban egyik szinten sem változik: a gyerekek gyorsan megtanulják megkerülni a
+korlátokat, a trükköket pedig tovább is adják egymásnak. A tartalomszűrők ráadásul durván
+vágnak: egy szigorú kategóriatiltás sokszor olyan hasznos oldalakat is elzár, ahol egy
+kamasz egészségről, testi változásokról vagy lelki segítségről olvasna.
 
-Ezért a felügyelet nem helyettesíti a tudást. Aki ismeri a platformot, az védekezni is tud.
-Akit csak elzártak tőle, az legközelebb egy másik telefonon nyomja.
+A felügyelet ezért nem helyettesíti a tájékozottságot. Aki érti, hogyan működik egy
+felület, az védekezni is tud rajta. Akit csak tiltással próbálnak megóvni, az előbb-utóbb
+egy barátja telefonján vagy az iskolában találkozik ugyanazzal – csak épp
+felkészületlenül.
 
-> **Gyakori hiba:** külső, „gyerekek figyelésére” hirdetett appok, amelyek a leveleket, a
-> chatet és a gépelést is látják. A vizsgálatok szerint ezek az appok gyakran több adathoz
-> férnek hozzá, mint a szülő gondolná, és a védelmük gyengébb.[^1]
+> **Gyakori hiba:** A fizetős, külső „gyerekfigyelő” alkalmazások, amelyek minden
+> üzenetet, keresést és billentyűleütést naplóznak. Független vizsgálatok szerint ezek
+> gyakran több személyes adathoz férnek hozzá, mint a szülő gondolná, miközben a saját
+> adatbiztonságuk sokszor gyenge.[^1]
 
 ## Mi marad rólunk az interneten
 
-Személyes adat nemcsak az, amit valaki bekér egy űrlapba. Az is, amit a családról
-kitettetek: egy fotó az iskolaudvaron, egy videó, amelyben felismerhető a ház, egy poszt a
-nyaralásról, amiből kiolvasható, mikor nem vagytok otthon.
+Személyes adat nemcsak az, amit egy űrlapon kérnek el. Az is az, amit a családról
+megosztotok: egy fotó az iskolaudvarról, egy videó, amelyen felismerhető a házatok, vagy
+egy nyaralós poszt, amelyből kiderül, mikor nincs otthon senki.
 
-A magyar adatvédelmi hatóság erre figyelmeztet: ami egyszer felkerült, azt nagyon nehéz
-végleg eltüntetni.[^3] Lehet, hogy az oldal törli. Az nem törölhető, hogy valaki közben
-letöltötte.
+A magyar adatvédelmi hatóság is erre figyelmeztet: ami egyszer felkerült a netre, azt
+nagyon nehéz végleg eltüntetni.[^3] Az oldal talán törli. Azt viszont senki nem tudja
+visszavonni, ha valaki közben már lementette.
 
-Ugyanez a szabály más felől is. A gyerekről posztoló szülő is adatot kezel. A gyermek
-később kérheti a törlést, és a GDPR az online szolgáltatásokat használó gyerekeknél ezt
-kifejezetten erős jogként írja le.[^2]
+Ugyanez fordítva is igaz: a gyerekéről posztoló szülő is személyes adatot kezel. Ha a
+gyerek később megbánja, ami róla kikerült, kérheti a törlését – a GDPR pedig kifejezetten
+erős törlési jogot ad azoknál az adatoknál, amelyeket gyerekként használt online
+szolgáltatások gyűjtöttek.[^2]
 
 ## Apró beállítások, amelyek sokat számítanak
 
-Egyik két-három perc. Mindegyik ott van, csak senki nem keresi.
+Mindegyik megvan két-három perc alatt, és már ott van az eszközökön – csak ritkán nyitjuk
+ki ezeket a menüket.
 
-1. **Reklámazonosító kikapcsolása** a telefon beállításaiban. Fiatalabbaknál is be van
-   kapcsolva: tizenhárom és tizenhét év között alapértelmezés szerint.[^1]
-2. **Engedélyek átnézése.** Fényképek, mikrofon, hely. A legtöbb appnak egyik sem kell a
-   működéshez, a helyadást pedig szinte soha nem kérik jogos okból.
-3. **Követés-blokkoló** a böngészőbe, például az EFF kiterjesztése.[^1]
+1. **Reklámazonosító kikapcsolása** a telefon beállításaiban. A 13 év alatti
+   gyerekfiókokban jellemzően nincs ilyen azonosító, de 13 és 17 év között már igen –
+   érdemes kikapcsolni.[^1]
+2. **Alkalmazás-engedélyek átnézése.** Fényképek, mikrofon, kamera, helyadatok. A legtöbb
+   alkalmazásnak nincs szüksége rájuk a működéshez, a helyadatokra pedig szinte sosem.
+3. **Követésblokkoló** a böngészőbe, például az EFF ingyenes *Privacy Badger*
+   kiterjesztése.[^1]
 4. **Automatikus lejátszás kikapcsolása** a videós oldalakon. Ez nem biztonsági, hanem
-   alvásvédelmi lépés: tíz perc lett volna, és egy óra.
-5. **Értesítések** csoportosítása, este pedig csendes mód.
-6. **Családi jelszókezelő.** Minden fiókra más jelszó, és egy helyen a közös belépők. A
-   részletek a negyedik fejezetben.
+   alvásvédelmi lépés: tíz percnek indult, egy óra lett belőle.
+5. **Értesítések ritkítása**, este pedig „Ne zavarjanak” (csendes) mód beállítása.
+6. **Családi jelszókezelő.** Minden fiókhoz külön jelszó, és egy közös hely a családi
+   belépőknek. Erről a 4. fejezetben írunk részletesen.
 
 ## Ami nem a te kezedben van
 
-Az iskola tabletje, a napközis app, a tantermi rendszer nem a ti döntésetek. Ezeknél egy
-gondolat a legfontosabb: **ezt az eszközt más is láthatja.** A gyerekek ne a saját
-levélfiokjukba jelentkezzenek be rajta, és ne ott tárolják a privát fotóikat.
+Az iskolai tablet, a napközis alkalmazás vagy a tantermi rendszer nem a ti választásotok.
+Ezeknél egyetlen alapelv a legfontosabb: **azt az eszközt más is láthatja.** A gyerek ne
+lépjen be rajta a saját e-mail-fiókjába, és ne tároljon rajta privát fotókat.
 
-Ha nem tudjátok, milyen figyelő szoftver fut rajta, kérdezzetek. Szülőként ez belefér. Ha
-több szülő kérdez egyszerre, arra már szokott lenni válasz.
+Ha nem világos, milyen figyelő- vagy felügyeleti szoftver fut az iskolai eszközön,
+kérdezzetek rá. Szülőként teljes joggal érdeklődhettek. Ha több szülő kérdez egyszerre,
+az iskola is komolyabban veszi.
 
-## Amit a jog megmond
+## Mit mond a jog?
 
-- **Tizenhat év.** Egy online szolgáltatásnak Magyarországon tizenhat éves kor felett ad
-  valaki maga hozzájárulást. Fiatalabbaknál a szülő engedélye kell.[^2] A közösségi oldalak
-  sokszor tizenhárom évnél húzzák a határt — ez nem a magyar szabály.
-- **Digitális szolgáltatásokról szóló rendelet (DSA).** Az uniós szabály megtiltja, hogy
-  kiskorúak adatainak profilalkotása alapján hirdetést mutassanak, és előírja, hogy a
-  gyerekeknek is elérhető platform alapból magánbarát és biztonságos legyen.[^4]
-- **A Bizottság 2025. októberi iránymutatása** a gyerekek DSA alatti védelméről:
-  kor-meghatározás, védelmező alapbeállítások, olyan ajánlórendszer, amely nem a gyereket
-  teszi függővé.
-- **KIDS Act.** A Bizottság 2026 szeptemberében javaslatot tett: kezdőéletkor a közösségi
-  oldalakra, beépített gyerekbiztonság, egységes európai kor-meghatározás. Ez még nem
-  törvény, de az irányt mutatja.[^4]
-- **Az AI Act.** Tiltja azokat a rendszereket, amelyek gyerekekhez hasonló sebezhető
-  csoportokat úgy manipulálnak, hogy az kárt okoz. 2026. december 2-tól kifejezetten vonatkozik
-  azokra a képgenerálókra is, amelyek engedély nélküli intim felvételeket készítenek, és a
-  gyermeki szexuális kizsákmányolást ábrázoló tartalmakra.[^4]
-- **Magyar háttér.** Az Alaptörvény VI. cikke és a 2011. évi CXII. törvény (Infotv.) az
-  információs önrendelkezést, a 1997. évi XXXI. törvény a gyermekvédelmet, az ENSZ
-  gyermekjogi egyezménye pedig azt mondja ki, hogy a gyereket megilleti a magánélet, és hogy
-  a véleményét figyelembe kell venni.[^5]
+- **Tizenhat év.** Magyarországon 16 éves kortól dönthet egy fiatal önállóan arról, hogy
+  egy online szolgáltatás kezelje a személyes adatait. Ez alatt szülői hozzájárulás
+  kell.[^2] Sok közösségi oldal 13 évnél húzza meg a határt – ez amerikai szabály, nem a
+  magyar.
+- **Digitális szolgáltatásokról szóló rendelet (DSA).** Az uniós rendelet megtiltja, hogy
+  kiskorúak adatainak profilalkotása alapján célzott hirdetéseket mutassanak, és előírja,
+  hogy a gyerekek számára is elérhető platform alapértelmezésben magas szintű adatvédelmet
+  és biztonságot nyújtson.[^4]
+- **A Bizottság 2025. októberi iránymutatása** a kiskorúak DSA szerinti védelméről:
+  életkor-ellenőrzést, biztonságos alapbeállításokat és olyan ajánlórendszereket vár el,
+  amelyek nem függőségre építenek.
+- **KIDS Act.** Az Európai Bizottság 2026 szeptemberében új jogszabály-javaslattal állt
+  elő: alsó korhatár a közösségi médiához, beépített gyermekbiztonság, egységes európai
+  életkor-ellenőrzés. Ez egyelőre javaslat, nem hatályos törvény, de világosan mutatja az
+  irányt.[^4]
+- **Mesterséges intelligenciáról szóló rendelet (AI Act).** Tiltja azokat a rendszereket,
+  amelyek sebezhető csoportokat – köztük gyerekeket – káros módon manipulálnak. 2026.
+  december 2-tól kifejezetten vonatkozik azokra a képgenerálókra is, amelyek engedély
+  nélküli intim felvételeket készítenek, valamint a gyermekek szexuális kizsákmányolását
+  ábrázoló tartalmakra.[^4]
+- **Magyar jogi háttér.** Az Alaptörvény VI. cikke és az Infotv. (2011. évi CXII.
+  törvény) az információs önrendelkezést, az 1997. évi XXXI. törvény pedig a
+  gyermekvédelmet szabályozza. Az ENSZ Gyermekjogi Egyezménye külön is kimondja, hogy a
+  gyereket megilleti a magánélet védelme, és a véleményét figyelembe kell venni.[^5]
 
-> **Tipp:** a jog nem azt dönti el, milyen appot szabad használni. Azt dönti el, kitől
-> lehet számon kérni, ha valami elromlott.
+> **Tipp:** A jog nem azt dönti el, milyen alkalmazást érdemes használni. Azt viszont
+> megmondja, kitől és mit lehet számonkérni, ha baj történik.
 
 ## Beszélgetés, nem kihallgatás
 
-Egyetlen beállítás sem helyettesíti azt, hogy tudjátok, mi történik. A legjobb kezdés nem
-a kérdés, hanem a közös élmény: kérd meg, hogy nézheted, hogyan játszik, vagy játszátok
-végig együtt egy estet.[^1] Aztán mesélj arról, neked mi esett rosszul legutóbb az
-interneten.
+Egyetlen beállítás sem pótolja azt, hogy tudjátok, mi történik a gyerek online életében.
+A legjobb indítás nem a faggatás, hanem a közös élmény: kérd meg, hogy nézhesd, hogyan
+játszik, vagy játsszatok együtt egy este.[^1] Mesélj te is egy online tévedésedről vagy
+egy gyanús üzenetről, amire nem válaszoltál – és mondd el, miért.
 
-Ha mégis kérdezni kell, ezekkel szokott működni:[^1]
+Ha közvetlenül akarsz beszélgetést indítani, ezek a kérdések általában jól működnek:[^1]
 
 - Mi a legjobb abban, amit az interneten csinálsz?
-- Miből vesszük észre, hogy valaki nem az, akinek kiadja magát?
-- Ha hibázol az interneten, kinek meséled el először?
-- Mi segítene abban, hogy merj segítséget kérni?
-- Honnan tudod, hogy valami igaz?
+- Miből lehet észrevenni, ha valaki nem az, akinek kiadja magát?
+- Ha valami balul sül el online, kinek szólnál először?
+- Mi segítene abban, hogy bátran kérj segítséget, ha valami kellemetlen történik?
+- Honnan tudod eldönteni, hogy ami az interneten szembejön, az igaz-e?
 
-> **Szülőknek:** a gyerek, akit nem ellenőriznek, hanem aki mellett ott vannak, többet
-> mesél el. Ha a fejezetből csak egy mondat maradna meg, ez legyen az.
+> **Szülőknek:** Az a gyerek, akit nem ellenőriznek, hanem aki mellett ott vannak, sokkal
+> hamarabb szól, ha baj van. Ha ebből a fejezetből csak egy mondat marad meg, ez legyen az.
 
 ## Mit tegyél?
 
-> **Mit tegyél:** egy este, és megvan a család terve.
+> **Mit tegyél:** Egy este alatt megvan a család első digitális terve.
 
 1. Üljetek le, és válaszoljátok meg a hat kérdést egy konkrét eszközre vagy játékra.
-2. Döntsetek arról, mit védtek először. Nem mindent.
-3. Nézzétek meg a három szintet: router, eszköz, alkalmazás. Csak ott állítsatok, ahol
-   kell.
-4. Végezzétek el az öt apró beállítást a listából.
-5. Beszéljétek meg a hat kérdést a gyerekkel, ne helyette.
-6. Írjátok le, kik a szövetségesek: melyik szülő, melyik tanár, melyik rokon.
-7. Írjatok be a naptárba egy dátumot: három hónap múlva újra végignézzetek mindent.
+2. Döntsétek el, mit védtek először – ne akarjatok mindent egyszerre megoldani.
+3. Nézzétek át a három szintet: router, eszköz, alkalmazás. Csak ott állítsatok, ahol
+   tényleg szükséges.
+4. Végezzétek el a fenti apró beállításokat.
+5. Beszéljétek át a hat kérdést a gyerekkel együtt, ne a feje fölött.
+6. Írjátok össze, kik a szövetségesek: melyik szülő, tanár vagy rokon tud segíteni.
+7. Jegyezzetek fel egy dátumot a naptárba: három hónap múlva nézzétek át újra a
+   beállításokat.
 
 ## Gondolkodj előre
 
-Két kérdés, amit ma is megválaszolhattok:
+Két kérdés, amelyet már ma este átgondolhattok:
 
-- Melyik az az egy beállítás, amit ma este meg tudtok csinálni?
-- Ki az a felnőtt, akit a gyerek először keres meg, ha valami furcsa történik? Ha nem te
-  vagy az, nem tragédia — de jó tudni, ki.
+- Melyik az az egyetlen beállítás, amelyet ma este el tudtok végezni?
+- Ki az a felnőtt, akit a gyerek először megkeresne, ha valami furcsa történik vele? Ha
+  nem te vagy az, az nem baj – de jó tudni, kihez fordulna.
 
 ## Hova fordulhatsz?
 
-- **Kék Vonal, 116 111** — gyerekeknek és 24 év alattiaknak. Ingyenes, név nélküli,
-  éjjel-nappal; chat és levelezés is van a honlapon.[^3]
-- **Kék Vonal, 116 000** — felnőtteknek, akik egy gyerekért aggódnak, valamint eltűnt vagy
+- **Kék Vonal, 116 111** – gyerekeknek és 24 év alatti fiataloknak. Ingyenes, névtelen,
+  éjjel-nappal hívható; a honlapon chat és írásbeli segítség is elérhető.[^3]
+- **Kék Vonal, 116 000** – felnőtteknek, akik egy gyerekért aggódnak, valamint eltűnt vagy
   bántalmazott gyerekek ügyében.[^3]
-- **112** — ha valaki azonnal veszélyben van.
-- **Biztonságosinternet.hu** — jogsértő, káros vagy gyerekekre veszélyes tartalom
+- **112** – ha valaki azonnali veszélyben van.
+- **Biztonságosinternet.hu** – jogsértő, káros vagy gyerekekre veszélyes online tartalmak
   bejelentése, névtelenül is.[^6]
-- **NMHH Internet Hotline** — kilenc kategóriában, köztük a kiskorúakra veszélyes
-  tartalom.[^7]
-- **NAIH** — ha az adatkezeléssel van gond: panaszbejelentés, a gyermekjogoknak külön
-  oldala van.[^3]
-- **Az iskola:** osztályfőnök, védőnő, iskolapszichológus.
+- **NMHH Internet Hotline** – kilenc kategóriában fogad bejelentést, köztük a kiskorúakra
+  veszélyes tartalmakról.[^7]
+- **NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)** – adatvédelmi panasz
+  esetén; a honlapjukon külön gyermekjogi oldal is található.[^3]
+- **Az iskola:** osztályfőnök, iskolai védőnő, iskolapszichológus.
 
 ## Források
 
 [^1]: Electronic Frontier Foundation, Surveillance Self-Defense: *Online Privacy for
-    Parents and Youth*, utolsó felülvizsgálat: 2026. október 21.
-    https://ssd.eff.org/module/online-privacy-for-parents-and-youth (megtekintve
-    2026-12-04). A fejezet szerkezete és több gondolata ebből a modulból származik, az EFF
-    CC BY engedélye alapján átdolgozva. A magyar jogi és segélyvonal-részek nem az
-    eredetiben vannak.
+    Parents and Youth*, utolsó felülvizsgálat: 2026. október 21.,
+    https://ssd.eff.org/module/online-privacy-for-parents-and-youth (megtekintve:
+    2026. december 4.). A fejezet szerkezete és több gondolata ebből a modulból származik,
+    az EFF CC BY engedélye alapján átdolgozva. A magyar jogi és segélyvonal-részek saját
+    kiegészítések.
 
-[^2]: A GDPR 8. cikke szerint tizenhat éves kor alatt a szülő hozzájárulása vagy
-    engedélye kell egy, közvetlenül gyermekeknek kínált online szolgáltatáshoz, és a
-    szolgáltatónak ésszerű erőfeszítést kell tennie ennek ellenőrzésére. A tagállamok
-    13 évig mehetnek le; Magyarország nem élt ezzel. Magyar szöveg:
-    https://gdpr-text.com/hu/read/article-8/ (megtekintve 2026-12-04). A gyermek
-    vonatkozásában gyűjtött adatok törléséről a 17. cikk (1) bekezdés f) pontja szól.
+[^2]: A GDPR 8. cikke szerint 16 éves kor alatt a szülői felügyeletet gyakorló személy
+    hozzájárulása vagy engedélye kell a közvetlenül gyermekeknek kínált online
+    szolgáltatásokhoz, és a szolgáltatónak észszerű erőfeszítést kell tennie ennek
+    ellenőrzésére. A tagállamok 13 évig csökkenthetik a korhatárt; Magyarország nem élt
+    ezzel. Magyar szöveg: https://gdpr-text.com/hu/read/article-8/ (megtekintve:
+    2026. december 4.). A gyermektől gyűjtött adatok törléséről a 17. cikk (1) bekezdés f)
+    pontja szól.
 
 [^3]: Nemzeti Adatvédelmi és Információszabadság Hatóság, *Gyermekjogok* oldal:
-    https://www.naih.hu/gyermekjogok (megtekintve 2026-12-04). A Kék Vonal adatai:
+    https://www.naih.hu/gyermekjogok (megtekintve: 2026. december 4.). A Kék Vonal adatai:
     https://kek-vonal.hu, illetve a Kék Vonal Gyermekkrízis Alapítvány 2025-ös szakmai
-    beszámolója: https://kek-vonal.hu/wp-content/uploads/2026-03-2025-szakmai-beszamolo-Kek-Vonal-Gyermekkrizis-Alapitvany.pdf
-    (megtekintve 2026-12-04).
+    beszámolója: https://kek-vonal.hu/wp-content/uploads/2026/03/2025-szakmai-beszamolo-Kek-Vonal-Gyermekkrizis-Alapitvany.pdf
+    (megtekintve: 2026. december 4.).
 
 [^4]: Európai Bizottság, *Protecting and empowering young people online*:
     https://digital-strategy.ec.europa.eu/en/policies/protecting-young-people-online
-    (megtekintve 2026-12-04).
+    (megtekintve: 2026. december 4.).
 
-[^5]: ENSZ Gyermekjogi Egyezmény 12. és 16. cikk; 1997. évi XXXI. törvény a
-    gyermekvédelemről; 2011. évi CXII. törvény az információs önrendelkezési jogról és az
-    információszabadságról. A hatályos szöveg a Nemzeti Jogszabálytárban: https://njt.hu
-    (megtekintve 2026-12-04). [TODO] A pontos szakaszok egyeztetése jogásszal.
+[^5]: ENSZ Gyermekjogi Egyezmény 12. és 16. cikk; 1997. évi XXXI. törvény a gyermekek
+    védelméről és a gyámügyi igazgatásról; 2011. évi CXII. törvény az információs
+    önrendelkezési jogról és az információszabadságról. A hatályos szöveg a Nemzeti
+    Jogszabálytárban: https://njt.hu (megtekintve: 2026. december 4.). [TODO] A pontos
+    szakaszok egyeztetése jogásszal.
 
 [^6]: Nemzetközi Gyermekmentő Szolgálat, Biztonságosinternet.hu hotline:
-    https://www.biztonsagosinternet.hu/ (megtekintve 2026-12-04).
+    https://www.biztonsagosinternet.hu/ (megtekintve: 2026. december 4.).
 
 [^7]: Nemzeti Média- és Hírközlési Hatóság, Internet Hotline:
-    https://nmhh.hu/internethotline/ (megtekintve 2026-12-04).
+    https://nmhh.hu/internethotline/ (megtekintve: 2026. december 4.).
 
 ---
 
 *A fejezet az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának
 „Online Privacy for Parents and Youth” modulja alapján készült, annak CC BY licence szerint
-átdolgozva, és magyar, illetve uniós jogi anyaggal kiegészítve.*
+átdolgozva, magyar és uniós jogi háttérrel kiegészítve.*

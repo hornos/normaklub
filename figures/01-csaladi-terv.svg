@@ -3,38 +3,38 @@
   <text x="410" y="36" font-size="22" text-anchor="middle" fill="#1b1b1b">Hat kérdés egy családi tervhez</text>
 
   <g font-size="15" fill="#1b1b1b">
-    <rect x="26" y="70" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
+    <rect x="26" y="70" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
     <text x="146" y="100" text-anchor="middle" fill="#0b4f6c">1. Mit védünk?</text>
-    <text x="146" y="126" text-anchor="middle">eszközök, fiókok,</text>
-    <text x="146" y="147" text-anchor="middle">játékok, titkok</text>
+    <text x="146" y="128" text-anchor="middle">eszközök, fiókok,</text>
+    <text x="146" y="149" text-anchor="middle">játékok, magánélet</text>
 
-    <rect x="290" y="70" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
-    <text x="410" y="100" text-anchor="middle" fill="#0b4f6c">2. Ki elől?</text>
-    <text x="410" y="126" text-anchor="middle">reklámipar, zaklató,</text>
-    <text x="410" y="147" text-anchor="middle">idegen, csaló</text>
+    <rect x="290" y="70" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
+    <text x="410" y="100" text-anchor="middle" fill="#0b4f6c">2. Kitől vagy mitől?</text>
+    <text x="410" y="128" text-anchor="middle">reklámcégek, zaklatók,</text>
+    <text x="410" y="149" text-anchor="middle">idegenek, csalók</text>
 
-    <rect x="554" y="70" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
-    <text x="674" y="100" text-anchor="middle" fill="#0b4f6c">3. Milyen rossz,</text>
-    <text x="674" y="120" text-anchor="middle" fill="#0b4f6c">ha nem sikerül?</text>
-    <text x="674" y="147" text-anchor="middle">pénz, szégyen,</text>
-    <text x="674" y="166" text-anchor="middle" font-size="15">bizalom</text>
+    <rect x="554" y="70" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
+    <text x="674" y="96" text-anchor="middle" fill="#0b4f6c">3. Mekkora a kár,</text>
+    <text x="674" y="115" text-anchor="middle" fill="#0b4f6c">ha baj történik?</text>
+    <text x="674" y="141" text-anchor="middle">pénz, szégyen,</text>
+    <text x="674" y="160" text-anchor="middle">elveszett bizalom</text>
 
-    <rect x="26" y="206" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
-    <text x="146" y="236" text-anchor="middle" fill="#1b6b3a">4. Milyen valószínű?</text>
-    <text x="146" y="262" text-anchor="middle">mi történt már</text>
-    <text x="146" y="283" text-anchor="middle">máris egy osztályban</text>
+    <rect x="26" y="206" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
+    <text x="146" y="236" text-anchor="middle" fill="#1b6b3a">4. Mennyire valószínű?</text>
+    <text x="146" y="264" text-anchor="middle">mi történt már</text>
+    <text x="146" y="285" text-anchor="middle">az osztályban, barátokkal</text>
 
-    <rect x="290" y="206" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
+    <rect x="290" y="206" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
     <text x="410" y="236" text-anchor="middle" fill="#1b6b3a">5. Mennyit ér meg?</text>
-    <text x="410" y="262" text-anchor="middle">idő, pénz,</text>
-    <text x="410" y="283" text-anchor="middle">kényelem</text>
+    <text x="410" y="264" text-anchor="middle">idő, pénz,</text>
+    <text x="410" y="285" text-anchor="middle">kényelem</text>
 
-    <rect x="554" y="206" width="240" height="96" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
+    <rect x="554" y="206" width="240" height="104" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
     <text x="674" y="236" text-anchor="middle" fill="#1b6b3a">6. Kik a szövetségesek?</text>
-    <text x="674" y="262" text-anchor="middle">a másik szülő,</text>
-    <text x="674" y="283" text-anchor="middle">tanár, barát, testvér</text>
+    <text x="674" y="264" text-anchor="middle">a másik szülő,</text>
+    <text x="674" y="285" text-anchor="middle">tanár, barát, testvér</text>
   </g>
 
-  <text x="410" y="348" font-size="15" text-anchor="middle" fill="#555">Minden eszközt másképp állítunk be, ha a válaszok mások.</text>
-  <text x="410" y="384" font-size="14" text-anchor="middle" fill="#555">A tervet tízévesen és tizenkettősen is újra kell nézni.</text>
+  <text x="410" y="354" font-size="15" text-anchor="middle" fill="#555">Minden eszközt másképp állítunk be, ha a válaszok mások.</text>
+  <text x="410" y="386" font-size="14" text-anchor="middle" fill="#555">A tervet érdemes évente, minden újabb életkorban átnézni.</text>
 </svg>
