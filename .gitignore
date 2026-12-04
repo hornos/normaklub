@@ -1,0 +1,15 @@
+# generált kimenet
+build/
+*.pdf
+*.epub
+*.docx
+*.oepub
+
+# szerkesztői cucc
+.DS_Store
+*.swp
+~$*
+
+# helyi kísérletek
+probe/
+.pandoc-cache/

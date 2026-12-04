@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="380" y="34" font-size="21" text-anchor="middle" fill="#1b1b1b">Két dolog kell a belépéshez</text>
+
+  <rect x="34" y="70" width="300" height="150" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2"/>
+  <text x="184" y="104" font-size="17" text-anchor="middle" fill="#0b4f6c">1. amit tudsz</text>
+  <text x="184" y="140" font-size="15" text-anchor="middle" fill="#1b1b1b">a jelszavad</text>
+  <text x="184" y="172" font-size="13" text-anchor="middle" fill="#555">valami, amit csak te jegyzel meg</text>
+
+  <rect x="426" y="70" width="300" height="150" rx="10" fill="#f4f4f2" stroke="#1b6b3a" stroke-width="2"/>
+  <text x="576" y="104" font-size="17" text-anchor="middle" fill="#1b6b3a">2. amit birtokolsz</text>
+  <text x="576" y="140" font-size="15" text-anchor="middle" fill="#1b1b1b">a telefonod, egy kulcs</text>
+  <text x="576" y="172" font-size="13" text-anchor="middle" fill="#555">vagy az ujjlenyomatod</text>
+
+  <line x1="334" y1="145" x2="426" y2="145" stroke="#a1171f" stroke-width="3"/>
+  <text x="380" y="136" font-size="15" text-anchor="middle" fill="#a1171f">+</text>
+
+  <text x="380" y="262" font-size="14" text-anchor="middle" fill="#555">Ha az egyik megvan valakinek, a másik még mindig hiányzik.</text>
+</svg>
