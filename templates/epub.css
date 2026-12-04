@@ -1,0 +1,38 @@
+/* Normaklub — EPUB stylesheet.
+   E-book readers override font family and size, so this file only sets ratios and
+   alignment, never fixed pixel values. */
+
+@namespace url("http://www.w3.org/1999/xhtml");
+
+section[epub|type~="titlepage"] h1 { font-size: 1.8em; text-align: center; }
+section[epub|type~="titlepage"] p.author { text-align: center; margin-top: 1.4em; }
+section[epub|type~="toc"] h1 { font-size: 1.4em; }
+
+body { line-height: 1.55; }
+
+h1 { font-size: 1.5em; page-break-before: always; }
+h2 { font-size: 1.25em; }
+h3 { font-size: 1.1em; }
+
+p, li { hyphens: auto; text-align: justify; }
+
+blockquote {
+  margin: 1em 0.6em;
+  padding: 0.5em 0.8em;
+  border-left: 0.25em solid #8a8a8a;
+  background-color: #f2f2f0;
+  font-size: 0.97em;
+}
+
+figure { margin: 1.2em 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font-size: 0.85em; text-align: center; color: #555; }
+
+table { border-collapse: collapse; font-size: 0.9em; width: 100%; }
+th, td { border: 0.5pt solid #999; padding: 0.3em; }
+
+code { font-size: 0.85em; }
+pre { background-color: #f2f2f0; padding: 0.6em; font-size: 0.8em; white-space: pre-wrap; }
+
+.footnotes { font-size: 0.85em; }
+a { text-decoration: none; }

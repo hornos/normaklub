@@ -1,0 +1,73 @@
+/* Normaklub — override layer on top of the elegant bootstrap template.
+   adaptive/template.css owns the layout (container, span3 menu, span9 text).
+   This file only adjusts Hungarian typography, callout colours and reading
+   comfort. It reaches the document through pandoc's --css flag. */
+
+:root {
+  --szoveg: #1b1b1b;
+  --halodalsiv: #f4f4f2;
+  --kiemelt: #0b4f6c;
+  --link: #145da0;
+  --figyelem: #a1171f;
+  --elhatar: #d8d8d4;
+}
+
+body {
+  font-family: "Iowan Old Style", "Palatino", "Georgia", serif;
+  color: var(--szoveg);
+}
+
+h1, h2, h3, h4, h5, .doc-title {
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, sans-serif;
+}
+
+/* Hungarian hyphenation, balanced line endings */
+p, li, blockquote {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-wrap: pretty;
+}
+.span9 { max-width: 47rem; }
+
+/* callout: written as a quote block starting with a bold label, e.g. "Figyelem:" */
+blockquote {
+  border-left: 4px solid var(--kiemelt);
+  background: var(--halodalsiv);
+  padding: 0.6em 1em;
+  margin: 1.2em 0;
+  font-size: 1em;
+  color: var(--szoveg);
+}
+blockquote strong:first-child { color: var(--kiemelt); }
+a { color: var(--link); }
+
+/* the left-hand table of contents */
+.well.toc { font-size: 0.95rem; }
+.well.toc ul { list-style: none; }
+.well.toc a { text-decoration: none; }
+.well.toc a:hover, .well.toc a:focus { text-decoration: underline; }
+
+/* figures and tables */
+figure { margin: 1.4em 0; text-align: center; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 0.9rem; color: #555; }
+table { width: 100%; }
+th, td { vertical-align: top; }
+
+/* code and footnotes */
+pre { white-space: pre-wrap; word-break: normal; }
+.footnotes { font-size: 0.9rem; }
+.footnotes ol li p { margin: 0.3em 0; }
+
+/* narrow screens: the menu stacks above the text */
+@media (max-width: 767px) {
+  .span9 { max-width: none; }
+  body { font-size: 17px; }
+}
+
+@media print {
+  .span3, .well.toc, .navbar { display: none; }
+  .span9 { width: 100%; max-width: none; }
+  h1 { page-break-before: always; }
+  a { color: inherit; text-decoration: none; }
+}

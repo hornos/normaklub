@@ -1,15 +1,15 @@
-# generált kimenet
+# generated output
 build/
 *.pdf
 *.epub
 *.docx
 *.oepub
 
-# szerkesztői cucc
+# editor and OS droppings
 .DS_Store
 *.swp
 ~$*
 
-# helyi kísérletek
-probe/
+# local experiments
+sample-tmp/
 .pandoc-cache/
