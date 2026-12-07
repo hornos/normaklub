@@ -84,13 +84,13 @@ $(BUILD)/figures/%.png: figures/%.svg | $(BUILD)
 
 figures: $(FIGPDF) $(FIGPNG)
 
-html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
+html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=3 --section-divs \
 	  --template=$(HTMLTEMPLATE) -B $(HTMLNAV) --embed-resources \
 	  -o $(BUILD)/index.html $(CHAPTERS)
 	@echo "Web: $(BUILD)/index.html — pandoc-toc-sidebar, embedded, opens offline"
 
-site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
+site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
 	@rm -rf $(BUILD)/web
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
 	  --to=chunkedhtml --split-level=1 --chunk-template='%i.html' \
@@ -127,7 +127,7 @@ docx: $(CHAPTERS) figures | $(BUILD)
 	@echo "Word: $(BUILD)/$(BOOK).docx"
 
 # Proof build of a single chapter: checks the style and the figures.
-sample: $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
+sample: $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
 	pandoc $(BASE) -M title="1. A család digitális terve" \
 	  --pdf-engine=$(PDFENGINE) -V documentclass=report -V fontsize=11pt \
 	  -V mainfont="$(SERIF)" -V monofont="$(MONO)" -V lang=hu \
