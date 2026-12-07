@@ -2,7 +2,7 @@
 #
 # The markdown is the single source. Targets:
 #
-#   make html         primary web output: one self-contained file, Tufte style,
+#   make html         primary web output: one self-contained file, TOC-sidebar style,
 #                     embedded css/fonts/images (build/index.html)
 #   make site         multi-page web output, one page per chapter (build/web/)
 #   make pdf          A4 book PDF via lualatex, with Hungarian hyphenation
@@ -32,13 +32,14 @@ SVG         := $(wildcard figures/*.svg)
 FIGPDF      := $(patsubst figures/%.svg,$(BUILD)/figures/%.pdf,$(SVG))
 FIGPNG      := $(patsubst figures/%.svg,$(BUILD)/figures/%.png,$(SVG))
 
-# HTML template: Tufte style (tufte-pandoc-css / edwardtufte/tufte-css), vendored locally.
-# Provenance and licence notes: templates/tufte/README.md
-HTMLTEMPLATE := templates/tufte/template.html
-TUFTECSS     := templates/tufte/tufte-base.css
-PANDOCCSS    := templates/tufte/pandoc.css
-OVERRIDES    := templates/tufte/overrides.css
-HTMLCSS      := $(TUFTECSS) $(PANDOCCSS) $(OVERRIDES)
+# HTML template: pandoc-toc-sidebar style, vendored locally.
+# Provenance and licence notes: templates/toc-sidebar/README.md
+HTMLTEMPLATE := templates/toc-sidebar/template.html
+SIDEBAR_BOOT := templates/toc-sidebar/bootstrap.min.css
+SIDEBAR_DASH := templates/toc-sidebar/dashboard.css
+SIDEBAR_IE   := templates/toc-sidebar/ie10-viewport-bug-workaround.css
+OVERRIDES    := templates/toc-sidebar/overrides.css
+HTMLCSS      := $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(OVERRIDES)
 # Fonts are embedded by --embed-resources via the CSS url(...) references.
 HTMLFONTS    := $(wildcard templates/tufte/fonts/*)
 
@@ -51,7 +52,7 @@ MONO  ?= DejaVu Sans Mono
 
 BASE := --standalone \
         --metadata-file=$(META) \
-        --resource-path=.:$(BUILD):chapters:figures:templates:templates/tufte \
+        --resource-path=.:$(BUILD):chapters:figures:templates:templates/toc-sidebar \
         --syntax-highlighting=tango \
         --wrap=none \
         $(FILTERARGS)
@@ -83,20 +84,20 @@ figures: $(FIGPDF) $(FIGPNG)
 
 html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=3 --section-divs \
-	  --template=$(HTMLTEMPLATE) --css=$(TUFTECSS) --css=$(PANDOCCSS) --css=$(OVERRIDES) --embed-resources \
+	  --template=$(HTMLTEMPLATE) --css=$(SIDEBAR_BOOT) --css=$(SIDEBAR_DASH) --css=$(SIDEBAR_IE) --css=$(OVERRIDES) --embed-resources \
 	  -o $(BUILD)/index.html $(CHAPTERS)
-	@echo "Web: $(BUILD)/index.html — Tufte style, css/fonts/images embedded, opens offline"
+	@echo "Web: $(BUILD)/index.html — TOC-sidebar style, css/fonts/images embedded, opens offline"
 
 site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
 	@rm -rf $(BUILD)/web
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
 	  --to=chunkedhtml --split-level=1 --chunk-template='%i.html' \
-	  --template=$(HTMLTEMPLATE) --css=tufte-base.css --css=pandoc.css --css=overrides.css \
+	  --template=$(HTMLTEMPLATE) --css=bootstrap.min.css --css=dashboard.css --css=ie10-viewport-bug-workaround.css --css=overrides.css \
 	  -o $(BUILD)/web $(CHAPTERS)
 	@cp $(HTMLCSS) $(BUILD)/web/
 	@mkdir -p $(BUILD)/web/fonts && cp $(HTMLFONTS) $(BUILD)/web/fonts/
 	@if [ -d figures ]; then mkdir -p $(BUILD)/web/figures && cp figures/*.svg $(BUILD)/web/figures/ 2>/dev/null || true; fi
-	@echo "Multi-page site: $(BUILD)/web/index.html (Tufte style)"
+	@echo "Multi-page site: $(BUILD)/web/index.html (TOC-sidebar style)"
 
 pdf: $(CHAPTERS) figures | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
@@ -130,7 +131,7 @@ sample: $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
 	  -o $(BUILD)/sample.pdf chapters/01-a-csalad-digitalis-terve.md
 	pandoc $(BASE) -M title="1. A család digitális terve" \
 	  --toc --toc-depth=2 --section-divs \
-	  --template=$(HTMLTEMPLATE) --css=$(TUFTECSS) --css=$(PANDOCCSS) --css=$(OVERRIDES) --embed-resources \
+	  --template=$(HTMLTEMPLATE) --css=$(SIDEBAR_BOOT) --css=$(SIDEBAR_DASH) --css=$(SIDEBAR_IE) --css=$(OVERRIDES) --embed-resources \
 	  -o $(BUILD)/sample.html chapters/01-a-csalad-digitalis-terve.md
 	@echo "Proof: $(BUILD)/sample.pdf, $(BUILD)/sample.html"
 
