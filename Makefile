@@ -35,13 +35,15 @@ FIGPNG      := $(patsubst figures/%.svg,$(BUILD)/figures/%.png,$(SVG))
 # HTML template: pandoc-toc-sidebar (upstream), vendored locally.
 # Source: https://github.com/Mushiyo/pandoc-toc-sidebar (see templates/toc-sidebar/README.md)
 HTMLTEMPLATE := templates/toc-sidebar/template.html
+HTMLNAV      := templates/toc-sidebar/nav
 SIDEBAR_BOOT := templates/toc-sidebar/css/bootstrap.min.css
 SIDEBAR_DASH := templates/toc-sidebar/css/dashboard.css
+SIDEBAR_CUSTOM := templates/toc-sidebar/css/custom.css
 SIDEBAR_IE   := templates/toc-sidebar/css/ie10-viewport-bug-workaround.css
 SIDEBAR_JQ   := templates/toc-sidebar/js/jquery.min.js
 SIDEBAR_BJS  := templates/toc-sidebar/js/bootstrap.min.js
 SIDEBAR_IEJS := templates/toc-sidebar/js/ie10-viewport-bug-workaround.js
-HTMLASSETS   := $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS)
+HTMLASSETS   := $(HTMLNAV) $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_CUSTOM) $(SIDEBAR_IE) $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS)
 
 # lualatex handles Hungarian hyphenation (babel magyar + hyph-hu).
 PDFENGINE ?= lualatex
@@ -84,7 +86,7 @@ figures: $(FIGPDF) $(FIGPNG)
 
 html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=3 --section-divs \
-	  --template=$(HTMLTEMPLATE) --embed-resources \
+	  --template=$(HTMLTEMPLATE) -B $(HTMLNAV) --embed-resources \
 	  -o $(BUILD)/index.html $(CHAPTERS)
 	@echo "Web: $(BUILD)/index.html — pandoc-toc-sidebar, embedded, opens offline"
 
@@ -92,10 +94,10 @@ site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	@rm -rf $(BUILD)/web
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
 	  --to=chunkedhtml --split-level=1 --chunk-template='%i.html' \
-	  --template=$(HTMLTEMPLATE) \
+	  --template=$(HTMLTEMPLATE) -B $(HTMLNAV) \
 	  -o $(BUILD)/web $(CHAPTERS)
 	@mkdir -p $(BUILD)/web/css $(BUILD)/web/js
-	@cp $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(BUILD)/web/css/
+	@cp $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_CUSTOM) $(SIDEBAR_IE) $(BUILD)/web/css/
 	@cp $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS) $(BUILD)/web/js/
 	@if [ -d figures ]; then mkdir -p $(BUILD)/web/figures && cp figures/*.svg $(BUILD)/web/figures/ 2>/dev/null || true; fi
 	@echo "Multi-page site: $(BUILD)/web/index.html (pandoc-toc-sidebar)"
@@ -132,7 +134,7 @@ sample: $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	  -o $(BUILD)/sample.pdf chapters/01-a-csalad-digitalis-terve.md
 	pandoc $(BASE) -M title="1. A család digitális terve" \
 	  --toc --toc-depth=2 --section-divs \
-	  --template=$(HTMLTEMPLATE) --embed-resources \
+	  --template=$(HTMLTEMPLATE) -B $(HTMLNAV) --embed-resources \
 	  -o $(BUILD)/sample.html chapters/01-a-csalad-digitalis-terve.md
 	@echo "Proof: $(BUILD)/sample.pdf, $(BUILD)/sample.html"
 

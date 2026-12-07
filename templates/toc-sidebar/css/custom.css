@@ -1,0 +1,30 @@
+/* Readability: limit line length for body text.
+   Bootstrap 3 base is 14px Helvetica/Arial; 72ch ≈ ~66-75 characters per line. */
+.main > * {
+  max-width: 72ch;
+}
+.main h1,
+.main h2,
+.main h3,
+.main h4,
+.main h5,
+.main h6 {
+  max-width: 36em;
+}
+/* All content respects the same reading measure (no overflow). */
+.main img,
+.main svg,
+.main pre,
+.main figure,
+.main table,
+.main iframe,
+.main video {
+  max-width: 100%;
+  height: auto;
+}
+.main table {
+  width: 100%;
+}
+.main pre {
+  overflow-x: auto;
+}
