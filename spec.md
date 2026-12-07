@@ -105,7 +105,7 @@ normaklub/
 │   ├── 01-…md … 16-…md
 │   └── 90-…md … 92-…md         ← annexes
 ├── templates/                  ← epub.css, chapter.md, hunspell-user.dic
-│   └── elegant-bootstrap/      ← the HTML template with its css, js and licences
+│   └── toc-sidebar/            ← vendored pandoc-toc-sidebar HTML template (css/js)
 ├── filters/                    ← pandoc Lua filters (sections 10 and 12)
 ├── scripts/                    ← new-chapter.sh, check.sh
 ├── figures/                    ← figures, source: svg
@@ -303,7 +303,7 @@ written by hand into the output.
 
 | Target | Command | Output |
 |---|---|---|
-| Web (primary) | `make html` | `build/index.html` — **elegant bootstrap** template, one file, css/js/images embedded, opens offline |
+| Web (primary) | `make html` | `build/index.html` — **pandoc-toc-sidebar** template, one file, css/js/images embedded, opens offline |
 | Multi-page web | `make site` | `build/web/` — one page per chapter, same template; the menu lives on the index page |
 | Book PDF (A4) | `make pdf` | `build/normaklub.pdf` — lualatex, Hungarian hyphenation |
 | Large print PDF | `make pdf-large` | `build/normaklub-large.pdf` — 17pt |
@@ -469,5 +469,5 @@ the list as advice; correct-but-unknown forms belong in
 |---|---|---|
 | 0.1.0 | 2026-12-04 | First skeleton: chapter plan, skills, build pipeline. |
 | 0.2.0 | 2026-12-04 | Chapter 1 written from the EFF module with Hungarian and EU legal material. Merges: personal data and parental control absorbed into chapter 1, chapters renumbered. `chapter-title` field, `{-}` numbering exclusion, SVG → PDF/PNG filter, sample target. Kék Vonal numbers corrected (116 111, 116 000). |
-| 0.3.0 | 2026-12-04 | Local **elegant bootstrap** HTML template (easy-pandoc-templates, GPL-3.0) with its css and js; `make html` single-page, `make site` multi-page; `templates/stilus.css` replaced by `overrides.css`. |
+| 0.3.0 | 2026-12-04 | Local HTML template with sidebar TOC (`make html` single-page, `make site` multi-page). |
 | 0.4.0 | 2026-12-04 | Language policy: the harness is English, the manuscript stays Hungarian. Directories renamed (`chapters/`, `templates/`, `filters/`, `figures/`, `sample/`), scripts and filters renamed, status values now `plan/draft/copy/review/done`, targets renamed (`make check`, `make clean`, `make sample`, `make pdf-large`, `make figures`). |

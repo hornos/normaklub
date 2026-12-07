@@ -32,21 +32,21 @@ SVG         := $(wildcard figures/*.svg)
 FIGPDF      := $(patsubst figures/%.svg,$(BUILD)/figures/%.pdf,$(SVG))
 FIGPNG      := $(patsubst figures/%.svg,$(BUILD)/figures/%.png,$(SVG))
 
-# HTML template: pandoc-toc-sidebar style, vendored locally.
-# Provenance and licence notes: templates/toc-sidebar/README.md
+# HTML template: pandoc-toc-sidebar (upstream), vendored locally.
+# Source: https://github.com/Mushiyo/pandoc-toc-sidebar (see templates/toc-sidebar/README.md)
 HTMLTEMPLATE := templates/toc-sidebar/template.html
-SIDEBAR_BOOT := templates/toc-sidebar/bootstrap.min.css
-SIDEBAR_DASH := templates/toc-sidebar/dashboard.css
-SIDEBAR_IE   := templates/toc-sidebar/ie10-viewport-bug-workaround.css
-OVERRIDES    := templates/toc-sidebar/overrides.css
-HTMLCSS      := $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(OVERRIDES)
-# Fonts are embedded by --embed-resources via the CSS url(...) references.
-HTMLFONTS    := $(wildcard templates/tufte/fonts/*)
+SIDEBAR_BOOT := templates/toc-sidebar/css/bootstrap.min.css
+SIDEBAR_DASH := templates/toc-sidebar/css/dashboard.css
+SIDEBAR_IE   := templates/toc-sidebar/css/ie10-viewport-bug-workaround.css
+SIDEBAR_JQ   := templates/toc-sidebar/js/jquery.min.js
+SIDEBAR_BJS  := templates/toc-sidebar/js/bootstrap.min.js
+SIDEBAR_IEJS := templates/toc-sidebar/js/ie10-viewport-bug-workaround.js
+HTMLASSETS   := $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS)
 
 # lualatex handles Hungarian hyphenation (babel magyar + hyph-hu).
 PDFENGINE ?= lualatex
-# ETbb supports Hungarian accents; Rubik/OpenMono are vendored for the HTML build.
-SERIF ?= ETbb
+# Fonts that ship with TeX Live, so the build does not depend on the OS.
+SERIF ?= TeX Gyre Pagella
 SANS  ?= TeX Gyre Heros
 MONO  ?= DejaVu Sans Mono
 
@@ -82,22 +82,23 @@ $(BUILD)/figures/%.png: figures/%.svg | $(BUILD)
 
 figures: $(FIGPDF) $(FIGPNG)
 
-html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
+html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=3 --section-divs \
-	  --template=$(HTMLTEMPLATE) --css=$(SIDEBAR_BOOT) --css=$(SIDEBAR_DASH) --css=$(SIDEBAR_IE) --css=$(OVERRIDES) --embed-resources \
+	  --template=$(HTMLTEMPLATE) --embed-resources \
 	  -o $(BUILD)/index.html $(CHAPTERS)
-	@echo "Web: $(BUILD)/index.html — TOC-sidebar style, css/fonts/images embedded, opens offline"
+	@echo "Web: $(BUILD)/index.html — pandoc-toc-sidebar, embedded, opens offline"
 
-site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
+site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	@rm -rf $(BUILD)/web
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
 	  --to=chunkedhtml --split-level=1 --chunk-template='%i.html' \
-	  --template=$(HTMLTEMPLATE) --css=bootstrap.min.css --css=dashboard.css --css=ie10-viewport-bug-workaround.css --css=overrides.css \
+	  --template=$(HTMLTEMPLATE) \
 	  -o $(BUILD)/web $(CHAPTERS)
-	@cp $(HTMLCSS) $(BUILD)/web/
-	@mkdir -p $(BUILD)/web/fonts && cp $(HTMLFONTS) $(BUILD)/web/fonts/
+	@mkdir -p $(BUILD)/web/css $(BUILD)/web/js
+	@cp $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_IE) $(BUILD)/web/css/
+	@cp $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS) $(BUILD)/web/js/
 	@if [ -d figures ]; then mkdir -p $(BUILD)/web/figures && cp figures/*.svg $(BUILD)/web/figures/ 2>/dev/null || true; fi
-	@echo "Multi-page site: $(BUILD)/web/index.html (TOC-sidebar style)"
+	@echo "Multi-page site: $(BUILD)/web/index.html (pandoc-toc-sidebar)"
 
 pdf: $(CHAPTERS) figures | $(BUILD)
 	pandoc $(BASE) --number-sections --toc --toc-depth=2 \
@@ -124,14 +125,14 @@ docx: $(CHAPTERS) figures | $(BUILD)
 	@echo "Word: $(BUILD)/$(BOOK).docx"
 
 # Proof build of a single chapter: checks the style and the figures.
-sample: $(HTMLTEMPLATE) $(HTMLCSS) $(HTMLFONTS) figures | $(BUILD)
+sample: $(HTMLTEMPLATE) $(HTMLASSETS) figures | $(BUILD)
 	pandoc $(BASE) -M title="1. A család digitális terve" \
 	  --pdf-engine=$(PDFENGINE) -V documentclass=report -V fontsize=11pt \
 	  -V mainfont="$(SERIF)" -V monofont="$(MONO)" -V lang=hu \
 	  -o $(BUILD)/sample.pdf chapters/01-a-csalad-digitalis-terve.md
 	pandoc $(BASE) -M title="1. A család digitális terve" \
 	  --toc --toc-depth=2 --section-divs \
-	  --template=$(HTMLTEMPLATE) --css=$(SIDEBAR_BOOT) --css=$(SIDEBAR_DASH) --css=$(SIDEBAR_IE) --css=$(OVERRIDES) --embed-resources \
+	  --template=$(HTMLTEMPLATE) --embed-resources \
 	  -o $(BUILD)/sample.html chapters/01-a-csalad-digitalis-terve.md
 	@echo "Proof: $(BUILD)/sample.pdf, $(BUILD)/sample.html"
 

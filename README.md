@@ -15,7 +15,7 @@ open, a decision is pending.
 
 ```sh
 make check         # tools, front matter, links, spelling
-make html          # build/index.html — one file, elegant bootstrap, opens offline
+make html          # build/index.html — one file, pandoc-toc-sidebar, opens offline
 make site          # build/web/ — one page per chapter, same template
 make pdf           # build/normaklub.pdf (needs lualatex)
 make epub          # build/normaklub.epub
@@ -46,9 +46,8 @@ Three skills in `.opencode/skills/` support the work:
 - `pandoc` — conversion recipes, PDF engines, EPUB.
   [Source](https://github.com/eins78/agent-skills), MIT.
 
-The HTML uses the [easy-pandoc-templates](https://github.com/ryangrose/easy-pandoc-templates)
-“elegant bootstrap” template, vendored under `templates/elegant-bootstrap/`. It is
-**GPL-3.0**; read `templates/elegant-bootstrap/README.md` before publishing the website.
+The HTML uses the [pandoc-toc-sidebar](https://github.com/Mushiyo/pandoc-toc-sidebar)
+template, vendored under `templates/toc-sidebar/` (see `templates/toc-sidebar/README.md`).
 
 ## Direction
 
