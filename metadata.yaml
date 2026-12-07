@@ -1,0 +1,23 @@
+# Book metadata, read by every build target (--metadata-file).
+# Key names come from the pandoc templates: https://pandoc.org/MANUAL.html#metadata
+# Values are Hungarian: they are book content, not harness text.
+title: "Normaklub — Internetes biztonság gyerekeknek és szülőknek"
+subtitle: "Kézikönyv az online önvédelem alapjairól"
+author:
+  - "Normaklub szerzői közösség"   # [TODO] real author names
+date: 2026-12-04
+lang: hu-HU
+language: hu
+toc-title: "Tartalomjegyzék"
+lof-title: "Ábrák jegyzéke"
+copyright: "[TODO] licence decision — see spec.md sections 15 and 17"
+description: "Magyar nyelvű, korosztályokra bontott útmutató az internetes magánéletről, a csalások felismeréséről és a gyerekek online védelméről."
+subject: "Digitális biztonság, gyerekek, családok, Magyarország"
+keywords:
+  - "digitális biztonság"
+  - "gyerekek az interneten"
+  - "adathalászat"
+  - "adatvédelem"
+  - "szülői felügyelet"
+# For the EPUB cover and the PDF title page (file still to be made):
+# cover-image: figures/cover.jpg
