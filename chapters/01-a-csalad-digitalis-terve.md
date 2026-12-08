@@ -28,21 +28,20 @@ reviewer: "[TODO]"
 
 # A család digitális terve
 
-Egy tizenegy éves gyerek saját telefont kér a szüleitől. Az osztálytársai este tíz után
-is a játékok chatjén beszélgetnek. A szülő tanácstalan: nem akarja kizárni a gyereket a
+Egy tizenéves gyerek saját telefont kér a szüleitől. Az osztálytársai este tíz után
+is a játékok chatjén beszélgetnek. A szülő tanácstalan, mert nem akarja kizárni a gyereket a
 társaságból, de azt sem szeretné, hogy idegenek írogassanak neki.
 
-Erre nincs egyetlen jó válasz. Módszer viszont van – ezzel kezdődik ez a könyv.
+Erre nincs egyetlen jó válasz. Módszer viszont van – ezzel kezdődik ez a tudásbázis.
 
 ## Előbb a kérdés, aztán a beállítás
 
-Az internetes biztonságról szóló tanácsok legtöbbször egy alkalmazásnál indulnak: ezt
-kapcsold ki, azt tiltsd le. Aztán három hónap múlva megjelenik egy új felület, és
+Az internetes biztonságról szóló tanácsok legtöbbször egy alkalmazásról szólnak: ezt
+kapcsold ki, azt tiltsd le. Aztán három hónap múlva megjelenik egy új verzió és
 kezdhetjük elölről.
 
-Mi másfelől közelítjük meg a kérdést. Előbb döntsd el, **mit** akarsz megvédeni és
-**kitől vagy mitől**, és csak utána válassz eszközt. Ez nem csak jelszavaknál és
-fiókoknál működik. Családi szinten is beválik, és megvan egy közös vacsora alatt.
+Most másfelől közelítjük meg ezt a kérdést. Előbb döntsd el, **mit** akarsz megvédeni, **kitől vagy mitől**, és csak utána válassz eszközt. Ez a módszer nem csak a jelszavaknál és
+az online fiókoknál működik. Akár családi szinten is beválhat, és megvan egy közös vacsora alatt.
 
 > **Figyelem:** Nem lehet mindenkit minden helyzetben megvédeni. Aki ilyet ígér, az vagy
 > nem ért hozzá, vagy el akar adni valamit.
@@ -66,7 +65,7 @@ Válassz egy konkrét helyzetet, és menj végig rajtuk:
 | Kik a szövetségesek? | A párod, a nagyszülők, a többi szülő az osztályból, az osztályfőnök, vagy egy idősebb testvér, aki már ismeri a játékot. |
 
 Ezt a hat kérdést nem elég egyszer megválaszolni, aztán eltenni a fiókba. Ami működik egy
-hatévesnél, az tízévesen már kevés, tizenöt évesen pedig inkább árt. Érdemes időről időre
+hatévesnél, az tízévesen már kevés, tizenöt évesen pedig már inkább árt. Érdemes időről időre
 újra elővenni – már csak azért is, mert közben kialakul a bizalom, és a gyerek hamarabb
 szól, ha valami furcsával találkozik.
 
@@ -91,17 +90,15 @@ helymeghatározás is.
 > biztonságnak, hanem megfigyelésnek éli meg.
 
 **Az alkalmazás szintje.** Az eszközszintű korlátozás nem lát bele az alkalmazások
-belsejébe. A játékoknak és közösségi oldalaknak saját beállításaik vannak: ki írhat a
+belsejébe. A játékoknak és közösségi oldalaknak saját beállításaik vannak, pl.: ki írhat a
 gyereknek, ki láthatja a profilját, milyen szűrők futnak a chaten. Minden fontosabb
 felületen külön érdemes végignézni ezeket.
 
 Egy dolog azonban egyik szinten sem változik: a gyerekek gyorsan megtanulják megkerülni a
-korlátokat, a trükköket pedig tovább is adják egymásnak. A tartalomszűrők ráadásul durván
-vágnak: egy szigorú kategóriatiltás sokszor olyan hasznos oldalakat is elzár, ahol egy
+korlátokat, a trükköket pedig tovább is adják egymásnak. A tartalomszűrők akár túl erősen is korlátozhatnak: egy szigorú kategóriatiltás sokszor olyan hasznos oldalakat is letilt, ahol pl. egy
 kamasz egészségről, testi változásokról vagy lelki segítségről olvasna.
 
-A felügyelet ezért nem helyettesíti a tájékozottságot. Aki érti, hogyan működik egy
-felület, az védekezni is tud rajta. Akit csak tiltással próbálnak megóvni, az előbb-utóbb
+A felügyelet ezért nem helyettesíti a tájékozottságot. Aki érti, hogyan működik egy eszköz vagy egy online felület, az védekezni is tud rajta. Akit csak tiltással próbálnak megóvni, az előbb-utóbb
 egy barátja telefonján vagy az iskolában találkozik ugyanazzal – csak épp
 felkészületlenül.
 
@@ -112,7 +109,7 @@ felkészületlenül.
 
 ## Mi marad rólunk az interneten
 
-Személyes adat nemcsak az, amit egy űrlapon kérnek el. Az is az, amit a családról
+Személyes adat nemcsak az, amit egy űrlapon kérnek el tőlünk. Az is az, amit a családról
 megosztotok: egy fotó az iskolaudvarról, egy videó, amelyen felismerhető a házatok, vagy
 egy nyaralós poszt, amelyből kiderül, mikor nincs otthon senki.
 
@@ -141,7 +138,7 @@ ki ezeket a menüket.
    alvásvédelmi lépés: tíz percnek indult, egy óra lett belőle.
 5. **Értesítések ritkítása**, este pedig „Ne zavarjanak” (csendes) mód beállítása.
 6. **Családi jelszókezelő.** Minden fiókhoz külön jelszó, és egy közös hely a családi
-   belépőknek. Erről a 4. fejezetben írunk részletesen.
+   belépőknek.
 
 ## Ami nem a te kezedben van
 
@@ -205,7 +202,7 @@ Ha közvetlenül akarsz beszélgetést indítani, ezek a kérdések általában 
 
 Egy este alatt megvan a család első digitális terve.
 
-1. Üljetek le, és válaszoljátok meg a hat kérdést egy konkrét eszközre vagy játékra.
+1. Üljetek le, és válaszoljátok meg a hat kérdést egy konkrét eszközre, játékra vagy szolgáltatásra.
 2. Döntsétek el, mit védtek először – ne akarjatok mindent egyszerre megoldani.
 3. Nézzétek át a három szintet: router, eszköz, alkalmazás. Csak ott állítsatok, ahol
    tényleg szükséges.
