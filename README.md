@@ -49,6 +49,20 @@ Three skills in `.opencode/skills/` support the work:
 The HTML uses the [pandoc-toc-sidebar](https://github.com/Mushiyo/pandoc-toc-sidebar)
 template, vendored under `templates/toc-sidebar/` (see `templates/toc-sidebar/README.md`).
 
+## GitHub Pages
+
+The published site is the generated, self-contained HTML (`build/index.html` copied to
+`docs/index.html` by `scripts/build-html.sh`). It needs no network access, no Jekyll and
+no build step to view.
+
+- **Branch deploy (primary):** in the repo settings choose *Settings → Pages →
+  Source: Deploy from a branch*, branch `main`, folder `/docs`. After each manuscript
+  change run `./scripts/build-html.sh` and commit the regenerated `docs/index.html`.
+- **Automatic build (optional):** `.github/workflows/pages.yml` installs pandoc 3.8.3,
+  rebuilds the HTML on every push to `main` and deploys `docs/`. For this path choose
+  *Source: GitHub Actions* instead; it also requires enabling the `pages` and
+  `id-token` permissions, already set in the workflow.
+
 ## Direction
 
 The target is a book a teenager can read alone and a parent puts on the shelf. No

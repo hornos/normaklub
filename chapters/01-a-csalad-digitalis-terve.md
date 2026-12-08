@@ -203,7 +203,7 @@ Ha közvetlenül akarsz beszélgetést indítani, ezek a kérdések általában 
 
 ## Mit tegyél?
 
-> **Mit tegyél:** Egy este alatt megvan a család első digitális terve.
+Egy este alatt megvan a család első digitális terve.
 
 1. Üljetek le, és válaszoljátok meg a hat kérdést egy konkrét eszközre vagy játékra.
 2. Döntsétek el, mit védtek először – ne akarjatok mindent egyszerre megoldani.

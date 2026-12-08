@@ -13,3 +13,6 @@ build/
 # local experiments
 sample-tmp/
 .pandoc-cache/
+
+# stashed drafts, not part of the manuscript
+tbd/

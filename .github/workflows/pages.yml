@@ -20,10 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install pandoc
+      - name: Install pandoc 3
         run: |
-          sudo apt-get update
-          sudo apt-get install -y pandoc
+          # The vendored template uses the pandoc 3 `$table-of-contents$` variable;
+          # apt's pandoc is too old, so install a pinned release.
+          curl -sL -o /tmp/pandoc.deb \
+            https://github.com/jgm/pandoc/releases/download/3.8.3/pandoc-3.8.3-1-amd64.deb
+          sudo dpkg -i /tmp/pandoc.deb
+          pandoc --version | head -1
 
       - name: Build HTML
         run: bash scripts/build-html.sh
