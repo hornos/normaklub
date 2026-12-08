@@ -1,5 +1,12 @@
 /* Readability: limit line length for body text.
-   Bootstrap 3 base is 14px Helvetica/Arial; 72ch ≈ ~66-75 characters per line. */
+   Body set to 18px (Bootstrap 3 default was 14px); 72ch follows the larger
+   font because ch scales with the element's own font size. */
+body {
+  font-size: 18px;
+}
+.sidebar {
+  font-size: 75%;
+}
 .main > * {
   max-width: 72ch;
 }
