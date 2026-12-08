@@ -127,7 +127,7 @@ max-width: 36em;
 .main table,
 .main iframe,
 .main video {
-max-width: 100%;
+max-width: 72ch;
 height: auto;
 }
 .main table {
@@ -135,6 +135,77 @@ width: 100%;
 }
 .main pre {
 overflow-x: auto;
+}
+
+.main blockquote {
+padding: 12px 16px;
+border-left-width: 4px;
+border-left-style: solid;
+border-radius: 4px;
+margin: 1.2rem 0;
+}
+.main blockquote p {
+margin: 0;
+}
+.main .callout-figyelem blockquote {
+background: #fbe4e4; 
+border-left-color: #d97b7b;
+}
+.main .callout-figyelem blockquote strong { color: #8a2f2f; }
+.main .callout-szuloknek blockquote {
+background: #fdf3d3; 
+border-left-color: #e0b83e;
+}
+.main .callout-szuloknek blockquote strong { color: #7d600f; }
+.main .callout-gyakori-hiba blockquote {
+background: #e1eefa; 
+border-left-color: #7aaed4;
+}
+.main .callout-gyakori-hiba blockquote strong { color: #235a83; }
+.main .callout-tipp blockquote {
+background: #e2f3e4; 
+border-left-color: #79c083;
+}
+.main .callout-tipp blockquote strong { color: #2e6b34; }
+
+.main figure img,
+.main p img {
+cursor: zoom-in;
+}
+.lightbox {
+position: fixed;
+inset: 0;
+z-index: 2000;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 2rem;
+background: rgba(20, 20, 20, 0.85);
+}
+.lightbox[hidden] {
+display: none;
+}
+.lightbox img {
+max-width: 92vw;
+max-height: 86vh;
+background: #fff;
+border-radius: 6px;
+box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+cursor: zoom-out;
+}
+.lightbox-close {
+position: absolute;
+top: 0.8rem;
+right: 1.2rem;
+border: 0;
+background: none;
+color: #fff;
+font-size: 2.4rem;
+line-height: 1;
+cursor: pointer;
+}
+body.lightbox-open {
+overflow: hidden;
 }
 </style>
 
@@ -186,9 +257,11 @@ overflow-x: auto;
 <h2 data-number="1.1"><span class="header-section-number">1.1</span> Előbb a kérdés, aztán a beállítás</h2>
 <p>Az internetes biztonságról szóló tanácsok legtöbbször egy alkalmazásnál indulnak: ezt kapcsold ki, azt tiltsd le. Aztán három hónap múlva megjelenik egy új felület, és kezdhetjük elölről.</p>
 <p>Mi másfelől közelítjük meg a kérdést. Előbb döntsd el, <strong>mit</strong> akarsz megvédeni és <strong>kitől vagy mitől</strong>, és csak utána válassz eszközt. Ez nem csak jelszavaknál és fiókoknál működik. Családi szinten is beválik, és megvan egy közös vacsora alatt.</p>
+<div class="callout-figyelem">
 <blockquote>
 <p><strong>Figyelem:</strong> Nem lehet mindenkit minden helyzetben megvédeni. Aki ilyet ígér, az vagy nem ért hozzá, vagy el akar adni valamit.</p>
 </blockquote>
+</div>
 </section>
 <section id="hat-kérdés" class="level2" data-number="1.2">
 <h2 data-number="1.2"><span class="header-section-number">1.2</span> Hat kérdés</h2>
@@ -243,15 +316,19 @@ overflow-x: auto;
 <p>A szülői felügyelet nem egyetlen kapcsoló. Három szinten működik:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <p><strong>A router szintje.</strong> Itt az otthoni hálózaton szűrsz. Letilthatsz bizonyos kategóriákat – például felnőttoldalakat vagy szerencsejátékot –, és blokkolhatsz reklámokat. Két komoly korlátja van. Egyrészt a mobilnetre nem hat, mert ott már nem a te hálózatodon van a telefon. Másrészt a modern készülékek véletlenszerű hálózati címet (MAC-címet) használnak, ezért a router sokszor nem tudja megkülönböztetni, melyik eszköz kié. Ráadásul sok router ezt csak havi díjas előfizetéssel adja.</p>
 <p><strong>Az eszköz szintje.</strong> Az iPhone, az Android, a Windows és a játékkonzolok beépített családi beállításai. Itt szabályozhatod a képernyőidőt, az alkalmazásboltot, a vásárlások tiltását, és azt is, ki hívhatja vagy keresheti a gyereket. Ide tartozik a helymeghatározás is.</p>
+<div class="callout-szuloknek">
 <blockquote>
 <p><strong>Szülőknek:</strong> A helyzetkövetés nem pusztán technikai kérdés. Beszéljétek meg, miért kéred, és azt is, mikor kapcsoljátok ki. Tizenhat évesen sok fiatal ezt már nem biztonságnak, hanem megfigyelésnek éli meg.</p>
 </blockquote>
+</div>
 <p><strong>Az alkalmazás szintje.</strong> Az eszközszintű korlátozás nem lát bele az alkalmazások belsejébe. A játékoknak és közösségi oldalaknak saját beállításaik vannak: ki írhat a gyereknek, ki láthatja a profilját, milyen szűrők futnak a chaten. Minden fontosabb felületen külön érdemes végignézni ezeket.</p>
 <p>Egy dolog azonban egyik szinten sem változik: a gyerekek gyorsan megtanulják megkerülni a korlátokat, a trükköket pedig tovább is adják egymásnak. A tartalomszűrők ráadásul durván vágnak: egy szigorú kategóriatiltás sokszor olyan hasznos oldalakat is elzár, ahol egy kamasz egészségről, testi változásokról vagy lelki segítségről olvasna.</p>
 <p>A felügyelet ezért nem helyettesíti a tájékozottságot. Aki érti, hogyan működik egy felület, az védekezni is tud rajta. Akit csak tiltással próbálnak megóvni, az előbb-utóbb egy barátja telefonján vagy az iskolában találkozik ugyanazzal – csak épp felkészületlenül.</p>
+<div class="callout-gyakori-hiba">
 <blockquote>
 <p><strong>Gyakori hiba:</strong> A fizetős, külső „gyerekfigyelő” alkalmazások, amelyek minden üzenetet, keresést és billentyűleütést naplóznak. Független vizsgálatok szerint ezek gyakran több személyes adathoz férnek hozzá, mint a szülő gondolná, miközben a saját adatbiztonságuk sokszor gyenge.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
 </blockquote>
+</div>
 </section>
 <section id="mi-marad-rólunk-az-interneten" class="level2" data-number="1.4">
 <h2 data-number="1.4"><span class="header-section-number">1.4</span> Mi marad rólunk az interneten</h2>
@@ -286,9 +363,11 @@ overflow-x: auto;
 <li><strong>Mesterséges intelligenciáról szóló rendelet (AI Act).</strong> Tiltja azokat a rendszereket, amelyek sebezhető csoportokat – köztük gyerekeket – káros módon manipulálnak. 2026. december 2-tól kifejezetten vonatkozik azokra a képgenerálókra is, amelyek engedély nélküli intim felvételeket készítenek, valamint a gyermekek szexuális kizsákmányolását ábrázoló tartalmakra.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></li>
 <li><strong>Magyar jogi háttér.</strong> Az Alaptörvény VI. cikke és az Infotv. (2011. évi CXII. törvény) az információs önrendelkezést, az 1997. évi XXXI. törvény pedig a gyermekvédelmet szabályozza. Az ENSZ Gyermekjogi Egyezménye külön is kimondja, hogy a gyereket megilleti a magánélet védelme, és a véleményét figyelembe kell venni.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></li>
 </ul>
+<div class="callout-tipp">
 <blockquote>
 <p><strong>Tipp:</strong> A jog nem azt dönti el, milyen alkalmazást érdemes használni. Azt viszont megmondja, kitől és mit lehet számonkérni, ha baj történik.</p>
 </blockquote>
+</div>
 </section>
 <section id="beszélgetés-nem-kihallgatás" class="level2" data-number="1.8">
 <h2 data-number="1.8"><span class="header-section-number">1.8</span> Beszélgetés, nem kihallgatás</h2>
@@ -301,9 +380,11 @@ overflow-x: auto;
 <li>Mi segítene abban, hogy bátran kérj segítséget, ha valami kellemetlen történik?</li>
 <li>Honnan tudod eldönteni, hogy ami az interneten szembejön, az igaz-e?</li>
 </ul>
+<div class="callout-szuloknek">
 <blockquote>
 <p><strong>Szülőknek:</strong> Az a gyerek, akit nem ellenőriznek, hanem aki mellett ott vannak, sokkal hamarabb szól, ha baj van. Ha ebből a fejezetből csak egy mondat marad meg, ez legyen az.</p>
 </blockquote>
+</div>
 </section>
 <section id="mit-tegyél" class="level2" data-number="1.9">
 <h2 data-number="1.9"><span class="header-section-number">1.9</span> Mit tegyél?</h2>
@@ -431,6 +512,38 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
         for(var i = 0; i < tables.length; ++i){
             tables[i].className += "table table-bordered table-hover";
         }
+    </script>
+    <!-- Minimal dependency-free lightbox: click an image to see it centred and larger. -->
+    <div id="lightbox" class="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Bezárás">×</button>
+      <img alt>
+    </div>
+    <script>
+        (function () {
+            var box = document.getElementById('lightbox');
+            var big = box.querySelector('img');
+            var images = document.querySelectorAll('.main figure img, .main p img');
+            function openImage(src, alt) {
+                big.src = src;
+                big.alt = alt || '';
+                box.hidden = false;
+                document.body.classList.add('lightbox-open');
+            }
+            function close() {
+                box.hidden = true;
+                big.removeAttribute('src');
+                document.body.classList.remove('lightbox-open');
+            }
+            for (var i = 0; i < images.length; i++) {
+                images[i].addEventListener('click', function () {
+                    openImage(this.getAttribute('src'), this.getAttribute('alt'));
+                });
+            }
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !box.hidden) close();
+            });
+        })();
     </script>
   </body>
 </html>

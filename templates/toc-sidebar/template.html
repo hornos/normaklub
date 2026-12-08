@@ -101,6 +101,38 @@ $body$
             tables[i].className += "table table-bordered table-hover";
         }
     </script>
+    <!-- Minimal dependency-free lightbox: click an image to see it centred and larger. -->
+    <div id="lightbox" class="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Bezárás">&times;</button>
+      <img alt="">
+    </div>
+    <script>
+        (function () {
+            var box = document.getElementById('lightbox');
+            var big = box.querySelector('img');
+            var images = document.querySelectorAll('.main figure img, .main p img');
+            function openImage(src, alt) {
+                big.src = src;
+                big.alt = alt || '';
+                box.hidden = false;
+                document.body.classList.add('lightbox-open');
+            }
+            function close() {
+                box.hidden = true;
+                big.removeAttribute('src');
+                document.body.classList.remove('lightbox-open');
+            }
+            for (var i = 0; i < images.length; i++) {
+                images[i].addEventListener('click', function () {
+                    openImage(this.getAttribute('src'), this.getAttribute('alt'));
+                });
+            }
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !box.hidden) close();
+            });
+        })();
+    </script>
 $for(include-after)$
   $include-after$
 $endfor$
