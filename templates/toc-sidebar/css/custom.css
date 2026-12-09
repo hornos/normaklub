@@ -153,7 +153,9 @@ section[id^="források"].level2 {
   font-size: 80%;
 }
 .footnotes-toggle {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   margin: 0 0 0.6rem 0;
   padding: 0.2rem 0.6rem;
   font-size: 13px;
@@ -168,10 +170,23 @@ section[id^="források"].level2 {
 .footnotes-toggle:focus {
   background: #e9e9e9;
 }
+.footnotes-arrow {
+  display: inline-block;
+  width: 0.9em;
+  font-size: 14px;
+  line-height: 1;
+}
 .collapsible-collapsed > :not(h2):not(h3):not(.footnotes-toggle) {
   display: none !important;
 }
 /* When the whole section is the footnotes block (no heading inside), hide everything but toggle. */
 section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
   display: none !important;
+}
+
+/* Chapter attribution note at the very bottom (kept outside collapsible source blocks). */
+.chapter-attribution {
+  margin-top: 1.5rem;
+  font-size: 90%;
+  color: #555;
 }

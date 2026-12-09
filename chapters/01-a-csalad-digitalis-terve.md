@@ -274,8 +274,10 @@ Két kérdés, amelyet már ma este átgondolhattok:
 [^7]: Nemzeti Média- és Hírközlési Hatóság, Internet Hotline:
     https://nmhh.hu/internethotline/ (megtekintve: 2026. december 4.).
 
----
+<div class="chapter-attribution">
 
 *A fejezet az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának
 „Online Privacy for Parents and Youth” modulja alapján készült, annak CC BY licence szerint
 átdolgozva, magyar és uniós jogi háttérrel kiegészítve.*
+
+</div>

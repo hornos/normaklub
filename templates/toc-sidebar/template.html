@@ -206,13 +206,14 @@ $body$
             });
         })();
 
-        /* Források / footnotes: collapsed by default, with a small toggle. */
+        /* Források / footnotes: collapsed by default, with an arrow toggle. */
         (function () {
             function hasContent(sec) {
                 var nodes = sec.children;
                 for (var i = 0; i < nodes.length; i++) {
                     var n = nodes[i];
                     if (n.classList && n.classList.contains('footnotes-toggle')) continue;
+                    if (n.classList && n.classList.contains('chapter-attribution')) continue;
                     if (/^H[1-6]$$/.test(n.tagName)) continue;
                     if (n.tagName === 'HR') continue;
                     if ((n.textContent || '').trim().length > 0) return true;
@@ -228,9 +229,10 @@ $body$
                 btn.type = 'button';
                 btn.className = 'footnotes-toggle';
                 btn.setAttribute('aria-expanded', 'false');
-                btn.textContent = label + ' megjelenítése';
+                btn.innerHTML = '<span class="footnotes-arrow" aria-hidden="true">&#9656;</span><span class="footnotes-label">' + label + '</span>';
                 var heading = sec.querySelector('h2, h3, h4, h5, h6');
                 if (heading) {
+                    heading.style.display = 'none';
                     heading.insertAdjacentElement('afterend', btn);
                 } else {
                     sec.insertBefore(btn, sec.firstChild);
@@ -238,7 +240,8 @@ $body$
                 btn.addEventListener('click', function () {
                     var collapsed = sec.classList.toggle('collapsible-collapsed');
                     btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-                    btn.textContent = collapsed ? (label + ' megjelenítése') : (label + ' elrejtése');
+                    var arrow = btn.querySelector('.footnotes-arrow');
+                    if (arrow) arrow.innerHTML = collapsed ? '&#9656;' : '&#9662;';
                 });
             }
             var footnotes = document.querySelectorAll('section.footnotes');
@@ -249,6 +252,25 @@ $body$
             for (var j = 0; j < sources.length; j++) {
                 if (sources[j].classList.contains('footnotes')) continue;
                 makeCollapsible(sources[j], 'Források');
+            }
+
+            // Move chapter attribution note(s) below the footnotes block (very bottom).
+            var attributions = document.querySelectorAll('.chapter-attribution');
+            var mainEl = document.querySelector('.main');
+            if (mainEl && attributions.length) {
+                var wrap = document.createElement('div');
+                wrap.className = 'chapter-attributions';
+                wrap.style.maxWidth = '72ch';
+                wrap.style.marginTop = '1rem';
+                for (var k = 0; k < attributions.length; k++) {
+                    wrap.appendChild(attributions[k]);
+                }
+                var foot = mainEl.querySelector('section.footnotes');
+                if (foot && foot.parentNode) {
+                    foot.parentNode.insertBefore(wrap, foot.nextSibling);
+                } else {
+                    mainEl.appendChild(wrap);
+                }
             }
         })();
     </script>
