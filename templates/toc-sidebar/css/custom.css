@@ -146,3 +146,32 @@ body.lightbox-open {
     padding-bottom: 0;
   }
 }
+
+/* Footnotes / Források: smaller and collapsible (collapsed by default). */
+section.footnotes,
+section[id^="források"].level2 {
+  font-size: 80%;
+}
+.footnotes-toggle {
+  display: inline-block;
+  margin: 0 0 0.6rem 0;
+  padding: 0.2rem 0.6rem;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #444;
+  background: #f3f3f3;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.footnotes-toggle:hover,
+.footnotes-toggle:focus {
+  background: #e9e9e9;
+}
+.collapsible-collapsed > :not(h2):not(h3):not(.footnotes-toggle) {
+  display: none !important;
+}
+/* When the whole section is the footnotes block (no heading inside), hide everything but toggle. */
+section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
+  display: none !important;
+}

@@ -205,6 +205,52 @@ $body$
                 if (e.key === 'Escape' && !box.hidden) close();
             });
         })();
+
+        /* Források / footnotes: collapsed by default, with a small toggle. */
+        (function () {
+            function hasContent(sec) {
+                var nodes = sec.children;
+                for (var i = 0; i < nodes.length; i++) {
+                    var n = nodes[i];
+                    if (n.classList && n.classList.contains('footnotes-toggle')) continue;
+                    if (/^H[1-6]$$/.test(n.tagName)) continue;
+                    if (n.tagName === 'HR') continue;
+                    if ((n.textContent || '').trim().length > 0) return true;
+                }
+                return false;
+            }
+            function makeCollapsible(sec, label) {
+                if (!sec || sec.dataset.collapsible) return;
+                if (!hasContent(sec)) return;
+                sec.dataset.collapsible = 'true';
+                sec.classList.add('collapsible-collapsed');
+                var btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'footnotes-toggle';
+                btn.setAttribute('aria-expanded', 'false');
+                btn.textContent = label + ' megjelenítése';
+                var heading = sec.querySelector('h2, h3, h4, h5, h6');
+                if (heading) {
+                    heading.insertAdjacentElement('afterend', btn);
+                } else {
+                    sec.insertBefore(btn, sec.firstChild);
+                }
+                btn.addEventListener('click', function () {
+                    var collapsed = sec.classList.toggle('collapsible-collapsed');
+                    btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+                    btn.textContent = collapsed ? (label + ' megjelenítése') : (label + ' elrejtése');
+                });
+            }
+            var footnotes = document.querySelectorAll('section.footnotes');
+            for (var i = 0; i < footnotes.length; i++) {
+                makeCollapsible(footnotes[i], 'Források');
+            }
+            var sources = document.querySelectorAll('section.level2[id^="források"]');
+            for (var j = 0; j < sources.length; j++) {
+                if (sources[j].classList.contains('footnotes')) continue;
+                makeCollapsible(sources[j], 'Források');
+            }
+        })();
     </script>
 $for(include-after)$
   $include-after$
