@@ -324,6 +324,25 @@ margin-left: 19.17%;
 width: 19.17%;
 }
 }
+
+.navbar-top-row {
+display: flex;
+align-items: center;
+}
+.navbar-top-row > [class*="col-"] {
+float: none;
+}
+.navbar-brand-col .navbar-header {
+float: none;
+}
+.navbar-brand-col .navbar-brand {
+float: none;
+display: inline-block;
+padding-top: 10px;
+padding-bottom: 10px;
+height: auto;
+line-height: 30px;
+}
 </style>
 
 
@@ -334,14 +353,14 @@ width: 19.17%;
   <body>
     <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container-fluid">
-        <div class="row">
-          <div class="col-sm-3 col-md-2 navbar-chapter-col">
+        <div class="row navbar-top-row">
+          <div class="col-xs-6 col-sm-3 col-md-2 navbar-chapter-col">
             <label class="chapter-select-label" for="chapter-select">Fejezet</label>
             <select id="chapter-select" class="form-control chapter-select" aria-label="Fejezet kiválasztása">
               <option value="__all__">Minden fejezet</option>
             </select>
           </div>
-          <div class="col-sm-9 col-md-10">
+          <div class="col-xs-6 col-sm-9 col-md-10 navbar-brand-col">
             <div class="navbar-header">
               <a class="navbar-brand" href="#">Normaklub</a>
             </div>

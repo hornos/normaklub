@@ -226,3 +226,23 @@ section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
     width: 19.17%;
   }
 }
+
+/* Keep chapter selector and brand on the same row. */
+.navbar-top-row {
+  display: flex;
+  align-items: center;
+}
+.navbar-top-row > [class*="col-"] {
+  float: none;
+}
+.navbar-brand-col .navbar-header {
+  float: none;
+}
+.navbar-brand-col .navbar-brand {
+  float: none;
+  display: inline-block;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  height: auto;
+  line-height: 30px;
+}
