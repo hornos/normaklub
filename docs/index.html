@@ -888,6 +888,13 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
                     var tocLi = tocItemForChapter(sec.id);
                     if (tocLi) tocLi.style.display = on ? '' : 'none';
                 });
+                var attrs = document.querySelectorAll('.chapter-attribution[data-chapter-id]');
+                for (var i = 0; i < attrs.length; i++) {
+                    var onAttr = showAll || attrs[i].getAttribute('data-chapter-id') === chapterId;
+                    attrs[i].style.display = onAttr ? '' : 'none';
+                }
+                var foot = document.querySelector('section.footnotes');
+                if (foot) foot.style.display = showAll ? '' : 'none';
             }
 
             function chapterForHash(hash) {
@@ -1016,7 +1023,10 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
                 wrap.style.maxWidth = '72ch';
                 wrap.style.marginTop = '1rem';
                 for (var k = 0; k < attributions.length; k++) {
-                    wrap.appendChild(attributions[k]);
+                    var attr = attributions[k];
+                    var sec = attr.closest ? attr.closest('section.level1') : null;
+                    if (sec && sec.id) attr.setAttribute('data-chapter-id', sec.id);
+                    wrap.appendChild(attr);
                 }
                 var foot = mainEl.querySelector('section.footnotes');
                 if (foot && foot.parentNode) {
