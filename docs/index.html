@@ -1028,6 +1028,11 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
                     if (sec && sec.id) attr.setAttribute('data-chapter-id', sec.id);
                     wrap.appendChild(attr);
                 }
+                // Hide now-empty Források sections left behind after moving attribution.
+                var srcSections = document.querySelectorAll('section.level2[id^="források"]');
+                for (var s = 0; s < srcSections.length; s++) {
+                    if (!hasContent(srcSections[s])) srcSections[s].style.display = 'none';
+                }
                 var foot = mainEl.querySelector('section.footnotes');
                 if (foot && foot.parentNode) {
                     foot.parentNode.insertBefore(wrap, foot.nextSibling);
