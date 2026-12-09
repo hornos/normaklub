@@ -50,13 +50,13 @@ Három nagy platformot veszünk végig: Facebook, YouTube, TikTok. Nem azért, m
 A Facebook, a YouTube és a TikTok nem csak alkalmazások. Platformok: olyan online terek, ahol felhasználók, tartalomkészítők, hirdetők és fejlesztők találkoznak. Ettől lesznek hasznosak – és ettől nehéz őket elhagyni.
 
 | Fogalom | Rövid leírás |
-|---|---|
-| Közvetlen hálózati hatás | A platform annál értékesebb, minél több veled azonos típusú felhasználó van rajta. Például egy üzenetküldő annál hasznosabb, minél több barátod használja. |
-| Közvetett hálózati hatás | A platform egyik csoportnak azért lesz értékesebb, mert a másik csoport nő. Például több néző több videóst vonz, több videós pedig több nézőt. |
-| Negatív hálózati hatás | A túl sok felhasználó vagy tartalom ronthatja az élményt. Ilyen a zsúfoltság, a zaklató kommentek vagy a túl sok reklám. |
-| Lendkerék-hatás | Öngerjesztő kör: több felhasználó jobb platformot jelent, a jobb platform még több felhasználót hoz. |
-| Lock-in effect (kizárólagosság) | Nehéz kilépni, mert a kapcsolatok, üzenetek, fotók és megszokások a platformhoz kötnek. Az átvitel sokszor kényelmetlen vagy nem is lehetséges. |
-| „A győztes mindent visz” piac | Ha a hálózati hatás nagyon erős, egyetlen platform szerezheti meg a piac nagy részét. Ilyenkor a felhasználónak kevesebb valódi alternatívája marad. |
+|------------------------------|----------------------------------------------------------------------|
+| **Közvetlen hálózati hatás** | A platform annál értékesebb, minél több veled azonos típusú felhasználó van rajta. Például egy üzenetküldő annál hasznosabb, minél több barátod használja. |
+| **Közvetett hálózati hatás** | A platform egyik csoportnak azért lesz értékesebb, mert a másik csoport nő. Például több néző több videóst vonz, több videós pedig több nézőt. |
+| **Negatív hálózati hatás** | A túl sok felhasználó vagy tartalom ronthatja az élményt. Ilyen a zsúfoltság, a zaklató kommentek vagy a túl sok reklám. |
+| **Lendkerék-hatás** | Öngerjesztő kör: több felhasználó jobb platformot jelent, a jobb platform még több felhasználót hoz. |
+| **Lock-in effect (kizárólagosság)** | Nehéz kilépni, mert a kapcsolatok, üzenetek, fotók és megszokások a platformhoz kötnek. Az átvitel sokszor kényelmetlen vagy nem is lehetséges. |
+| **„A győztes mindent visz” piac** | Ha a hálózati hatás nagyon erős, egyetlen platform szerezheti meg a piac nagy részét. Ilyenkor a felhasználónak kevesebb valódi alternatívája marad. |
 
 Ez a biztonságnál is számít. Ha egy szolgáltatás nehezen lecserélhető, a beállításaid, az értesítéseid és az adatvédelmi döntéseid még fontosabbak lesznek.
 

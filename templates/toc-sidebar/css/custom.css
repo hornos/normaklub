@@ -190,3 +190,10 @@ section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
   font-size: 90%;
   color: #555;
 }
+
+/* 2.1 platform table: first column narrower and bold. */
+#hogyan-működnek-az-online-platformok table th:first-child,
+#hogyan-működnek-az-online-platformok table td:first-child {
+  width: 30%;
+  font-weight: 700;
+}
