@@ -56,13 +56,13 @@ de egy családban ugyanúgy használható.
 Válassz egy konkrét helyzetet, és menj végig rajtuk:
 
 | Kérdés | Példa egy tizenegy évesnél |
-|---|---|
-| Mit védünk? | A gyerek nyugalmát, magánéletét és alvását: este pihenjen, ne költsön el pénzt feleslegesen, és ne beszélgessen idegenekkel. |
-| Kitől vagy mitől? | Ismeretlen játékosoktól a chaten, a játékon belüli bolttól, az adatgyűjtő reklámcégektől, és magának a játéknak a felépítésétől, amely minél tovább bent akarja tartani. |
-| Mekkora a kár, ha baj történik? | A pár száz forintos, felesleges játékbeli vásárlástól egészen addig, hogy valaki hónapokig épít ki bizalmat a gyerekkel rossz szándékkal. |
-| Mennyire valószínű? | Bizonyos játékokban gyakoriak az idegenek üzenetei. Nem kell találgatni: kérdezd meg a gyereket és a barátait, mi szokott történni. |
-| Mennyit ér meg? | Annyit mindenképp, hogy egy este leülj, kipróbáld a játékot, és átnézd a beállításait. |
-| Kik a szövetségesek? | A párod, a nagyszülők, a többi szülő az osztályból, az osztályfőnök, vagy egy idősebb testvér, aki már ismeri a játékot. |
+|------------------------------|----------------------------------------------------------------------|
+| **Mit védünk?** | A gyerek nyugalmát, magánéletét és alvását: este pihenjen, ne költsön el pénzt feleslegesen, és ne beszélgessen idegenekkel. |
+| **Kitől vagy mitől?** | Ismeretlen játékosoktól a chaten, a játékon belüli bolttól, az adatgyűjtő reklámcégektől, és magának a játéknak a felépítésétől, amely minél tovább bent akarja tartani. |
+| **Mekkora a kár, ha baj történik?** | A pár száz forintos, felesleges játékbeli vásárlástól egészen addig, hogy valaki hónapokig épít ki bizalmat a gyerekkel rossz szándékkal. |
+| **Mennyire valószínű?** | Bizonyos játékokban gyakoriak az idegenek üzenetei. Nem kell találgatni: kérdezd meg a gyereket és a barátait, mi szokott történni. |
+| **Mennyit ér meg?** | Annyit mindenképp, hogy egy este leülj, kipróbáld a játékot, és átnézd a beállításait. |
+| **Kik a szövetségesek?** | A párod, a nagyszülők, a többi szülő az osztályból, az osztályfőnök, vagy egy idősebb testvér, aki már ismeri a játékot. |
 
 Ezt a hat kérdést nem elég egyszer megválaszolni, aztán eltenni a fiókba. Ami működik egy
 hatévesnél, az tízévesen már kevés, tizenöt évesen pedig már inkább árt. Érdemes időről időre

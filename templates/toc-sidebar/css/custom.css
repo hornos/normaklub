@@ -192,9 +192,37 @@ section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
   color: #555;
 }
 
-/* 2.1 platform table: first column narrower and bold. */
+/* Platform/overview tables: first column narrower and bold. */
 #hogyan-működnek-az-online-platformok table th:first-child,
-#hogyan-működnek-az-online-platformok table td:first-child {
+#hogyan-működnek-az-online-platformok table td:first-child,
+#hat-kérdés table th:first-child,
+#hat-kérdés table td:first-child {
   width: 30%;
   font-weight: 700;
+}
+
+/* Sidebar 15% wider than the default Bootstrap 3 col-sm-3 / col-md-2 widths. */
+@media (min-width: 768px) {
+  #sidebar.col-sm-3 {
+    width: 28.75%; /* 25% * 1.15 */
+  }
+  .main.col-sm-9.col-sm-offset-3 {
+    width: 71.25%;
+    margin-left: 28.75%;
+  }
+  .navbar-chapter-col.col-sm-3 {
+    width: 28.75%;
+  }
+}
+@media (min-width: 992px) {
+  #sidebar.col-md-2 {
+    width: 19.17%; /* 16.6667% * 1.15 */
+  }
+  .main.col-md-10.col-md-offset-2 {
+    width: 80.83%;
+    margin-left: 19.17%;
+  }
+  .navbar-chapter-col.col-md-2 {
+    width: 19.17%;
+  }
 }

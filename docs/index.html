@@ -293,9 +293,36 @@ color: #555;
 }
 
 #hogyan-működnek-az-online-platformok table th:first-child,
-#hogyan-működnek-az-online-platformok table td:first-child {
+#hogyan-működnek-az-online-platformok table td:first-child,
+#hat-kérdés table th:first-child,
+#hat-kérdés table td:first-child {
 width: 30%;
 font-weight: 700;
+}
+
+@media (min-width: 768px) {
+#sidebar.col-sm-3 {
+width: 28.75%; 
+}
+.main.col-sm-9.col-sm-offset-3 {
+width: 71.25%;
+margin-left: 28.75%;
+}
+.navbar-chapter-col.col-sm-3 {
+width: 28.75%;
+}
+}
+@media (min-width: 992px) {
+#sidebar.col-md-2 {
+width: 19.17%; 
+}
+.main.col-md-10.col-md-offset-2 {
+width: 80.83%;
+margin-left: 19.17%;
+}
+.navbar-chapter-col.col-md-2 {
+width: 19.17%;
+}
 }
 </style>
 
@@ -407,8 +434,8 @@ font-weight: 700;
 <p>Válassz egy konkrét helyzetet, és menj végig rajtuk:</p>
 <table>
 <colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<col style="width: 30%" />
+<col style="width: 70%" />
 </colgroup>
 <thead>
 <tr>
@@ -418,27 +445,27 @@ font-weight: 700;
 </thead>
 <tbody>
 <tr>
-<td>Mit védünk?</td>
+<td><strong>Mit védünk?</strong></td>
 <td>A gyerek nyugalmát, magánéletét és alvását: este pihenjen, ne költsön el pénzt feleslegesen, és ne beszélgessen idegenekkel.</td>
 </tr>
 <tr>
-<td>Kitől vagy mitől?</td>
+<td><strong>Kitől vagy mitől?</strong></td>
 <td>Ismeretlen játékosoktól a chaten, a játékon belüli bolttól, az adatgyűjtő reklámcégektől, és magának a játéknak a felépítésétől, amely minél tovább bent akarja tartani.</td>
 </tr>
 <tr>
-<td>Mekkora a kár, ha baj történik?</td>
+<td><strong>Mekkora a kár, ha baj történik?</strong></td>
 <td>A pár száz forintos, felesleges játékbeli vásárlástól egészen addig, hogy valaki hónapokig épít ki bizalmat a gyerekkel rossz szándékkal.</td>
 </tr>
 <tr>
-<td>Mennyire valószínű?</td>
+<td><strong>Mennyire valószínű?</strong></td>
 <td>Bizonyos játékokban gyakoriak az idegenek üzenetei. Nem kell találgatni: kérdezd meg a gyereket és a barátait, mi szokott történni.</td>
 </tr>
 <tr>
-<td>Mennyit ér meg?</td>
+<td><strong>Mennyit ér meg?</strong></td>
 <td>Annyit mindenképp, hogy egy este leülj, kipróbáld a játékot, és átnézd a beállításait.</td>
 </tr>
 <tr>
-<td>Kik a szövetségesek?</td>
+<td><strong>Kik a szövetségesek?</strong></td>
 <td>A párod, a nagyszülők, a többi szülő az osztályból, az osztályfőnök, vagy egy idősebb testvér, aki már ismeri a játékot.</td>
 </tr>
 </tbody>
