@@ -45,18 +45,20 @@ Három nagy platformot veszünk végig: Facebook, YouTube, TikTok. Nem azért, m
 
 > **Tipp:** Ne egyszerre állíts be mindent. Válassz egy platformot, szánj rá tíz percet, és csináld meg együtt azzal, aki használja. A közös beállítás többet ér, mint a titokban átkapcsolt kapcsoló.
 
-## Mielőtt belekezdesz
+## Hogyan működnek az online platformok?
 
-Van néhány beállítás, amelyik nem egyetlen apphoz kötődik, mégis sokat számít. Ezeket érdemes először megcsinálni, utána jöhetnek a platformok.
+A Facebook, a YouTube és a TikTok nem csak alkalmazások. Platformok: olyan online terek, ahol felhasználók, tartalomkészítők, hirdetők és fejlesztők találkoznak. Ettől lesznek hasznosak – és ettől nehéz őket elhagyni.
 
-- **Reklámazonosító kikapcsolása** a telefon beállításaiban. A 13 év alatti gyerekfiókokban jellemzően nincs ilyen azonosító, de 13 és 17 év között már lehet. Ha van, érdemes kikapcsolni vagy korlátozni.
-- **Alkalmazás-engedélyek átnézése.** Fényképek, mikrofon, kamera, helyadatok. A legtöbb alkalmazásnak nincs szüksége mindegyikre, a pontos helyadatra pedig szinte sosem. Ha egy funkció enélkül is működik, nem kell megadni.
-- **Követésblokkoló a böngészőbe.** Ilyen például az EFF ingyenes Privacy Badger kiegészítője. Segít csökkenteni, hogy a weboldalak és hirdetők kövessenek.
-- **Automatikus lejátszás kikapcsolása** a videós oldalakon. Ez nem biztonsági, hanem alvásvédelmi lépés: tíz percnek indult, egy óra lett belőle.
-- **Értesítések ritkítása,** este pedig „Ne zavarjanak” mód. A kevesebb értesítés kevesebb reflexes visszanyitást jelent.
-- **Családi jelszókezelő.** Minden fiókhoz külön jelszó, és egy közös hely a családi belépőknek.
+| Fogalom | Rövid leírás |
+|---|---|
+| Közvetlen hálózati hatás | A platform annál értékesebb, minél több veled azonos típusú felhasználó van rajta. Például egy üzenetküldő annál hasznosabb, minél több barátod használja. |
+| Közvetett hálózati hatás | A platform egyik csoportnak azért lesz értékesebb, mert a másik csoport nő. Például több néző több videóst vonz, több videós pedig több nézőt. |
+| Negatív hálózati hatás | A túl sok felhasználó vagy tartalom ronthatja az élményt. Ilyen a zsúfoltság, a zaklató kommentek vagy a túl sok reklám. |
+| Lendkerék-hatás | Öngerjesztő kör: több felhasználó jobb platformot jelent, a jobb platform még több felhasználót hoz. |
+| Lock-in effect (kizárólagosság) | Nehéz kilépni, mert a kapcsolatok, üzenetek, fotók és megszokások a platformhoz kötnek. Az átvitel sokszor kényelmetlen vagy nem is lehetséges. |
+| „A győztes mindent visz” piac | Ha a hálózati hatás nagyon erős, egyetlen platform szerezheti meg a piac nagy részét. Ilyenkor a felhasználónak kevesebb valódi alternatívája marad. |
 
-> **Szülőknek:** Ezek a lépések nem helyettesítik a beszélgetést. Azt adják meg, hogy a beszélgetésnek legyen értelme: kevesebb meglepetés, kevesebb nyomás, több átlátható döntés.
+Ez a biztonságnál is számít. Ha egy szolgáltatás nehezen lecserélhető, a beállításaid, az értesítéseid és az adatvédelmi döntéseid még fontosabbak lesznek.
 
 ## Facebook
 
