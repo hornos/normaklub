@@ -1,7 +1,17 @@
 <nav class="navbar navbar-inverse navbar-fixed-top">
   <div class="container-fluid">
-    <div class="navbar-header">
-      <a class="navbar-brand" href="#">Normaklub</a>
+    <div class="row">
+      <div class="col-sm-3 col-md-2 navbar-chapter-col">
+        <label class="chapter-select-label" for="chapter-select">Fejezet</label>
+        <select id="chapter-select" class="form-control chapter-select" aria-label="Fejezet kiválasztása">
+          <option value="__all__">Minden fejezet</option>
+        </select>
+      </div>
+      <div class="col-sm-9 col-md-10">
+        <div class="navbar-header">
+          <a class="navbar-brand" href="#">Normaklub</a>
+        </div>
+      </div>
     </div>
   </div>
 </nav>

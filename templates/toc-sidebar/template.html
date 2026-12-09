@@ -100,6 +100,79 @@ $body$
         for(var i = 0; i < tables.length; ++i){
             tables[i].className += "table table-bordered table-hover";
         }
+
+        /* Chapter selector: show only the selected chapter in the main view and
+           filter the sidebar TOC to the same chapter. Default: first chapter. */
+        (function () {
+            var select = document.getElementById('chapter-select');
+            if (!select) return;
+            var chapters = Array.prototype.slice.call(
+                document.querySelectorAll('.main > section.level1[id]')
+            );
+            if (!chapters.length) return;
+
+            function tocItemForChapter(chapterId) {
+                var link = document.querySelector('#sidebar a[href="#' + CSS.escape(chapterId) + '"]');
+                if (!link) return null;
+                var li = link.closest('li');
+                return li || null;
+            }
+
+            chapters.forEach(function (sec) {
+                var h = sec.querySelector('h1, h2, h3');
+                var title = h ? h.textContent.replace(/\s+/g, ' ').trim() : sec.id;
+                var opt = document.createElement('option');
+                opt.value = sec.id;
+                opt.textContent = title;
+                select.appendChild(opt);
+            });
+
+            function showChapter(chapterId) {
+                var showAll = chapterId === '__all__';
+                chapters.forEach(function (sec) {
+                    var on = showAll || sec.id === chapterId;
+                    sec.style.display = on ? '' : 'none';
+                    var tocLi = tocItemForChapter(sec.id);
+                    if (tocLi) tocLi.style.display = on ? '' : 'none';
+                });
+            }
+
+            function chapterForHash(hash) {
+                if (!hash) return null;
+                var id = hash.replace(/^#/, '');
+                var target = document.getElementById(id);
+                if (!target) return null;
+                var sec = target.closest ? target.closest('section.level1') : null;
+                if (sec && sec.id) return sec.id;
+                for (var i = 0; i < chapters.length; i++) {
+                    if (chapters[i].id === id) return id;
+                }
+                return null;
+            }
+
+            var initial = chapterForHash(window.location.hash) || chapters[0].id;
+            select.value = initial;
+            showChapter(initial);
+
+            select.addEventListener('change', function () {
+                showChapter(select.value);
+                if (select.value !== '__all__') {
+                    history.replaceState(null, '', '#' + select.value);
+                    window.scrollTo(0, 0);
+                } else {
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            window.addEventListener('hashchange', function () {
+                var ch = chapterForHash(window.location.hash);
+                if (ch && ch !== select.value) {
+                    select.value = ch;
+                    showChapter(ch);
+                }
+            });
+        })();
     </script>
     <!-- Minimal dependency-free lightbox: click an image to see it centred and larger. -->
     <div id="lightbox" class="lightbox" hidden>

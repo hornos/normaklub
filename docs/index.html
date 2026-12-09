@@ -213,6 +213,41 @@ cursor: pointer;
 body.lightbox-open {
 overflow: hidden;
 }
+
+.navbar-chapter-col {
+padding-top: 8px;
+padding-bottom: 8px;
+}
+.chapter-select-label {
+position: absolute;
+width: 1px;
+height: 1px;
+padding: 0;
+margin: -1px;
+overflow: hidden;
+clip: rect(0, 0, 0, 0);
+white-space: nowrap;
+border: 0;
+}
+.chapter-select {
+width: 100%;
+max-width: 100%;
+height: 34px;
+font-size: 14px;
+background-color: #2f2f2f;
+color: #f5f5f5;
+border-color: #555;
+}
+.chapter-select:focus {
+border-color: #79a9d1;
+box-shadow: none;
+}
+@media (max-width: 767px) {
+.navbar-chapter-col {
+padding-top: 8px;
+padding-bottom: 0;
+}
+}
 </style>
 
 
@@ -223,8 +258,18 @@ overflow: hidden;
   <body>
     <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container-fluid">
-        <div class="navbar-header">
-          <a class="navbar-brand" href="#">Normaklub</a>
+        <div class="row">
+          <div class="col-sm-3 col-md-2 navbar-chapter-col">
+            <label class="chapter-select-label" for="chapter-select">Fejezet</label>
+            <select id="chapter-select" class="form-control chapter-select" aria-label="Fejezet kiválasztása">
+              <option value="__all__">Minden fejezet</option>
+            </select>
+          </div>
+          <div class="col-sm-9 col-md-10">
+            <div class="navbar-header">
+              <a class="navbar-brand" href="#">Normaklub</a>
+            </div>
+          </div>
         </div>
       </div>
     </nav>
@@ -250,6 +295,40 @@ overflow: hidden;
           <li><a href="#gondolkodj-előre" id="toc-gondolkodj-előre"><span class="toc-section-number">1.10</span> Gondolkodj előre</a></li>
           <li><a href="#hova-fordulhatsz" id="toc-hova-fordulhatsz"><span class="toc-section-number">1.11</span> Hova fordulhatsz?</a></li>
           <li><a href="#források" id="toc-források"><span class="toc-section-number">1.12</span> Források</a></li>
+          </ul></li>
+          <li><a href="#online-platformok-biztonsági-beállítások" id="toc-online-platformok-biztonsági-beállítások"><span class="toc-section-number">2</span> Online platformok: biztonsági beállítások</a>
+          <ul>
+          <li><a href="#mielőtt-belekezdesz" id="toc-mielőtt-belekezdesz"><span class="toc-section-number">2.1</span> Mielőtt belekezdesz</a></li>
+          <li><a href="#facebook" id="toc-facebook"><span class="toc-section-number">2.2</span> Facebook</a>
+          <ul>
+          <li><a href="#ki-láthatja-amit-posztolsz" id="toc-ki-láthatja-amit-posztolsz"><span class="toc-section-number">2.2.1</span> 1. Ki láthatja, amit posztolsz?</a></li>
+          <li><a href="#ki-talál-meg-és-ki-írhat-neked" id="toc-ki-talál-meg-és-ki-írhat-neked"><span class="toc-section-number">2.2.2</span> 2. Ki talál meg, és ki írhat neked?</a></li>
+          <li><a href="#címkék-és-profilvédelem" id="toc-címkék-és-profilvédelem"><span class="toc-section-number">2.2.3</span> 3. Címkék és profilvédelem</a></li>
+          <li><a href="#helyadatok-és-hirdetések" id="toc-helyadatok-és-hirdetések"><span class="toc-section-number">2.2.4</span> 4. Helyadatok és hirdetések</a></li>
+          <li><a href="#biztonság-jelszó-és-belépés" id="toc-biztonság-jelszó-és-belépés"><span class="toc-section-number">2.2.5</span> 5. Biztonság: jelszó és belépés</a></li>
+          <li><a href="#gyerek-és-tinédzser-a-közelben" id="toc-gyerek-és-tinédzser-a-közelben"><span class="toc-section-number">2.2.6</span> 6. Gyerek és tinédzser a közelben</a></li>
+          </ul></li>
+          <li><a href="#youtube" id="toc-youtube"><span class="toc-section-number">2.3</span> YouTube</a>
+          <ul>
+          <li><a href="#google-fiók-és-életkor" id="toc-google-fiók-és-életkor"><span class="toc-section-number">2.3.1</span> 1. Google-fiók és életkor</a></li>
+          <li><a href="#előzmények-és-ajánlások" id="toc-előzmények-és-ajánlások"><span class="toc-section-number">2.3.2</span> 2. Előzmények és ajánlások</a></li>
+          <li><a href="#automatikus-lejátszás-és-értesítések" id="toc-automatikus-lejátszás-és-értesítések"><span class="toc-section-number">2.3.3</span> 3. Automatikus lejátszás és értesítések</a></li>
+          <li><a href="#hirdetések-és-adatkezelés" id="toc-hirdetések-és-adatkezelés"><span class="toc-section-number">2.3.4</span> 4. Hirdetések és adatkezelés</a></li>
+          <li><a href="#korlátozott-mód" id="toc-korlátozott-mód"><span class="toc-section-number">2.3.5</span> 5. Korlátozott mód</a></li>
+          <li><a href="#kommentek-chat-élő-adások" id="toc-kommentek-chat-élő-adások"><span class="toc-section-number">2.3.6</span> 6. Kommentek, chat, élő adások</a></li>
+          </ul></li>
+          <li><a href="#tiktok" id="toc-tiktok"><span class="toc-section-number">2.4</span> TikTok</a>
+          <ul>
+          <li><a href="#privát-fiók" id="toc-privát-fiók"><span class="toc-section-number">2.4.1</span> 1. Privát fiók</a></li>
+          <li><a href="#ki-léphet-kapcsolatba-veled" id="toc-ki-léphet-kapcsolatba-veled"><span class="toc-section-number">2.4.2</span> 2. Ki léphet kapcsolatba veled?</a></li>
+          <li><a href="#tartalom-és-keresés" id="toc-tartalom-és-keresés"><span class="toc-section-number">2.4.3</span> 3. Tartalom és keresés</a></li>
+          <li><a href="#képernyőidő-és-esti-használat" id="toc-képernyőidő-és-esti-használat"><span class="toc-section-number">2.4.4</span> 4. Képernyőidő és esti használat</a></li>
+          <li><a href="#családi-párosítás" id="toc-családi-párosítás"><span class="toc-section-number">2.4.5</span> 5. Családi párosítás</a></li>
+          </ul></li>
+          <li><a href="#közös-szabályok-bármelyik-platformon" id="toc-közös-szabályok-bármelyik-platformon"><span class="toc-section-number">2.5</span> Közös szabályok, bármelyik platformon</a></li>
+          <li><a href="#mit-tegyél-1" id="toc-mit-tegyél-1"><span class="toc-section-number">2.6</span> Mit tegyél?</a></li>
+          <li><a href="#hova-fordulhatsz-1" id="toc-hova-fordulhatsz-1"><span class="toc-section-number">2.7</span> Hova fordulhatsz?</a></li>
+          <li><a href="#források-1" id="toc-források-1"><span class="toc-section-number">2.8</span> Források</a></li>
           </ul></li>
           </ul>
         </div>
@@ -431,6 +510,221 @@ overflow: hidden;
 <p><em>A fejezet az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának „Online Privacy for Parents and Youth” modulja alapján készült, annak CC BY licence szerint átdolgozva, magyar és uniós jogi háttérrel kiegészítve.</em></p>
 </section>
 </section>
+<section id="online-platformok-biztonsági-beállítások" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Online platformok: biztonsági beállítások</h1>
+<p>Az 1. fejezetben arról volt szó, hogy előbb a kérdést érdemes tisztázni, és csak utána a beállítást. Ez a fejezet a második lépésről szól: ha már tudod, mit szeretnél védeni, hol kell megnyomni a kapcsolókat.</p>
+<p>Három nagy platformot veszünk végig: Facebook, YouTube, TikTok. Nem azért, mert csak ezek léteznek, hanem mert a legtöbb magyar családban ezek közül kerül elő legalább egy. A menük neve időnként változik, de a logika többnyire ugyanaz: ki látja, amit megosztasz; ki írhat neked; mit gyűjt rólad a szolgáltatás; mennyi időt csúszol bele észrevétlenül.</p>
+<div class="callout-tipp">
+<blockquote>
+<p><strong>Tipp:</strong> Ne egyszerre állíts be mindent. Válassz egy platformot, szánj rá tíz percet, és csináld meg együtt azzal, aki használja. A közös beállítás többet ér, mint a titokban átkapcsolt kapcsoló.</p>
+</blockquote>
+</div>
+<section id="mielőtt-belekezdesz" class="level2" data-number="2.1">
+<h2 data-number="2.1"><span class="header-section-number">2.1</span> Mielőtt belekezdesz</h2>
+<p>Van néhány beállítás, amelyik nem egyetlen apphoz kötődik, mégis sokat számít. Ezeket érdemes először megcsinálni, utána jöhetnek a platformok.</p>
+<ul>
+<li><strong>Reklámazonosító kikapcsolása</strong> a telefon beállításaiban. A 13 év alatti gyerekfiókokban jellemzően nincs ilyen azonosító, de 13 és 17 év között már lehet. Ha van, érdemes kikapcsolni vagy korlátozni.</li>
+<li><strong>Alkalmazás-engedélyek átnézése.</strong> Fényképek, mikrofon, kamera, helyadatok. A legtöbb alkalmazásnak nincs szüksége mindegyikre, a pontos helyadatra pedig szinte sosem. Ha egy funkció enélkül is működik, nem kell megadni.</li>
+<li><strong>Követésblokkoló a böngészőbe.</strong> Ilyen például az EFF ingyenes Privacy Badger kiegészítője. Segít csökkenteni, hogy a weboldalak és hirdetők kövessenek.</li>
+<li><strong>Automatikus lejátszás kikapcsolása</strong> a videós oldalakon. Ez nem biztonsági, hanem alvásvédelmi lépés: tíz percnek indult, egy óra lett belőle.</li>
+<li><strong>Értesítések ritkítása,</strong> este pedig „Ne zavarjanak” mód. A kevesebb értesítés kevesebb reflexes visszanyitást jelent.</li>
+<li><strong>Családi jelszókezelő.</strong> Minden fiókhoz külön jelszó, és egy közös hely a családi belépőknek.</li>
+</ul>
+<div class="callout-szuloknek">
+<blockquote>
+<p><strong>Szülőknek:</strong> Ezek a lépések nem helyettesítik a beszélgetést. Azt adják meg, hogy a beszélgetésnek legyen értelme: kevesebb meglepetés, kevesebb nyomás, több átlátható döntés.</p>
+</blockquote>
+</div>
+</section>
+<section id="facebook" class="level2" data-number="2.2">
+<h2 data-number="2.2"><span class="header-section-number">2.2</span> Facebook</h2>
+<p>A Facebookot ma Magyarországon inkább szülők, nagyszülők, családi csoportok használják. Tinédzsereknél ritkább, de a Messenger és a családi fotók miatt sok gyerek így is érintett. A cél nem az, hogy mindent elrejts, hanem hogy tudd, ki mit lát.</p>
+<section id="ki-láthatja-amit-posztolsz" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1"><span class="header-section-number">2.2.1</span> 1. Ki láthatja, amit posztolsz?</h3>
+<p>Nyisd meg a <strong>Beállítások és adatvédelem</strong> menüt, azon belül az <strong>Adatvédelmi ellenőrzést</strong> vagy a <strong>Közönség beállításait</strong>. A legfontosabb kérdés: alapértelmezetten ki látja az új bejegyzéseidet?</p>
+<ul>
+<li>Állítsd az alapértelmezett közönséget <strong>Ismerősök</strong>-re, ne <strong>Nyilvános</strong>-ra.</li>
+<li>A régi nyilvános bejegyzéseket is át lehet állítani egyszerre ismerősökre.</li>
+<li>Egy-egy posztnál külön is választhatsz közönséget. Családi fotónál ez hasznos.</li>
+</ul>
+<div class="callout-gyakori-hiba">
+<blockquote>
+<p><strong>Gyakori hiba:</strong> A profilkép és a borítókép sokszor akkor is szélesebb körnek látszik, mint gondolnád. Nézd meg külön ezeket is.</p>
+</blockquote>
+</div>
+</section>
+<section id="ki-talál-meg-és-ki-írhat-neked" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2"><span class="header-section-number">2.2.2</span> 2. Ki talál meg, és ki írhat neked?</h3>
+<p>Az adatvédelmi beállításoknál állíthatod:</p>
+<ul>
+<li>ki küldhet ismerősnek jelölést (érdemes <strong>Ismerősök ismerősei</strong>-re szűkíteni);</li>
+<li>ki nézheti meg az ismerőslistádat;</li>
+<li>ki kereshet meg e-mail-cím vagy telefonszám alapján;</li>
+<li>látsszon-e a profilod keresőmotorokban.</li>
+</ul>
+<p>Ha idegenektől jönnek üzenetek, a Messengerben külön üzenetszűrők és kérések mappa van. Tanítsd meg a gyereknek: ismeretlen üzenetre nem kell válaszolni, elég jelenteni vagy törölni.</p>
+</section>
+<section id="címkék-és-profilvédelem" class="level3" data-number="2.2.3">
+<h3 data-number="2.2.3"><span class="header-section-number">2.2.3</span> 3. Címkék és profilvédelem</h3>
+<p>Kapcsold be, hogy a rólad készült címkét te hagyhasd jóvá, mielőtt megjelenik a profilodon. Ez egyszerű védelem arra, hogy valaki kellemetlen vagy félreérthető fotóhoz kapcsoljon.</p>
+<p>A profiladatoknál (telefonszám, e-mail, születési dátum, lakóhely) nézd végig, minek kell egyáltalán ott lennie. Amit nem muszáj megadni, azt hagyd üresen. Amit megadsz, annak is állítható a láthatósága.</p>
+</section>
+<section id="helyadatok-és-hirdetések" class="level3" data-number="2.2.4">
+<h3 data-number="2.2.4"><span class="header-section-number">2.2.4</span> 4. Helyadatok és hirdetések</h3>
+<p>A Facebook app helyhozzáférését a telefon beállításaiban érdemes <strong>Soha</strong> vagy <strong>Csak használat közben</strong> értékre tenni. A pontos hely ritkán kell.</p>
+<p>A hirdetési beállításoknál nézd meg, milyen témák alapján kapsz hirdetést, és kapcsolj ki mindent, ami nem szükséges. A reklámazonosítót a telefonon is érdemes korlátozni, ahogy fentebb írtuk.</p>
+</section>
+<section id="biztonság-jelszó-és-belépés" class="level3" data-number="2.2.5">
+<h3 data-number="2.2.5"><span class="header-section-number">2.2.5</span> 5. Biztonság: jelszó és belépés</h3>
+<ul>
+<li>Kapcsold be a <strong>kétlépcsős azonosítást</strong>. Ez külön kódot kér belépéskor.</li>
+<li>Nézd meg a <strong>Bejelentkezett helyek</strong> listát, és léptesd ki az ismeretlen eszközöket.</li>
+<li>Állíts be bejelentési értesítést, hogy tudd, ha új eszközről lépnek be.</li>
+</ul>
+</section>
+<section id="gyerek-és-tinédzser-a-közelben" class="level3" data-number="2.2.6">
+<h3 data-number="2.2.6"><span class="header-section-number">2.2.6</span> 6. Gyerek és tinédzser a közelben</h3>
+<p>Ha tinédzser használ Meta-szolgáltatást, a <strong>Meta Family Center</strong> ad közös felügyeleti eszközöket. Nem mindent látó megfigyelésre való, hanem arra, hogy lássátok a nagyobb beállításokat, időkorlátokat és jelentéseket. A legjobb, ha a tinédzserrel együtt nézitek át.</p>
+</section>
+</section>
+<section id="youtube" class="level2" data-number="2.3">
+<h2 data-number="2.3"><span class="header-section-number">2.3</span> YouTube</h2>
+<p>A YouTube egyszerre videótár, kereső, zenelejátszó és ajánlórendszer. A gyerek nemcsak azt látja, amit keresett, hanem azt is, amit a rendszer utána elé tesz. Ezért itt a legfontosabb beállítások az előzményekhez, az ajánlásokhoz és az automatikus lejátszáshoz kapcsolódnak.</p>
+<section id="google-fiók-és-életkor" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1"><span class="header-section-number">2.3.1</span> 1. Google-fiók és életkor</h3>
+<p>YouTube-ot Google-fiókkal használnak. Gyereknél a lényeg, hogy a fiók életkora valós legyen, és a családi felügyelet a megfelelő eszközön működjön.</p>
+<p>Kisebb gyerekeknél a <strong>YouTube Kids</strong> vagy a felügyelt Google-fiók jobb kiindulópont, mint a teljes, felnőtt YouTube. Tinédzsereknél a felügyelt élménynek több szintje van: szülőként választhatsz szigorúbb vagy lazább tartalombeállítást.</p>
+</section>
+<section id="előzmények-és-ajánlások" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2"><span class="header-section-number">2.3.2</span> 2. Előzmények és ajánlások</h3>
+<p>A YouTube a megtekintési és keresési előzményekből tanul. Ha az ajánlások egyre szűkebbek vagy kellemetlenek, érdemes:</p>
+<ul>
+<li>az előzményeket megnézni és törölni;</li>
+<li>az adott videónál jelezni, hogy „Nem érdekel” vagy „Ne ajánljon ilyen csatornát”;</li>
+<li>a megtekintési előzmények mentését kikapcsolni vagy időnként törölni.</li>
+</ul>
+<p>Ez nem teszi „semlegessé” a YouTube-ot, de visszavesz abból, hogy egyetlen véletlen kattintás napokig hasonló videókat hozzon.</p>
+</section>
+<section id="automatikus-lejátszás-és-értesítések" class="level3" data-number="2.3.3">
+<h3 data-number="2.3.3"><span class="header-section-number">2.3.3</span> 3. Automatikus lejátszás és értesítések</h3>
+<p>Kapcsold ki az <strong>Automatikus lejátszást</strong>. Ez az egyik legegyszerűbb alvásvédelmi beállítás: ha nincs következő videó, könnyebb megállni.</p>
+<p>Az értesítéseknél elég meghagyni azt, ami tényleg fontos. Nem kell minden csatornától azonnali jelzés. Különösen este érdemes a telefon „Ne zavarjanak” módját használni.</p>
+</section>
+<section id="hirdetések-és-adatkezelés" class="level3" data-number="2.3.4">
+<h3 data-number="2.3.4"><span class="header-section-number">2.3.4</span> 4. Hirdetések és adatkezelés</h3>
+<p>A Google-fiók hirdetésbeállításaiban meg lehet nézni, milyen profil alapján kap valaki személyre szabott hirdetéseket. Gyereknél és tinédzsernél érdemes a személyre szabást szűkíteni, és a reklámazonosítót a telefonon is korlátozni.</p>
+<div class="callout-figyelem">
+<blockquote>
+<p><strong>Figyelem:</strong> A „személyre nem szabott” hirdetés még nem jelenti azt, hogy nincs hirdetés. Csak azt, hogy kevésbé a felhasználói profilra épül.</p>
+</blockquote>
+</div>
+</section>
+<section id="korlátozott-mód" class="level3" data-number="2.3.5">
+<h3 data-number="2.3.5"><span class="header-section-number">2.3.5</span> 5. Korlátozott mód</h3>
+<p>A <strong>Korlátozott mód</strong> kiszűrhet egyes felnőtt vagy érzékeny tartalmakat. Hasznos plusz réteg, de nem tökéletes szűrő. Olyanra számíts, ami segít, nem olyanra, ami mindent megfog.</p>
+<p>Böngészőben ez külön kapcsoló. Alkalmazásban eszközönként kell megnézni. Ha több gyerek használja ugyanazt az eszközt, mindegyik profilt vagy böngészőt érdemes ellenőrizni.</p>
+</section>
+<section id="kommentek-chat-élő-adások" class="level3" data-number="2.3.6">
+<h3 data-number="2.3.6"><span class="header-section-number">2.3.6</span> 6. Kommentek, chat, élő adások</h3>
+<p>Ha a gyerek videókat is feltölt, állítsátok be:</p>
+<ul>
+<li>ki kommentelhet;</li>
+<li>látszódjon-e a feliratkozások listája;</li>
+<li>legyenek-e alapból privátok vagy nem listázottak a feltöltések.</li>
+</ul>
+<p>Élő adásnál és nyilvános kommentnél gyorsan megjelenhetnek idegenek. Beszéljétek át, hogy zaklatás, kellemetlen üzenet vagy pénzt kérő komment esetén nem kell válaszolni. Lehet jelenteni, blokkolni, és felnőttnek szólni.</p>
+</section>
+</section>
+<section id="tiktok" class="level2" data-number="2.4">
+<h2 data-number="2.4"><span class="header-section-number">2.4</span> TikTok</h2>
+<p>A TikTok gyors, személyre szabott videós folyamra épül. A legfontosabb kérdések: privát-e a fiók, ki írhat, ki látja a videókat, és mennyi idő megy el görgetéssel.</p>
+<section id="privát-fiók" class="level3" data-number="2.4.1">
+<h3 data-number="2.4.1"><span class="header-section-number">2.4.1</span> 1. Privát fiók</h3>
+<p>Kezdd azzal, hogy a fiók <strong>privát</strong> legyen. Privát fióknál a tartalmakat alapból csak a jóváhagyott követők látják. Nyilvános fiók csak akkor indokolt, ha pontosan tudjátok, miért kell annak lennie.</p>
+<p>Tinédzsereknél a TikTok több alapbeállítást szigorúbban ad meg, de ezeket nem érdemes lazítani csak azért, mert „mindenki így csinálja”.</p>
+</section>
+<section id="ki-léphet-kapcsolatba-veled" class="level3" data-number="2.4.2">
+<h3 data-number="2.4.2"><span class="header-section-number">2.4.2</span> 2. Ki léphet kapcsolatba veled?</h3>
+<p>Nézd át ezeket a beállításokat:</p>
+<ul>
+<li><strong>Kommentek:</strong> ki kommentelhet, és szűrhetők-e bizonyos szavak.</li>
+<li><strong>Üzenetek:</strong> ki írhat közvetlen üzenetet. Fiataloknál a legbiztonságosabb, ha ez erősen korlátozott vagy kikapcsolt.</li>
+<li><strong>Duett, Stitch, letöltés:</strong> ki használhatja fel a videóidat.</li>
+<li><strong>Címkék és említések:</strong> ki címkézhet meg.</li>
+</ul>
+<p>Ha valaki kellemetlen, a TikTokon lehet tiltani, jelenteni és kommentet szűrni. Ezeket a funkciókat érdemes előre megmutatni, nem csak baj esetén keresgélni.</p>
+</section>
+<section id="tartalom-és-keresés" class="level3" data-number="2.4.3">
+<h3 data-number="2.4.3"><span class="header-section-number">2.4.3</span> 3. Tartalom és keresés</h3>
+<p>A TikTokon is lehet jelezni, hogy egy videó nem érdekel. Ez segít finomítani a folyamot. A <strong>Restricted Mode</strong> (korlátozott mód) kiszűrhet bizonyos érzékeny tartalmakat, de ez sem tökéletes.</p>
+<p>A keresési és hirdetési beállításoknál érdemes megnézni, milyen személyre szabás van bekapcsolva. Ha a telefon kéri, a helyadatot itt is érdemes szűken tartani.</p>
+</section>
+<section id="képernyőidő-és-esti-használat" class="level3" data-number="2.4.4">
+<h3 data-number="2.4.4"><span class="header-section-number">2.4.4</span> 4. Képernyőidő és esti használat</h3>
+<p>A TikTok beépített képernyőidő-beállításai segítenek látni, mennyi idő megy el a görgetéssel. Tinédzsereknél ez hasznos beszélgetési alap: nem büntetésnek, hanem visszajelzésnek.</p>
+<p>Állítsatok be:</p>
+<ul>
+<li>napi képernyőidő-emlékeztetőt;</li>
+<li>szüneteket;</li>
+<li>esti csendes időszakot vagy „Ne zavarjanak” módot a telefonon.</li>
+</ul>
+<div class="callout-tipp">
+<blockquote>
+<p><strong>Tipp:</strong> Az automatikus lejátszás és a végtelen görgetés együtt erős kombináció. A telefonon beállított esti csend sokszor többet ér, mint egy újabb vita lefekvéskor.</p>
+</blockquote>
+</div>
+</section>
+<section id="családi-párosítás" class="level3" data-number="2.4.5">
+<h3 data-number="2.4.5"><span class="header-section-number">2.4.5</span> 5. Családi párosítás</h3>
+<p>A <strong>Családi párosítás</strong> (Family Pairing) összeköti a szülő és a tinédzser fiókját. Ezzel be lehet állítani képernyőidőt, tartalomszűrést, üzenetbeállításokat és láthatósági opciókat.</p>
+<p>Használd közös megállapodásként. Ha a gyerek úgy érzi, csak titokban megfigyelik, hamarabb keres kerülőutat. Ha együtt állítjátok be, akkor a szabály érthetőbb, és később is könnyebb módosítani.</p>
+</section>
+</section>
+<section id="közös-szabályok-bármelyik-platformon" class="level2" data-number="2.5">
+<h2 data-number="2.5"><span class="header-section-number">2.5</span> Közös szabályok, bármelyik platformon</h2>
+<p>A platform neve változhat, a kérdések ugyanazok maradnak. Ha új app jelenik meg, ezt az öt kérdést érdemes feltenni:</p>
+<ol type="1">
+<li><strong>Ki látja?</strong> Nyilvános, ismerősök, követők vagy csak én.</li>
+<li><strong>Ki írhat?</strong> Bárki, ismerősök, senki.</li>
+<li><strong>Mit gyűjt?</strong> Helyadat, névjegyek, kamera, mikrofon, hirdetési azonosító.</li>
+<li><strong>Mit ajánl?</strong> Automatikus lejátszás, végtelen görgetés, személyre szabott ajánlók.</li>
+<li><strong>Hol van a vészfék?</strong> Jelentés, tiltás, komment-szűrés, fióklezárás, kijelentkezés.</li>
+</ol>
+<div class="callout-gyakori-hiba">
+<blockquote>
+<p><strong>Gyakori hiba:</strong> A beállítás egyszeri feladatnak tűnik. Valójában minden frissítés után érdemes ránézni, mert a menük és az alapértékek változhatnak.</p>
+</blockquote>
+</div>
+</section>
+<section id="mit-tegyél-1" class="level2" data-number="2.6">
+<h2 data-number="2.6"><span class="header-section-number">2.6</span> Mit tegyél?</h2>
+<p>Tíz perc alatt elindulhatsz:</p>
+<ol type="1">
+<li>Válassz ki egy platformot, amelyet a családban tényleg használnak.</li>
+<li>Nyisd meg az adatvédelmi és biztonsági beállításokat a gyerekkel vagy a használóval együtt.</li>
+<li>Állítsd be, ki láthatja a tartalmakat és ki írhat üzenetet.</li>
+<li>Kapcsold ki vagy szűkítsd a helyadatot, a hirdetéskövetést és az automatikus lejátszást.</li>
+<li>Nézzétek meg a jelentés, tiltás és komment-szűrés gombokat.</li>
+<li>Állítsatok be esti csendet a telefonon.</li>
+<li>Írjátok fel, mikor nézitek át újra a beállításokat.</li>
+</ol>
+</section>
+<section id="hova-fordulhatsz-1" class="level2" data-number="2.7">
+<h2 data-number="2.7"><span class="header-section-number">2.7</span> Hova fordulhatsz?</h2>
+<ul>
+<li><strong>Kék Vonal, 116 111</strong> – gyerekeknek és 24 év alatti fiataloknak. Ingyenes, névtelen, éjjel-nappal hívható; a honlapon chat és írásbeli segítség is elérhető.</li>
+<li><strong>Kék Vonal, 116 000</strong> – felnőtteknek, akik egy gyerekért aggódnak, valamint eltűnt vagy bántalmazott gyerekek ügyében.</li>
+<li><strong>112</strong> – ha valaki azonnali veszélyben van.</li>
+<li><strong>Biztonságosinternet.hu</strong> – jogsértő, káros vagy gyerekekre veszélyes online tartalmak bejelentése, névtelenül is.</li>
+<li><strong>NMHH Internet Hotline</strong> – kilenc kategóriában fogad bejelentést, köztük a kiskorúakra veszélyes tartalmakról.</li>
+<li><strong>NAIH (Nemzeti Adatvédelmi és Információszabadság Hatóság)</strong> – adatvédelmi panasz esetén; a honlapjukon külön gyermekjogi oldal is található.</li>
+<li><strong>Az iskola:</strong> osztályfőnök, iskolai védőnő, iskolapszichológus.</li>
+</ul>
+</section>
+<section id="források-1" class="level2" data-number="2.8">
+<h2 data-number="2.8"><span class="header-section-number">2.8</span> Források</h2>
+</section>
+</section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr />
 <ol>
@@ -516,6 +810,79 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
         for(var i = 0; i < tables.length; ++i){
             tables[i].className += "table table-bordered table-hover";
         }
+
+        /* Chapter selector: show only the selected chapter in the main view and
+           filter the sidebar TOC to the same chapter. Default: first chapter. */
+        (function () {
+            var select = document.getElementById('chapter-select');
+            if (!select) return;
+            var chapters = Array.prototype.slice.call(
+                document.querySelectorAll('.main > section.level1[id]')
+            );
+            if (!chapters.length) return;
+
+            function tocItemForChapter(chapterId) {
+                var link = document.querySelector('#sidebar a[href="#' + CSS.escape(chapterId) + '"]');
+                if (!link) return null;
+                var li = link.closest('li');
+                return li || null;
+            }
+
+            chapters.forEach(function (sec) {
+                var h = sec.querySelector('h1, h2, h3');
+                var title = h ? h.textContent.replace(/\s+/g, ' ').trim() : sec.id;
+                var opt = document.createElement('option');
+                opt.value = sec.id;
+                opt.textContent = title;
+                select.appendChild(opt);
+            });
+
+            function showChapter(chapterId) {
+                var showAll = chapterId === '__all__';
+                chapters.forEach(function (sec) {
+                    var on = showAll || sec.id === chapterId;
+                    sec.style.display = on ? '' : 'none';
+                    var tocLi = tocItemForChapter(sec.id);
+                    if (tocLi) tocLi.style.display = on ? '' : 'none';
+                });
+            }
+
+            function chapterForHash(hash) {
+                if (!hash) return null;
+                var id = hash.replace(/^#/, '');
+                var target = document.getElementById(id);
+                if (!target) return null;
+                var sec = target.closest ? target.closest('section.level1') : null;
+                if (sec && sec.id) return sec.id;
+                for (var i = 0; i < chapters.length; i++) {
+                    if (chapters[i].id === id) return id;
+                }
+                return null;
+            }
+
+            var initial = chapterForHash(window.location.hash) || chapters[0].id;
+            select.value = initial;
+            showChapter(initial);
+
+            select.addEventListener('change', function () {
+                showChapter(select.value);
+                if (select.value !== '__all__') {
+                    history.replaceState(null, '', '#' + select.value);
+                    window.scrollTo(0, 0);
+                } else {
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            window.addEventListener('hashchange', function () {
+                var ch = chapterForHash(window.location.hash);
+                if (ch && ch !== select.value) {
+                    select.value = ch;
+                    showChapter(ch);
+                }
+            });
+        })();
     </script>
     <!-- Minimal dependency-free lightbox: click an image to see it centred and larger. -->
     <div id="lightbox" class="lightbox" hidden>
