@@ -51,7 +51,7 @@ az online fiókoknál működik. Akár családi szinten is beválhat, és megvan
 Ez a hat kérdés az informatikai biztonsági tervezésből (*threat modeling*) származik,[^1]
 de egy családban ugyanúgy használható.
 
-![Ábra: hat kérdés egy családi tervhez – mit védünk, kitől, mekkora a kár, mennyire valószínű, mennyit ér meg, kik a szövetségesek](figures/01-csaladi-terv.svg)
+![](figures/01-csaladi-terv.svg)
 
 Válassz egy konkrét helyzetet, és menj végig rajtuk:
 
