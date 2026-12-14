@@ -180,6 +180,38 @@ $body$
                 }
             });
         })();
+
+        /* Mobile TOC drawer toggle (< 768px). */
+        (function () {
+            var btn = document.getElementById('toc-toggle');
+            var sidebar = document.getElementById('sidebar');
+            var backdrop = document.getElementById('toc-backdrop');
+            if (!btn || !sidebar) return;
+
+            function setOpen(open) {
+                sidebar.classList.toggle('toc-open', open);
+                document.body.classList.toggle('toc-drawer-open', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (backdrop) backdrop.hidden = !open;
+            }
+
+            btn.addEventListener('click', function () {
+                setOpen(!sidebar.classList.contains('toc-open'));
+            });
+            if (backdrop) {
+                backdrop.addEventListener('click', function () { setOpen(false); });
+            }
+            sidebar.addEventListener('click', function (e) {
+                if (e.target && e.target.closest && e.target.closest('a')) {
+                    setOpen(false);
+                }
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && sidebar.classList.contains('toc-open')) {
+                    setOpen(false);
+                }
+            });
+        })();
     </script>
     <!-- Minimal dependency-free lightbox: click an image to see it centred and larger. -->
     <div id="lightbox" class="lightbox" hidden>

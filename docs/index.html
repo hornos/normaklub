@@ -132,8 +132,15 @@ max-width: 36em;
 .main figure,
 .main iframe,
 .main video {
-max-width: 72ch;
+max-width: min(100%, 72ch);
 height: auto;
+}
+.main section[id],
+.main h1,
+.main h2,
+.main h3,
+.main h4 {
+scroll-margin-top: 64px;
 }
 .main table {
 width: 100%;
@@ -216,8 +223,42 @@ overflow: hidden;
 }
 
 .navbar-chapter-col {
+display: flex;
+align-items: center;
+gap: 8px;
 padding-top: 8px;
 padding-bottom: 8px;
+}
+.toc-toggle-btn {
+display: none;
+flex: 0 0 auto;
+align-items: center;
+justify-content: center;
+width: 36px;
+height: 34px;
+padding: 0;
+font-size: 18px;
+line-height: 1;
+color: #f5f5f5;
+background-color: #2f2f2f;
+border: 1px solid #555;
+border-radius: 4px;
+cursor: pointer;
+}
+.toc-toggle-btn:hover,
+.toc-toggle-btn:focus {
+background-color: #3d3d3d;
+border-color: #79a9d1;
+outline: none;
+}
+.toc-backdrop {
+position: fixed;
+inset: 0;
+z-index: 1015;
+background: rgba(0, 0, 0, 0.45);
+}
+.toc-backdrop[hidden] {
+display: none;
 }
 .chapter-select-label {
 position: absolute;
@@ -231,6 +272,8 @@ white-space: nowrap;
 border: 0;
 }
 .chapter-select {
+flex: 1 1 auto;
+min-width: 0;
 width: 100%;
 max-width: 100%;
 height: 34px;
@@ -242,12 +285,6 @@ border-color: #555;
 .chapter-select:focus {
 border-color: #79a9d1;
 box-shadow: none;
-}
-@media (max-width: 767px) {
-.navbar-chapter-col {
-padding-top: 8px;
-padding-bottom: 0;
-}
 }
 
 section.footnotes,
@@ -311,6 +348,9 @@ margin-left: 28.75%;
 .navbar-chapter-col.col-sm-3 {
 width: 28.75%;
 }
+.navbar-brand-col.col-sm-9 {
+width: 71.25%;
+}
 }
 @media (min-width: 992px) {
 #sidebar.col-md-2 {
@@ -322,6 +362,9 @@ margin-left: 19.17%;
 }
 .navbar-chapter-col.col-md-2 {
 width: 19.17%;
+}
+.navbar-brand-col.col-md-10 {
+width: 80.83%;
 }
 }
 
@@ -453,6 +496,174 @@ margin: 0;
 font-size: 13px;
 color: #555;
 }
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+body {
+font-size: 17px;
+}
+.sidebar {
+padding: 16px 12px;
+font-size: 80%;
+}
+.main {
+padding: 20px 24px;
+}
+.main h1 {
+font-size: 28px;
+line-height: 1.25;
+}
+.main h2 {
+font-size: 22px;
+line-height: 1.3;
+}
+.main h3 {
+font-size: 19px;
+line-height: 1.35;
+}
+}
+
+@media (max-width: 767px) {
+body {
+font-size: 16px;
+line-height: 1.55;
+}
+body.toc-drawer-open {
+overflow: hidden;
+}
+
+.toc-toggle-btn {
+display: inline-flex;
+}
+.navbar-chapter-col {
+padding: 8px 6px 8px 10px;
+}
+.navbar-brand-col {
+padding-left: 6px;
+padding-right: 10px;
+text-align: right;
+}
+.navbar-brand-col .navbar-brand {
+font-size: 16px;
+padding: 10px 4px;
+}
+.chapter-select {
+font-size: 14px;
+padding: 4px 6px;
+}
+
+#sidebar.sidebar {
+display: block;
+position: fixed;
+top: 50px;
+bottom: 0;
+left: 0;
+width: 82vw;
+max-width: 310px;
+z-index: 1020;
+padding: 16px 14px 28px;
+overflow-y: auto;
+-webkit-overflow-scrolling: touch;
+background-color: #f7f7f7;
+border-right: 1px solid #ddd;
+box-shadow: 4px 0 20px rgba(0, 0, 0, 0.25);
+font-size: 92%;
+transform: translateX(-105%);
+transition: transform 0.2s ease-out;
+}
+#sidebar.sidebar.toc-open {
+transform: translateX(0);
+}
+#sidebar.sidebar li {
+margin: 5px 0;
+}
+#sidebar.sidebar a {
+display: inline-block;
+padding: 2px 0;
+}
+
+.main {
+padding: 16px 14px 32px;
+}
+.main > * {
+max-width: 100%;
+}
+.main h1 {
+font-size: 24px;
+line-height: 1.25;
+margin-top: 8px;
+margin-bottom: 14px;
+overflow-wrap: break-word;
+}
+.main h2 {
+font-size: 20px;
+line-height: 1.3;
+margin-top: 24px;
+margin-bottom: 10px;
+overflow-wrap: break-word;
+}
+.main h3 {
+font-size: 17px;
+line-height: 1.35;
+margin-top: 18px;
+margin-bottom: 8px;
+}
+.main h4 {
+font-size: 16px;
+}
+.main ul,
+.main ol {
+padding-left: 22px;
+}
+
+.main blockquote {
+padding: 10px 12px;
+font-size: 95%;
+margin: 1rem 0;
+}
+
+.main table {
+display: block;
+overflow-x: auto;
+-webkit-overflow-scrolling: touch;
+font-size: 85%;
+}
+.main table th,
+.main table td {
+padding: 6px 8px;
+}
+
+.pwgen-box {
+padding: 12px 14px;
+font-size: 15px;
+}
+.pwgen-output {
+flex: 1 1 100%;
+font-size: 16px;
+overflow-wrap: anywhere;
+}
+.pwgen-actions {
+width: 100%;
+}
+.pwgen-actions .pwgen-btn {
+flex: 1 1 auto;
+text-align: center;
+padding: 9px 10px;
+}
+.pwgen-controls {
+flex-direction: column;
+align-items: flex-start;
+gap: 8px;
+}
+
+.lightbox {
+padding: 0.75rem;
+}
+.lightbox img {
+max-width: 96vw;
+max-height: 82vh;
+}
+}
 </style>
 
 
@@ -464,13 +675,16 @@ color: #555;
     <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container-fluid">
         <div class="row navbar-top-row">
-          <div class="col-xs-6 col-sm-3 col-md-2 navbar-chapter-col">
+          <div class="col-xs-8 col-sm-3 col-md-2 navbar-chapter-col">
+            <button id="toc-toggle" class="toc-toggle-btn" type="button" aria-label="Tartalomjegyzék megnyitása" aria-expanded="false" aria-controls="sidebar">
+              <span aria-hidden="true">☰</span>
+            </button>
             <label class="chapter-select-label" for="chapter-select">Fejezet</label>
             <select id="chapter-select" class="form-control chapter-select" aria-label="Fejezet kiválasztása">
               <option value="__all__">Minden fejezet</option>
             </select>
           </div>
-          <div class="col-xs-6 col-sm-9 col-md-10 navbar-brand-col">
+          <div class="col-xs-4 col-sm-9 col-md-10 navbar-brand-col">
             <div class="navbar-header">
               <a class="navbar-brand" href="#">Normaklub</a>
             </div>
@@ -478,6 +692,7 @@ color: #555;
         </div>
       </div>
     </nav>
+    <div id="toc-backdrop" class="toc-backdrop" hidden></div>
 
     <div class="container-fluid">
       <div class="row">
@@ -1422,6 +1637,38 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
                 if (ch && ch !== select.value) {
                     select.value = ch;
                     showChapter(ch);
+                }
+            });
+        })();
+
+        /* Mobile TOC drawer toggle (< 768px). */
+        (function () {
+            var btn = document.getElementById('toc-toggle');
+            var sidebar = document.getElementById('sidebar');
+            var backdrop = document.getElementById('toc-backdrop');
+            if (!btn || !sidebar) return;
+
+            function setOpen(open) {
+                sidebar.classList.toggle('toc-open', open);
+                document.body.classList.toggle('toc-drawer-open', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (backdrop) backdrop.hidden = !open;
+            }
+
+            btn.addEventListener('click', function () {
+                setOpen(!sidebar.classList.contains('toc-open'));
+            });
+            if (backdrop) {
+                backdrop.addEventListener('click', function () { setOpen(false); });
+            }
+            sidebar.addEventListener('click', function (e) {
+                if (e.target && e.target.closest && e.target.closest('a')) {
+                    setOpen(false);
+                }
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && sidebar.classList.contains('toc-open')) {
+                    setOpen(false);
                 }
             });
         })();

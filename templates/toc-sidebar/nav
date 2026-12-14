@@ -1,13 +1,16 @@
 <nav class="navbar navbar-inverse navbar-fixed-top">
   <div class="container-fluid">
     <div class="row navbar-top-row">
-      <div class="col-xs-6 col-sm-3 col-md-2 navbar-chapter-col">
+      <div class="col-xs-8 col-sm-3 col-md-2 navbar-chapter-col">
+        <button id="toc-toggle" class="toc-toggle-btn" type="button" aria-label="Tartalomjegyzék megnyitása" aria-expanded="false" aria-controls="sidebar">
+          <span aria-hidden="true">&#9776;</span>
+        </button>
         <label class="chapter-select-label" for="chapter-select">Fejezet</label>
         <select id="chapter-select" class="form-control chapter-select" aria-label="Fejezet kiválasztása">
           <option value="__all__">Minden fejezet</option>
         </select>
       </div>
-      <div class="col-xs-6 col-sm-9 col-md-10 navbar-brand-col">
+      <div class="col-xs-4 col-sm-9 col-md-10 navbar-brand-col">
         <div class="navbar-header">
           <a class="navbar-brand" href="#">Normaklub</a>
         </div>
@@ -15,3 +18,4 @@
     </div>
   </div>
 </nav>
+<div id="toc-backdrop" class="toc-backdrop" hidden></div>
