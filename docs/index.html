@@ -343,6 +343,116 @@ padding-bottom: 10px;
 height: auto;
 line-height: 30px;
 }
+
+.pwgen-box {
+max-width: 72ch;
+margin: 1.4rem 0;
+padding: 16px 18px;
+background: #f6f8fa;
+border: 1px solid #d0d7de;
+border-left: 4px solid #0b4f6c;
+border-radius: 6px;
+font-size: 16px;
+}
+.pwgen-header {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 8px;
+margin-bottom: 10px;
+}
+.pwgen-badge {
+font-size: 13px;
+padding: 2px 8px;
+border-radius: 12px;
+background: #e2f3e4;
+color: #225728;
+font-weight: 600;
+}
+.pwgen-output-row {
+display: flex;
+flex-wrap: wrap;
+align-items: stretch;
+gap: 8px;
+margin-bottom: 12px;
+}
+.pwgen-output {
+flex: 1 1 280px;
+display: block;
+padding: 10px 12px;
+background: #ffffff;
+border: 1px solid #c6cbd1;
+border-radius: 4px;
+font-family: Menlo, Monaco, Consolas, monospace;
+font-size: 18px;
+font-weight: 700;
+color: #1b1b1b;
+word-break: break-word;
+user-select: all;
+}
+.pwgen-actions {
+display: flex;
+gap: 6px;
+}
+.pwgen-btn {
+padding: 8px 14px;
+font-size: 14px;
+font-weight: 600;
+border: 1px solid #b5bcc4;
+border-radius: 4px;
+background: #ffffff;
+color: #1b1b1b;
+cursor: pointer;
+}
+.pwgen-btn:hover,
+.pwgen-btn:focus {
+background: #eaeef2;
+}
+.pwgen-btn-primary {
+background: #0b4f6c;
+border-color: #0b4f6c;
+color: #ffffff;
+}
+.pwgen-btn-primary:hover,
+.pwgen-btn-primary:focus {
+background: #083b52;
+}
+.pwgen-controls {
+display: flex;
+flex-wrap: wrap;
+gap: 10px 18px;
+align-items: center;
+margin-bottom: 10px;
+font-size: 14px;
+}
+.pwgen-field {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+margin: 0;
+font-weight: 400;
+}
+.pwgen-field select {
+padding: 4px 8px;
+border: 1px solid #c6cbd1;
+border-radius: 4px;
+background: #ffffff;
+font-size: 14px;
+}
+.pwgen-check {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+margin: 0;
+font-weight: 400;
+cursor: pointer;
+}
+.pwgen-note {
+margin: 0;
+font-size: 13px;
+color: #555;
+}
 </style>
 
 
@@ -437,6 +547,18 @@ line-height: 30px;
           <li><a href="#mit-tegyél-1" id="toc-mit-tegyél-1"><span class="toc-section-number">2.8</span> Mit tegyél?</a></li>
           <li><a href="#hova-fordulhatsz-1" id="toc-hova-fordulhatsz-1"><span class="toc-section-number">2.9</span> Hova fordulhatsz?</a></li>
           <li><a href="#források-1" id="toc-források-1"><span class="toc-section-number">2.10</span> Források</a></li>
+          </ul></li>
+          <li><a href="#jelszavak-és-biztonságos-bejelentkezés" id="toc-jelszavak-és-biztonságos-bejelentkezés"><span class="toc-section-number">3</span> Jelszavak és biztonságos bejelentkezés</a>
+          <ul>
+          <li><a href="#miért-veszélyes-ugyanazt-a-jelszót-használni" id="toc-miért-veszélyes-ugyanazt-a-jelszót-használni"><span class="toc-section-number">3.1</span> Miért veszélyes ugyanazt a jelszót használni?</a></li>
+          <li><a href="#jelszókezelő-az-egyetlen-reális-megoldás" id="toc-jelszókezelő-az-egyetlen-reális-megoldás"><span class="toc-section-number">3.2</span> Jelszókezelő: az egyetlen reális megoldás</a></li>
+          <li><a href="#hogyan-készíts-erős-jelmondatot" id="toc-hogyan-készíts-erős-jelmondatot"><span class="toc-section-number">3.3</span> Hogyan készíts erős jelmondatot?</a></li>
+          <li><a href="#a-biztonsági-kérdések-csapdája" id="toc-a-biztonsági-kérdések-csapdája"><span class="toc-section-number">3.4</span> A „biztonsági kérdések” csapdája</a></li>
+          <li><a href="#kétfaktoros-bejelentkezés-2fa" id="toc-kétfaktoros-bejelentkezés-2fa"><span class="toc-section-number">3.5</span> Kétfaktoros bejelentkezés (2FA)</a></li>
+          <li><a href="#jelszókulcsok-passkey" id="toc-jelszókulcsok-passkey"><span class="toc-section-number">3.6</span> Jelszókulcsok (<em>passkey</em>)</a></li>
+          <li><a href="#biometria-ujjlenyomat-és-arcfelismerés" id="toc-biometria-ujjlenyomat-és-arcfelismerés"><span class="toc-section-number">3.7</span> Biometria: ujjlenyomat és arcfelismerés</a></li>
+          <li><a href="#mit-tegyél-2" id="toc-mit-tegyél-2"><span class="toc-section-number">3.8</span> Mit tegyél?</a></li>
+          <li><a href="#források-2" id="toc-források-2"><span class="toc-section-number">3.9</span> Források</a></li>
           </ul></li>
           </ul>
         </div>
@@ -935,6 +1057,169 @@ line-height: 30px;
 <h2 data-number="2.10"><span class="header-section-number">2.10</span> Források</h2>
 </section>
 </section>
+<section id="jelszavak-és-biztonságos-bejelentkezés" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Jelszavak és biztonságos bejelentkezés</h1>
+<p>Sokan évek óta ugyanazt a jelszót használják a levélfiókjukhoz, a webáruházakhoz és a közösségi oldalakhoz – legfeljebb a végére tesznek egy számot vagy felkiáltójelet. Kényelmes, amíg egyetlen kisebb weboldalról ki nem szivárognak az adatok. Onnantól a támadók automatikusan kipróbálják ugyanazt az e-mail-cím és jelszó párost a bankodnál, a leveleződnél és minden más fiókodnál.<a href="#fn35" class="footnote-ref" id="fnref35" role="doc-noteref"><sup>35</sup></a></p>
+<p>A megoldás nem az, hogy fejből megjegyzel ötven bonyolult jelszót. Hanem az, hogy rendszert építesz: külön jelszót minden fiókhoz, a legfontosabbaknál pedig még egy védelmi réteget.</p>
+<section id="miért-veszélyes-ugyanazt-a-jelszót-használni" class="level2" data-number="3.1">
+<h2 data-number="3.1"><span class="header-section-number">3.1</span> Miért veszélyes ugyanazt a jelszót használni?</h2>
+<p>Ha egy weboldalt feltörnek, a kiszivárgott belépési adatok gyakran nyilvános adatbázisokba kerülnek. Egy támadónak nem kell kitalálnia a jelszavadat: elég, ha egy programmal végigpróbálja a régi szivárgásokból származó jelszavaidat a nagyobb szolgáltatásoknál.<a href="#fn36" class="footnote-ref" id="fnref36" role="doc-noteref"><sup>36</sup></a></p>
+<p>Ezért két szabály mindennél fontosabb:</p>
+<ol type="1">
+<li><strong>Minden fiókhoz külön jelszó tartozzon.</strong> Ha az egyik oldal sérül, a többi fiókod biztonságban marad.</li>
+<li><strong>A hosszúság többet számít, mint a trükkös karakterek.</strong> Egy hosszú, véletlenszerű jelszót vagy jelmondatot sokkal nehezebb feltörni, mint egy rövidet, amelyben az <code>a</code> betűt <code>@</code>-ra cserélted.<a href="#fn37" class="footnote-ref" id="fnref37" role="doc-noteref"><sup>37</sup></a> <a href="#fn38" class="footnote-ref" id="fnref38" role="doc-noteref"><sup>38</sup></a></li>
+</ol>
+<div class="callout-gyakori-hiba">
+<blockquote>
+<p><strong>Gyakori hiba:</strong> A rendszeres, „háromhavonta kötelező” jelszócsere. Ha túl gyakran kell új jelszót kitalálnod, könnyen gyengébb, kiszámítható változatokat választasz (<code>Tavaszi2026!</code>, <code>Nyari2026!</code>). Jelszót akkor érdemes cserélni, ha gyanús belépést látsz, adatszivárgásról kapsz hírt, vagy korábban több helyen használtad ugyanazt.<a href="#fn39" class="footnote-ref" id="fnref39" role="doc-noteref"><sup>39</sup></a></p>
+</blockquote>
+</div>
+</section>
+<section id="jelszókezelő-az-egyetlen-reális-megoldás" class="level2" data-number="3.2">
+<h2 data-number="3.2"><span class="header-section-number">3.2</span> Jelszókezelő: az egyetlen reális megoldás</h2>
+<p>Az emberi memória nem arra való, hogy több tucat véletlenszerű jelszót tároljon. Erre való a <strong>jelszókezelő</strong> (<em>password manager</em>): egy program, amely erős, egyedi jelszavakat készít helyetted, biztonságosan tárolja őket, és egyetlen <strong>mesterjelszóval</strong> (<em>master password</em>) nyitható.<a href="#fn40" class="footnote-ref" id="fnref40" role="doc-noteref"><sup>40</sup></a></p>
+<p>Mit tud egy jó jelszókezelő?</p>
+<ul>
+<li>Olyan véletlenszerű jelszavakat generál, amelyeket sem ember, sem program nem talál ki könnyen.</li>
+<li>Megjegyzi a belépési adataidat és a biztonsági kérdésekre adott válaszaidat is.</li>
+<li>Szinkronizálja a fiókjaidat a telefonod és a számítógéped között.</li>
+<li>Figyelmeztet, ha ugyanazt a jelszót több helyen használod, és sok esetben csak a valódi weboldalon tölti ki automatikusan az adatokat – ez az adathalászat ellen is véd.</li>
+</ul>
+<p>Nem kell fizetős szolgáltatással kezdeni. Az Apple eszközök beépített <strong>Jelszavak</strong> alkalmazása, a Google jelszókezelője, vagy a nyílt forráskódú, ingyenesen is használható <strong>Bitwarden</strong> és <strong>KeePassXC</strong> a legtöbb családnak bőven elég. Több jelszókezelőben családi megosztás is van, így a közös fiókok (például a streaming vagy a router belépője) egy helyen, biztonságosan megoszthatók.</p>
+<p>Fontos ugyanakkor látni a korlátait is:<a href="#fn41" class="footnote-ref" id="fnref41" role="doc-noteref"><sup>41</sup></a></p>
+<ul>
+<li><strong>Egyetlen kulcs nyit mindent.</strong> Ezért a mesterjelszónak különösen erősnek kell lennie, és érdemes kétfaktoros bejelentkezéssel is védeni.</li>
+<li><strong>Az eszköz tisztasága továbbra is számít.</strong> Ha egy kártevő program (<em>malware</em>) vagy kémprogram kerül a gépedre, az figyelheti, mit gépelsz be – ezért a rendszerfrissítéseket ne halogasd.</li>
+</ul>
+<div class="callout-tipp">
+<blockquote>
+<p><strong>Tipp:</strong> Ha egy családtag – például egy nagyszülő – idegenkedik a jelszókezelőtől, egy egyszerű, papír alapú jelszófüzet is működhet, ha biztonságos helyen tartja otthon. Még mindig sokkal jobb különböző, erős jelszavakat füzetbe írni, mint mindenhol ugyanazt a gyenge jelszót használni.<a href="#fn42" class="footnote-ref" id="fnref42" role="doc-noteref"><sup>42</sup></a></p>
+</blockquote>
+</div>
+</section>
+<section id="hogyan-készíts-erős-jelmondatot" class="level2" data-number="3.3">
+<h2 data-number="3.3"><span class="header-section-number">3.3</span> Hogyan készíts erős jelmondatot?</h2>
+<p>Akkor is marad néhány jelszó, amelyet fejből kell tudnod:<a href="#fn43" class="footnote-ref" id="fnref43" role="doc-noteref"><sup>43</sup></a></p>
+<ul>
+<li>a telefonod és a számítógéped feloldó kódja vagy jelszava;</li>
+<li>a teljes lemeztitkosítás jelszava (ha be van kapcsolva);</li>
+<li>a jelszókezelőd mesterjelszava;</li>
+<li>az elsődleges e-mail-fiókod jelszava (mert ide érkeznek a jelszó-visszaállító levelek).</li>
+</ul>
+<p>Az emberek rosszak abban, hogy valóban véletlenszerű dolgokat találjanak ki: akaratlanul is születési dátumokat, kedvenc szavakat, megszokott mintákat használunk.<a href="#fn44" class="footnote-ref" id="fnref44" role="doc-noteref"><sup>44</sup></a></p>
+<p>Erre találták ki a <strong>jelmondatot</strong> (<em>passphrase</em>): négy–hat teljesen véletlenszerű, egymáshoz nem kapcsolódó szó egymás után, például szóközökkel vagy kötőjelekkel elválasztva. Az EFF ajánlása szerint a mesterjelszóhoz és a lemeztitkosításhoz legalább <strong>hat véletlen szó</strong> érdemes.<a href="#fn45" class="footnote-ref" id="fnref45" role="doc-noteref"><sup>45</sup></a></p>
+<p><img role="img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDcwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+CiAgPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSI0NzAiIGZpbGw9IiNmZmZmZmYiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjM4IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiMWIxYiI+TWnDqXJ0IGVyxZFzZWJiIGEgamVsbW9uZGF0IGEgdHLDvGtrw7ZzIGplbHN6w7Nuw6FsPzwvdGV4dD4KCiAgPCEtLSBMZWZ0IHBhbmVsOiBjb21wbGljYXRlZCBzaG9ydCBwYXNzd29yZCAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjI2IiB5PSI2NCIgd2lkdGg9IjM3MiIgaGVpZ2h0PSIzMzAiIHJ4PSIxMCIgZmlsbD0iI2ZkZjRmNCIgc3Ryb2tlPSIjYzA0ODQ4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjIxMiIgeT0iOTYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOWEyYzJjIj5Cb255b2x1bHQsIGRlIHLDtnZpZCBqZWxzesOzPC90ZXh0PgoKICAgIDxyZWN0IHg9IjUyIiB5PSIxMTQiIHdpZHRoPSIzMjAiIGhlaWdodD0iNDQiIHJ4PSI2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkOWEwYTAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIyMTIiIHk9IjE0MyIgZm9udC1zaXplPSIyMSIgZm9udC1mYW1pbHk9Ik1lbmxvLCBDb25zb2xhcywgbW9ub3NwYWNlIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiMWIxYiI+VHIwdWI0ZG9yJmFtcDszPC90ZXh0PgoKICAgIDxnIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMyYzJjMmMiPgogICAgICA8dGV4dCB4PSI0OCIgeT0iMTg4Ij7igKIgRWd5IGlzbWVydCBzesOzICsgdGlwaWt1cyBjc2Vyw6lrIChv4oaSMCwgYeKGkjQpPC90ZXh0PgogICAgICA8dGV4dCB4PSI0OCIgeT0iMjEyIj7igKIgRWd5IMOtcsOhc2plbCDDqXMgZWd5IHN6w6FtIGEgdsOpZ8OpbjwvdGV4dD4KICAgICAgPHRleHQgeD0iNDgiIHk9IjIzNiI+4oCiIEtpc3rDoW3DrXRoYXTDsyBtaW50YToga2IuIDI4IGJpdCBlbnRyw7NwaWE8L3RleHQ+CiAgICA8L2c+CgogICAgPHJlY3QgeD0iNTIiIHk9IjI2MCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSI2NiIgcng9IjgiIGZpbGw9IiNmYmU0ZTQiIHN0cm9rZT0iI2Q5N2I3YiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjIxMiIgeT0iMjg4IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzhhMmYyZiI+RmVsdMO2cmhldMWROiBrYi4gMyBuYXAgYWxhdHQ8L3RleHQ+CiAgICA8dGV4dCB4PSIyMTIiIHk9IjMxMSIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZiMmIyYiI+KDEgMDAwIHByw7Niw6Fsa296w6FzIC8gbcOhc29kcGVyYyBtZWxsZXR0KTwvdGV4dD4KCiAgICA8dGV4dCB4PSIyMTIiIHk9IjM1OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM4YTJmMmYiPkVtYmVybmVrOiBuZWjDqXogbWVnamVneWV6bmksPC90ZXh0PgogICAgPHRleHQgeD0iMjEyIiB5PSIzNzgiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM1NTUiPmfDqXBuZWs6IGvDtm5uecWxIGtpdGFsw6FsbmkuPC90ZXh0PgogIDwvZz4KCiAgPCEtLSBSaWdodCBwYW5lbDogcmFuZG9tIG11bHRpLXdvcmQgcGFzc3BocmFzZSAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjQyMiIgeT0iNjQiIHdpZHRoPSIzNzIiIGhlaWdodD0iMzMwIiByeD0iMTAiIGZpbGw9IiNmMmY5ZjQiIHN0cm9rZT0iIzFiNmIzYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSI2MDgiIHk9Ijk2IiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiNmIzYSI+TsOpZ3kgdsOpbGV0bGVuIGjDqXRrw7Z6bmFwaSBzesOzPC90ZXh0PgoKICAgIDxyZWN0IHg9IjQ0OCIgeT0iMTE0IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjQ0IiByeD0iNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjOWFjOWE3IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iNjA4IiB5PSIxNDMiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJNZW5sbywgQ29uc29sYXMsIG1vbm9zcGFjZSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYjFiMWIiPmhlbHllcyBsw7MgZWxlbSB0xbF6xZFnw6lwPC90ZXh0PgoKICAgIDxnIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMyYzJjMmMiPgogICAgICA8dGV4dCB4PSI0NDQiIHk9IjE4OCI+4oCiIDQgdsOpbGV0bGVuIHN6w7MgKDIgMDQ4LWFzIHN6w7NqZWd5esOpa2LFkWwpPC90ZXh0PgogICAgICA8dGV4dCB4PSI0NDQiIHk9IjIxMiI+4oCiIEVneXN6ZXLFsSBiZXTFsWssIG3DqWdpcyBob3NzesO6ICgyMiBrYXJha3Rlcik8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjQ0NCIgeT0iMjM2Ij7igKIgS2IuIDQ0IGJpdCBlbnRyw7NwaWEgKDXigJM2IHN6w7N2YWw6IDU14oCTNjYrIGJpdCk8L3RleHQ+CiAgICA8L2c+CgogICAgPHJlY3QgeD0iNDQ4IiB5PSIyNjAiIHdpZHRoPSIzMjAiIGhlaWdodD0iNjYiIHJ4PSI4IiBmaWxsPSIjZTJmM2U0IiBzdHJva2U9IiM3OWMwODMiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSI2MDgiIHk9IjI4OCIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjU3MjgiPkZlbHTDtnJoZXTFkToga2IuIDU1MCDDqXYgYWxhdHQ8L3RleHQ+CiAgICA8dGV4dCB4PSI2MDgiIHk9IjMxMSIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzJlNmIzNCI+KDEgMDAwIHByw7Niw6Fsa296w6FzIC8gbcOhc29kcGVyYyBtZWxsZXR0KTwvdGV4dD4KCiAgICA8dGV4dCB4PSI2MDgiIHk9IjM1OCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjU3MjgiPkVtYmVybmVrOiBrw7ZubnnFsSBrw6lwcMOpIMO2c3N6ZWvDtnRuaSw8L3RleHQ+CiAgICA8dGV4dCB4PSI2MDgiIHk9IjM3OCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzU1NSI+Z8OpcG5lazogc3ppbnRlIGxlaGV0ZXRsZW4ga2l0YWzDoWxuaS48L3RleHQ+CiAgPC9nPgoKICA8dGV4dCB4PSI0MTAiIHk9IjQyNiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzQ0NCI+QSBob3NzesO6c8OhZyDDqXMgYSB2YWzDs2RpIHbDqWxldGxlbnN6ZXLFsXPDqWcgdMO2YmJldCDDqXIgYSB0csO8a2vDtnMga2FyYWt0ZXJjc2Vyw6lrbsOpbC48L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSI0NTAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM2NjYiPkF6IHhrY2QgIzkzNiAo4oCeUGFzc3dvcmQgU3RyZW5ndGjigJ0sIFJhbmRhbGwgTXVucm9lKSDDqXMgYSBjb3JyZWN0aG9yc2UucHcgZ29uZG9sYXRtZW5ldGUgYWxhcGrDoW4uPC90ZXh0Pgo8L3N2Zz4K" /></p>
+<p>A szavakat nem fejből kell kitalálni, mert úgy megint könnyen kiszámítható lesz. A legtöbb jelszókezelő tud véletlen jelmondatot generálni, de akár dobókockával és szójegyzékkel (<em>Diceware</em>) is készíthetsz egyet otthon – gyerekekkel kifejezetten jó közös játék, amelyből egyből érthető, miért erős a véletlenszerűség.<a href="#fn46" class="footnote-ref" id="fnref46" role="doc-noteref"><sup>46</sup></a> Ha online eszközt próbálnál ki, a nyílt forráskódú <strong>correcthorse.pw</strong> jó példa: reklám és követés nélkül, helyben a böngésződben, kriptográfiailag biztonságos véletlenszám-generátorral válogat 2 048–8 192 szavas listából (ott is 5–6 szót érdemes választani).<a href="#fn47" class="footnote-ref" id="fnref47" role="doc-noteref"><sup>47</sup></a> A legfontosabb mesterjelszavadat viszont a biztonság kedvéért inkább offline (jelszókezelővel vagy dobókockával) készítsd el.</p>
+<p>Például: <code>bicikli-kandalló-térkép-cseresznye-híd-lámpa</code> sokkal erősebb és könnyebben megjegyezhető, mint a <code>M@ci2015!</code>.</p>
+<p>Próbáld ki itt helyben – a generátor a böngésződben, internetkapcsolat nélkül működik:</p>
+<div id="passphrase-generator">
+
+</div>
+</section>
+<section id="a-biztonsági-kérdések-csapdája" class="level2" data-number="3.4">
+<h2 data-number="3.4"><span class="header-section-number">3.4</span> A „biztonsági kérdések” csapdája</h2>
+<p>Több weboldal még mindig kér „biztonsági kérdéseket” a fiók helyreállításához: <em>Mi volt az első háziállatod neve? Melyik általános iskolába jártál? Mi édesanyád leánykori neve?</em></p>
+<p>Ezekkel az a gond, hogy az őszinte válaszok nagy része nyilvánosan kideríthető – közösségi oldalakról, családi posztokból vagy régi osztályképekből.<a href="#fn48" class="footnote-ref" id="fnref48" role="doc-noteref"><sup>48</sup></a></p>
+<p>A megoldás egyszerű: <strong>ne adj valódi választ.</strong> Írj be egy véletlenszerű, kitalált szót vagy jelszókezelővel generált karaktersort, és mentsd el a jelszókezelődbe az adott fiókhoz.<a href="#fn49" class="footnote-ref" id="fnref49" role="doc-noteref"><sup>49</sup></a> Az sem baj, ha az „első háziállatod neve” egy értelmetlen szópár – a lényeg, hogy ne legyen kitalálható, és sehol máshol ne használd ugyanazt.</p>
+</section>
+<section id="kétfaktoros-bejelentkezés-2fa" class="level2" data-number="3.5">
+<h2 data-number="3.5"><span class="header-section-number">3.5</span> Kétfaktoros bejelentkezés (2FA)</h2>
+<p>Egy erős, egyedi jelszó sokat ér, de a legfontosabb fiókoknál – e-mail, bank, Apple- vagy Google-fiók, közösségi oldalak, jelszókezelő – érdemes bekapcsolni a <strong>kétfaktoros bejelentkezést</strong> (<em>two-factor authentication</em>, röviden 2FA).<a href="#fn50" class="footnote-ref" id="fnref50" role="doc-noteref"><sup>50</sup></a></p>
+<p>Ez azt jelenti, hogy a belépéshez két dolog kell: valami, amit <strong>tudsz</strong> (a jelszavad), és valami, ami <strong>nálad van</strong> (például a telefonodon futó hitelesítő alkalmazás vagy egy fizikai biztonsági kulcs). Ha valaki megszerzi a jelszavadat, a második tényező nélkül nem tud belépni.</p>
+<table>
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 41%" />
+<col style="width: 41%" />
+</colgroup>
+<thead>
+<tr>
+<th>Módszer</th>
+<th>Hogyan működik?</th>
+<th>Mire figyelj?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SMS-kód</strong></td>
+<td>Belépéskor szöveges üzenetben kapsz egy egyszeri kódot.</td>
+<td>Jobb, mint a semmi, de támadók átirányíthatják vagy megszerezhetik a telefonszámot (SIM-csere). Ha van más opció, válassz erősebbet.<a href="#fn51" class="footnote-ref" id="fnref51" role="doc-noteref"><sup>51</sup></a></td>
+</tr>
+<tr>
+<td><strong>Hitelesítő alkalmazás</strong></td>
+<td>Egy app (pl. a jelszókezelődbe építve, vagy külön app, mint az Aegis, Ente Auth, Google Authenticator) 30 másodpercenként új kódot generál, internet nélkül is.</td>
+<td>Jó, megbízható választás a mindennapokban. Nézd meg, van-e végponttól végpontig titkosított biztonsági mentése.<a href="#fn52" class="footnote-ref" id="fnref52" role="doc-noteref"><sup>52</sup></a></td>
+</tr>
+<tr>
+<td><strong>Hardveres biztonsági kulcs</strong></td>
+<td>Külön USB-s vagy NFC-s kis eszköz (pl. YubiKey), amelyet megérintesz belépéskor.</td>
+<td>A legerősebb védelem, adathalászat ellen is véd. Érdemes belőle kettőt tartani (egy tartalékot otthon).<a href="#fn53" class="footnote-ref" id="fnref53" role="doc-noteref"><sup>53</sup></a></td>
+</tr>
+<tr>
+<td><strong>Egyszer használatos helyreállító kódok</strong></td>
+<td>A szolgáltatás előre ad egy listát 6–10 egyszeri kódról, amelyeket kinyomtathatsz és eltehetsz.</td>
+<td>Akkor ment meg, ha elveszik vagy elromlik a telefonod. Minden kód csak egyszer működik.<a href="#fn54" class="footnote-ref" id="fnref54" role="doc-noteref"><sup>54</sup></a></td>
+</tr>
+</tbody>
+</table>
+<div class="callout-figyelem">
+<blockquote>
+<p><strong>Figyelem:</strong> Ha elveszíted a telefonodat, és nincs sem biztonsági mentésed a hitelesítő alkalmazásról, sem elmentett helyreállító kódod, végleg kizárhatod magad a saját fiókodból.<a href="#fn55" class="footnote-ref" id="fnref55" role="doc-noteref"><sup>55</sup></a> A helyreállító kódokat nyomtasd ki és tedd biztonságos helyre otthon, vagy ellenőrizd, hogy a hitelesítő appod biztonsági mentése jelszóval védett, végponttól végpontig titkosított-e.</p>
+</blockquote>
+</div>
+</section>
+<section id="jelszókulcsok-passkey" class="level2" data-number="3.6">
+<h2 data-number="3.6"><span class="header-section-number">3.6</span> Jelszókulcsok (<em>passkey</em>)</h2>
+<p>A <strong>jelszókulcs</strong> (<em>passkey</em>) a jelszavak modernebb utódja. Egyre több nagy szolgáltatás – Google, Apple, Microsoft, Amazon, TikTok, több bank és webshop – már támogatja.<a href="#fn56" class="footnote-ref" id="fnref56" role="doc-noteref"><sup>56</sup></a></p>
+<p>Lényege, hogy nincs mit megjegyezni, begépelni vagy elrontani. A készüléked (vagy a jelszókezelőd) egy titkos kulcspárt hoz létre: a nyilvános rész a weboldalnál van, a privát kulcs pedig nálad marad. Belépéskor a telefonod vagy a számítógéped helyben igazolja, hogy te vagy az (ujjlenyomattal, arcfelismeréssel vagy PIN-kóddal), és titkosítva válaszol a weboldalnak.<a href="#fn57" class="footnote-ref" id="fnref57" role="doc-noteref"><sup>57</sup></a></p>
+<p>Miért erősebb a hagyományos jelszónál?</p>
+<ul>
+<li><strong>Ellenáll az adathalászatnak.</strong> A jelszókulcs csak a valódi webcímhez kötődik: ha egy hamis, megtévesztő oldalra kattintasz, a rendszer egyszerűen nem ajánlja fel a belépést.<a href="#fn58" class="footnote-ref" id="fnref58" role="doc-noteref"><sup>58</sup></a></li>
+<li><strong>Nincs újrahasználat.</strong> Minden oldalhoz automatikusan külön kulcs készül.</li>
+<li><strong>Nem szivárog ki a titkod.</strong> Ha a weboldalt feltörik, ott csak a nyilvános rész van meg, amivel a támadó önmagában nem tud belépni.</li>
+</ul>
+<p>Mire figyelj jelszókulcs használatakor?</p>
+<ul>
+<li><strong>Ne csak egyetlen eszközön legyen meg.</strong> Ha a jelszókulcs szinkronizált (pl. Apple-, Google-fiókban vagy jelszókezelőben), egy elveszett telefon után új eszközről is visszakapod. Ha csak egy helyi eszközön tárolod, mindig legyen tartalék belépési módod (második eszköz, hardveres kulcs vagy helyreállító kód).</li>
+<li><strong>Végezd el a jelszókezelőd vagy fiókod védelmét előbb.</strong> A szinkronizált jelszókulcsok annyira biztonságosak, amennyire a mögöttük lévő fiókod (erős mesterjelszó + 2FA).</li>
+</ul>
+</section>
+<section id="biometria-ujjlenyomat-és-arcfelismerés" class="level2" data-number="3.7">
+<h2 data-number="3.7"><span class="header-section-number">3.7</span> Biometria: ujjlenyomat és arcfelismerés</h2>
+<p>Az ujjlenyomat-olvasó és az arcfelismerés (<em>Face ID</em>, <em>Touch ID</em>, Android biometria) ma már szinte minden telefonon és sok laptopon alapfunkció. Kényelmesek és gyorsak – és megfelelően használva növelik is a biztonságot, mert nem kell nyilvános helyen beütnöd a PIN-kódodat, ahol mások kifigyelhetik.</p>
+<p>Jó tudni, hogyan működik: a modern telefonokon az ujjlenyomatod vagy az arcod lenyomata <strong>nem hagyja el a készüléket</strong>. Egy külön biztonsági chipben tárolódik, és a weboldalak vagy alkalmazások csak egy „igen/nem” választ kapnak arról, hogy sikeres volt-e a helyi azonosítás.</p>
+<p>A biometriának azonban van három fontos korlátja, amelyről ritkán esik szó:</p>
+<ol type="1">
+<li><strong>Nem tudod megváltoztatni.</strong> Ha egy jelszó kiszivárog, lecseréled. Az ujjlenyomatodat nem tudod. Ezért ne adj meg biometrikus adatot olyan ismeretlen appnak vagy szolgáltatásnak, amely magát a mintát akarja feltölteni a saját szerverére.</li>
+<li><strong>A mögötte lévő PIN-kód számít.</strong> Újraindítás után, több sikertelen próbálkozásnál vagy néhány naponta a telefon mindig kéri a feloldó kódot. Ha a PIN-ed <code>1234</code> vagy a születési éved, a biometria nem véd meg attól, aki megszerzi a készüléket. Használj legalább 6 számjegyű (vagy betűs-számos) feloldó kódot.</li>
+<li><strong>Kényszerhelyzetben könnyebb feloldani.</strong> Egyes helyzetekben – például határátlépéskor, lopásnál vagy kényszerítésnél – valaki könnyebben odanyomhatja az ujjadat az érzékelőhöz vagy az arcod elé tarthatja a telefont, mint hogy kiszedjen belőled egy fejből tudott jelmondatot.<a href="#fn59" class="footnote-ref" id="fnref59" role="doc-noteref"><sup>59</sup></a> Mind az iPhone-on, mind az Androidon van gyors mód arra, hogy egy gombkombinációval vagy a lezárási menüből (<em>Zárolás / Lockdown</em>) azonnal kikapcsold a biometriát, és csak a jelszóval lehessen belépni.</li>
+</ol>
+<div class="callout-szuloknek">
+<blockquote>
+<p><strong>Szülőknek:</strong> Ha a gyerek ujjlenyomatát vagy arcát is felveszed a saját telefonodra, azzal nemcsak a kijelzőt tudja feloldani, hanem sokszor a jelszókezelőt, a vásárlásokat és a banki alkalmazást is. Ha közös a tablet, inkább külön profilt vagy külön PIN-kódot használjatok a fizetésekhez és a szülői beállításokhoz.</p>
+</blockquote>
+</div>
+</section>
+<section id="mit-tegyél-2" class="level2" data-number="3.8">
+<h2 data-number="3.8"><span class="header-section-number">3.8</span> Mit tegyél?</h2>
+<p>Nem kell egyetlen este minden fiókodat átalakítani – kezdj a legfontosabbakkal:</p>
+<ol type="1">
+<li><strong>Válassz jelszókezelőt</strong> (akár a telefonod beépített megoldását vagy egy ingyenes, nyílt forráskódú appot), és készíts hozzá egy hat véletlen szóból álló mesterjelmondatot.</li>
+<li><strong>Kezdd a három legfontosabb fiókkal:</strong> elsődleges e-mail, bank, valamint az Apple- vagy Google-fiókod. Ezekhez legyen egyedi, hosszú jelszó.</li>
+<li><strong>Kapcsold be a kétfaktoros bejelentkezést</strong> ugyanennél a három fióknál – lehetőleg hitelesítő alkalmazással, ne SMS-sel.</li>
+<li><strong>Mentsd el vagy nyomtasd ki a helyreállító kódokat</strong>, és tedd őket biztonságos helyre otthon.</li>
+<li><strong>Ahol már elérhető, állíts be jelszókulcsot</strong> (<em>passkey</em>), és ellenőrizd, hogy legyen tartalék belépési módod.</li>
+<li><strong>Erősítsd meg a telefonod feloldó kódját</strong> (legalább 6 számjegyű PIN vagy jelmondat), és nézd meg, kinek az ujjlenyomata vagy arca van felvéve a készülékre.</li>
+<li><strong>Cseréld le a régi, őszinte biztonsági kérdéseket</strong> véletlen válaszokra, és mentsd el őket a jelszókezelőbe.</li>
+</ol>
+</section>
+<section id="források-2" class="level2" data-number="3.9">
+<h2 data-number="3.9"><span class="header-section-number">3.9</span> Források</h2>
+<div class="chapter-attribution">
+<p><em>A fejezet jelszavakról és kétfaktoros bejelentkezésről szóló részei az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának „Creating Strong Passwords” modulja alapján készültek, annak CC BY licence szerint átdolgozva, jelszókulcsokkal és biometriai gyakorlatokkal kiegészítve.</em></p>
+</div>
+</section>
+</section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr />
 <ol>
@@ -972,6 +1257,31 @@ line-height: 30px;
 <li id="fn32"><p>Disney+ Help, <em>Managing profiles</em> and <em>Kids Profiles</em>: https://help.disneyplus.com/ (megtekintve: 2026. december 14.).<a href="#fnref32" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn33"><p>HBO Max Support, <em>Managing profiles</em>: https://help.hbomax.com/ (megtekintve: 2026. december 14.).<a href="#fnref33" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn34"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Online Privacy for Parents and Youth</em>, utolsó felülvizsgálat: 2026. október 21., https://ssd.eff.org/module/online-privacy-for-parents-and-youth (megtekintve: 2026. december 9.).<a href="#fnref34" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn35"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref35" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn36"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref36" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn37"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref37" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn38"><p>National Institute of Standards and Technology (NIST), <em>Digital Identity Guidelines – Authentication and Lifecycle Management (SP 800-63B)</em>: https://pages.nist.gov/800-63-4/sp800-63b.html (megtekintve: 2026. december 14.).<a href="#fnref38" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn39"><p>National Institute of Standards and Technology (NIST), <em>Digital Identity Guidelines – Authentication and Lifecycle Management (SP 800-63B)</em>: https://pages.nist.gov/800-63-4/sp800-63b.html (megtekintve: 2026. december 14.).<a href="#fnref39" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn40"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref40" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn41"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref41" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn42"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref42" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn43"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref43" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn44"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref44" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn45"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref45" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn46"><p>Electronic Frontier Foundation, <em>New Wordlists for Random Passphrases</em> és dobókockás útmutató: https://www.eff.org/dice (megtekintve: 2026. december 14.).<a href="#fnref46" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn47"><p>Correct Horse Battery Staple jelmondat-generátor (GNU AGPLv3): https://correcthorse.pw (megtekintve: 2026. december 14.), valamint Randall Munroe: <em>xkcd #936 – Password Strength</em>, https://xkcd.com/936/ (CC BY-NC 2.5).<a href="#fnref47" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn48"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref48" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn49"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref49" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn50"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref50" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn51"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref51" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn52"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref52" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn53"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref53" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn54"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref54" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn55"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref55" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn56"><p>FIDO Alliance, <em>Passkeys (Passkey Authentication)</em>: https://fidoalliance.org/passkeys/ (megtekintve: 2026. december 14.).<a href="#fnref56" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn57"><p>FIDO Alliance, <em>Passkeys (Passkey Authentication)</em>: https://fidoalliance.org/passkeys/ (megtekintve: 2026. december 14.).<a href="#fnref57" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn58"><p>FIDO Alliance, <em>Passkeys (Passkey Authentication)</em>: https://fidoalliance.org/passkeys/ (megtekintve: 2026. december 14.).<a href="#fnref58" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn59"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref59" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
         </div>
@@ -1224,5 +1534,279 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
             }
         })();
     </script>
+    <script>// Auto-generated by scripts/build-hu-wordlist.py (hu_HU.dic + modern Hungarian frequency list)
+// 2048 unique everyday Hungarian words (11 bits/word), min 3 chars, ASCII-collision-free.
+window.NORMAKLUB_HU_WORDS = "abba ablak abszolút adag addig adott adta aggódik ahelyett ahogyan ahol ahonnan ahová ajtó ajándék akar akció akik akkora akárcsak akárhogy akárki akármi alacsony alak alig alkalmas alkalom alku alma alszik alszol alszom aludj aludni aludt aludtam alól ameddig amelyek amelyik amerikai amiatt amik amilyen amin amire amiért amióta amíg amúgy angol angyal annak annál anya anyag anyu anélkül apró apát arany aranyos arra arrébb asztal attól atya autó azaz azelőtt aznap azok azon azonban azonnal azzal azóta baba bagoly bajnok bank banán barack barna barát befelé bele belső beléd belém belőle belőled belőlem belőlük benn benne benned bennem bennük bennünk bent beszéd beszél beszélt bicikli bika bimbó bivaly bizony bizonyos bobby bocsi bocsánat bocsáss bodza bokor boldog bolond bolt bolygó borsó brit buli bumm busz bácsi bájos bálna bánt bánya bárcsak bárhol bárka bármikor bárány bátor bébi béka béke bélyeg bölcs búvár búza bükk büszke bőrönd bőven bűvész ceruza cica cipő cirkusz citrom csaj csakhogy csakis család családi csapat csapda csend csendes cserébe cserép csiga csikó csillag csinos csinál csirke csizma csoda csodás csomó csoport csukd csupa csupán csésze csók csónak csúcs csúnya cucc cuki cukor cápa cédrus célpont címke darab daru datolya dehogy dehogyis delfin derek deszka dinnye diák dió doboz doki doktor dolgok dolgozik dollár dolog domb donna drága duda dunna dupla durva déli délután döntés döntött dühös dűne ebbe ebéd ecet ecset eddig edző egek egres egyben egyből egyedül egyelőre egyes egyesült egyetem egyetlen egyfajta egyik egymás egyre egyszer egyszerű egység egyéb egyél együtt egér egész egészen ekkor ekkora elefánt elegem eleget elem eljárás ellene ellenem elleni ellenség ellenére elmúlt első eltűnt elég eléggé előbb elől előre először előtte előtted előttem előtti előttünk előző ember emberi emiatt emlék energia engedély engem ennek enni ennél enyém eper erdő eredeti eredmény erkély ernyő erre errefelé erős eset esetleg esik esküszöm esküvő este esti eszed eszel eszem eszik eszköz esély eső ettem ettől evett evező extra ezek ezelőtt ezen ezer ezredes ezután ezzel ezúttal ezüst fahéj fair fajta falat falu farsang fasor fazék fecske fedél fehér fejében fekete fekszik feküdj feladat fele feleség felhő felirat felnőtt felség felső felvétel fene fenn fent fenyő fest fiad fiam fiatal fickó figyel figyelem film finom fizet fizetett fizikai fiók fióka fogva folyik folyton folyó font fontos fonál fordul forog forrás forró fotel franc francia frank friss fura furcsa fáklya fánk fáradt félig félre fény fényes férfi férfiak férj fészek fésű fóka föld földi függ függöny fülke fürdő főleg főnök fűszer fűzfa galamb gally garázs gazda gazdag gerenda gerle gitár golyó gomba gombóc gond gondol gondola gondolat gondolt gordon gránit gumi gyakran gyalog gyanta gyanús gyapjú gyenge gyep gyere gyerek gyermek gyertek gyertya gyerünk gyopár gyors gyufa gyár gyáva gyík gyökér gyöngy gyönyörű győzelem gyűrű gólya habár hacsak hadd hadnagy hadsereg hagy hagyma hagyott hahó hajlandó hajnal hajnali hajrá hajó halad hall hallani hallasz hallja halljuk hallod hallok hallom hallott hallotta halló halász hamar hamarabb hamis hamu hang hangya hangzik hangzott harang harc harci harcos harcsa harmadik harmat hasonlít hasonló hasznos használ használt hatalmas hatalom hattyú határ havas haver haza hazafelé hazudik hegedű hegy hely helyes helyette helyi helyre helyzet henger henry herceg hercegnő hernyó hete heti hiba hibás hidd hideg higgy higgye hinni hinném hinta hirtelen hiszed hiszek hiszel hiszem hiszen hiszi hiszik hitte hitted hittem hittük hiába hiányzik hogyan hogyha hogyhogy hogyne hold holnap homok honnan hordó horgony horog hosszú hotel hová hozzá hozzád hozzájuk hozzám hozzánk hullám huncut huszár hála hálás háló hárfa hárman hármas három hársfa hátha hátra hátrébb hátsó hátul házas házi hétfő híd híres hívom hívott hód hóember hógolyó hónap hóvirág hölgy húsz hűha hűtő hűvös ibolya idegen ideges ideig idáig idén idős idővel ifjú igaz igazgató igazi igazság igazán igenis iglu igyunk igyál ijesztő ikrek illat illetve illik ilyenek ilyenkor ilyesmi ilyet inda indiai indul ing inga ingyen inkább innen inni iroda irány iskola iskolai ismer ismert ismerős ismét isten isteni istálló iszik iszol iszom ital ittam itteni itthon ivott izgalmas izgatott izom jaguár japán jegy jelen jelenleg jelent jelentős jelet jelkép jelmez jesszus jobb jobban jogi juhar juhász jutalom jutott jácint járt jártam jártunk játszani játszik játszol játszom játszott játszunk játék játékos jávor jég jéghegy jóképű józan jöhet jöjjenek jöjjön jönne jönnek jönni jönnie jönnöd jössz jött jöttek jöttem jöttél jöttünk jövök jövünk jövő jövőre kabát kacsa kagyló kaja kakukk kalap kalász kalóz kamera kamilla kamra kandúr kanna kanál kapa kapitány kapocs kapta kapu karika karóra kastély kasza kavics kazán kecske kedd kedv kedvel kedvenc kedves kefe keleti kellemes kellene kellenek kellett kelljen kemence kemény kendő kenyér keres keresett kert kertész kerék kerül kesztyű ketrec ketten kettes kettő kevés kevésbé kezd kezdet kezdődik kicsi kicsoda kifelé kifli kilenc kilincs kincs kint király királyi királynő kisfiú kislány kissé kitűnő kivi kiváló kivéve klub kocka kocsi kolbász komoly komp konyha korai korall korona korsó korábban korábbi korán kosár kotta kovács krumpli kréta kukac kulacs kulcs kupola kuss kutya kád kártya kávé kék kéne képes képest képtelen kérdés kész készül készült késő később kétlem kígyó kínai kínos kísérlet kíváncsi kókusz köd kölcsön köles kölykök kölyök könnyebb könnyen könnyű könyv körbe körte körül kösz kötél követ közben közel közelben közelebb közeli közelébe központ központi közt köztük köztünk közös közül közülük kút küld küldetés küldött külső külön különben különös kürt küszöb labda lady lajhár lakat lakik lakás lapos lapát lavina lazac lecke lefelé legalább legyek legyen legyenek legyetek legyél legyünk lehető lejtő lejárt lekvár lencse lenne lenned lennem lenni lennie lennék lennél lennének lennénk lennünk lent lepke leszek leszel lesznek lesztek leszünk lett lettek lettem lettél lettünk levegő leves levél liba liget lila liliom lista liszt lomb lopott lord lovag lovas lufi lábad láda láma lámpa lánc láng lángos lány lássa lássam lássuk látható látja látjuk látják látlak látnak látni látnod látnom látod látom látott látsz látszik látta láttad láttalak láttam láttuk láttunk látták láttál látunk látvány léggömb légy lélek lény lényeg lépcső lépés létezik létra lévő lőni lőtt lőttek maci macska madár magas maguk magunk magyar magában magán magányos magára magától majd majdnem majom makk malac malom mama mami mamut manapság mandula mangó mappa marad maradt mark martin marék masni matróz matt meccs meddig medence medve meggy megint meglepő meglesz megoldás megvagy megvan megvolt megy megyek megyünk mehet mekkora meleg mellette melyek melyet melyik meló menet menj menjek menjen menjenek menjetek menjünk menne menned mennek mennem menni mennie mennyire mennünk ment mentek mentem mentél mentünk menő merre mese messze mester metró mexikói miatta miattad miattam micsoda mielőtt miféle miközben millió mind mindegy mindenki mindez mindezt mindig mindjárt mindkét minket minta mintha minél mire miss miután mivel miénk miért mióta modern mond mondat mondott morzsa mosoly most mostanra motor mozgás mozi mozog munka muszáj mutat muzsika mágnes május málna máris mármint márvány másfél máshogy máshol másik máskor másképp másnap második mécses méghozzá mégis mégsem méh méltó mély mérges mérleg mész méter méz móka mókus mókás móló múlik múlt múlva múzeum műhely működik műsor műtét művel művész nadrág nagyapa nagyi nagyobb nagyon nahát naná nap napfény napi napló naponta nappal narancs negatív negyedik nehezebb nehezen nehogy nehéz nekik nektek nekünk nemcsak nemde nemes nemrég nemzeti nevet nincs nincsen nocsak normális nyak nyer nyereg nyilván nyitott nyolc nyom nyugalom nyugati nyugi nyugodt nyugton nyuszi nyár nyárfa nyári nyél nyíl nyílt nyírfa nyúl nád nádas nála nálad nálam náluk nálunk nárcisz négy néha nélküle nélküled nélkülem nélküli német némi néni népdal népszerű nézve néző nőnek nőtt oboa odabent odafent odakint odalent odú okos okoz október olaj olasz olcsó oldal olló olvasó olyanok olyasmi olyat omlett onnan opera opál orgona orom orosz oroszlán ország orsó orvos orvosi oszlop osztály otthon oázis pad padlás padló pajta pajti pajtás pakli palack palota panda papa papagáj paplan paprika papucs papír parancs paripa park part parti parton parázs pasas pasi patak patika patkány patkó pecsét pedál pelikán penny perc perec perem persely perverz pete piac pici pihe pihenő pikkely pillanat pillangó pillér pilóta pince pingvin piramis piros piszkos pitypang plakát plusz pléd plüss pocak pocok pofa pogácsa pohár polc polip pompás pont pontos ponty por porcelán posta postás pozitív probléma profi program próba próbál puha pulcsi puli pulóver puma pumpa pálma pálya párna páva pázsit pék pékség példa például péntek pénz pénzügyi pókháló póni pöcs pötty rablás radar radír ragyog ragyogó rajta rajtad rajtam rajtuk rajtunk rajz rakpart rakás rakéta randi redőny reggel reggeli regény rejtély remek remény rendes rendszer rengeteg repülő rigó ritka ritmus rizs robot rock rokon roller rom rubin rugó ruha rács rádió rájuk ránk réce régebben régen régi régóta répa rész részben rét rétes réz rím róka róla rólad rólam róluk rólunk rózsa rögtön rönk rövid rúd sajnos sajt sakk saláta sapka sarok saru sas savanyú segít segített segítség sehol sehova semmiség seriff show sikeres sikerül sikerült sikló sima sincs sirály sisak skála sofőr soha sohasem sokan sokszor sokáig sonka sor sors során sose sosem spanyol spenót sport spárga srác stadion stimmel strand strucc sugár suli szabad szabadna szabály szabó szakács szakáll szalma szalon szamár szamóca szatyor szavak szegfű szegény szekrény szekér szellő szelíd szem szembe szemben személy szemüveg szent szenved szenátor szerda szerelem szerelmi szerep szerepel szeret szeretet szerette szerinte szervusz szevasz sziget szikla szikra szilva szinte szintén szivacs szoba szobor szokott szokás szokásos szombat szomorú szomszéd sztori sztár szuper szád száj szál szám számos számára számít szán szánkó szárny száz század százados szégyen szék szél szén széna szép szépen szét szín színpad színész szív szíves szívesen szóda szól szöcske szög szöveg szúnyog szükség szülei szüleid szüleim szünet szüret szürke szőke szőlő szőnyeg szűz sál sámli sár sárga sárkány sátor sáv sérült séta sétány síp sólyom sötét súly súlyos sült süni sürgős süveg talp talál tanács tanár tapasz taps taraj tarka tart tartott tartozik tavaly tavasz tavaszi taxi tea tedd tegnap tegnapi tegye tegyek tegyem tegyen tegyél tegyük tegyünk tehet tehén tej tejföl tejszín teknő teknős tele telefon telek teli telik teljes telt templom tenger tengeri tenisz tenne tenned tennem tenni tennie tennék tennünk tenyér tepsi terasz terem termés terv terület tesszük test tesz teszed teszek teszel teszem teszi teszik tesznek teszt teszünk tesó tetszeni tetszett tetszik tett tette tetted tettek tettem tettél tettünk tető teve tigris tilinkó tilos tinta tipp tiszt tiszta tisztán titeket titkos titok tiéd tojás toll tolmács tompa torna tornác torony torta totál tovább további továbbra traktor trikó trombita tréfa trón trükk tucat tudomány tudta tudtuk tudtunk tudás tudós tuja tulipán turista tuti tyúk tábla tábor tábornok tál tálca tánc társaság táska távcső távol téged tégy tél téma tény tér térkép téved típus tópart többen többet többi többiek többször többé tök tölcsér tölgy töltött tömb törpe tört történet történik törvény törött törődik tövis túró tükör tündér türelem tüske tőle tőled tőlem tőlük tőlünk tűnik tűz tűzhely uborka udvar ugorj ugrás ugyan ugyanaz ugyanazt ugyanezt ugyanis ugyanúgy ujj unalmas unoka uszoda utal utas utazás utca utoljára utolsó utána utánad utánam utáni utóbbi vacak vacsora vad vadász vagyis vagyok vagytok vagyunk vaj vajon valaha valahogy valahol valahova valamint való valóban valódi valóság vannak vanília varjú varázs vas vasárnap vasút vatta vedd vegye vegyen vegyél vegyük veletek velünk vendég vennem venni veranda vers verseny veréb vesszük vesz veszed veszek veszel veszem veszi veszik vesznek veszély veszünk vett vette vetted vettem vették vettél vetés vezet vezető vezér viasz vicc viccel vicces vidd vidra vidám vidék vigye vigyen vigyék vigyél vigyétek vigyük vihar villa villamos villám világ világos vinni viola virsli virág virágos vissza visz viszem viszi viszlát vitorla vitte volna voltak voltam voltatok voltunk voltál vonat vulkán vágány válasz választ válik váll vállalat vált változik változás vár város városi várt váza vázlat védelem védeni védő végez végig végre végső végtelen végzett végén végére végül vékony vélem véletlen vétel véve vírus víz vízesés víziló vödör völgy vörös zab zavar zebra zebu zene zenész zerge zivatar zokni zongora zsaru zsemle zseni zsiráf zsák zsámoly zsúr zuzmó zálog zápor zár zászló zöld zöldség zömök állam állami állandó állat állás álló álom által ámen árnyék ártatlan átlagos ébren édes éhes éjjel éjszaka ékszer élet éljen élmény ének éppen épület érdekel érdekelt érdekes érdemes érem érez érkezik érte érted értem érthető értékes értük értünk érzékeny érzés észak északi étel étterem évad éves óceán óra óriási óvatos óvoda öcsém önző öreg örök örökké örökre össze összes ötlet ötödik úgyhogy úgyis úgysem újra újság úriember úristen útjelző útlevél ügyes ügyvéd ügyész üres üst üveg üzenet üzlet üzleti őfelsége őket őrmester őrnagy őrszem őrület őrült ősz őszinte őzike űrhajó".split(' ');
+</script>
+    <script>/* Offline Hungarian xkcd/Diceware-style passphrase generator for Normaklub.
+ * Uses window.crypto.getRandomValues() with rejection sampling (no modulo bias).
+ */
+(function (root) {
+  'use strict';
+
+  var ACCENT_MAP = {
+    'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ö': 'o', 'ő': 'o', 'ú': 'u', 'ü': 'u', 'ű': 'u',
+    'Á': 'A', 'É': 'E', 'Í': 'I', 'Ó': 'O', 'Ö': 'O', 'Ő': 'O', 'Ú': 'U', 'Ü': 'U', 'Ű': 'U'
+  };
+
+  function stripAccents(str) {
+    return String(str).replace(/[áéíóöőúüűÁÉÍÓÖŐÚÜŰ]/g, function (ch) {
+      return ACCENT_MAP[ch] || ch;
+    });
+  }
+
+  function capitalizeFirst(word) {
+    if (!word) return word;
+    return word.charAt(0).toUpperCase() + word.slice(1);
+  }
+
+  function getCrypto() {
+    var c = (typeof window !== 'undefined' && (window.crypto || window.msCrypto)) ||
+            (typeof globalThis !== 'undefined' && globalThis.crypto);
+    if (c && typeof c.getRandomValues === 'function') return c;
+    return null;
+  }
+
+  /** Uniform integer in [0, max) using rejection sampling. */
+  function randomInt(max, cryptoObj) {
+    var c = cryptoObj || getCrypto();
+    if (!c) throw new Error('Cryptographic RNG unavailable');
+    if (!(max > 0 && max <= 0x100000000)) throw new Error('Invalid range');
+    var buf = new Uint32Array(1);
+    var limit = Math.floor(0x100000000 / max) * max;
+    var val;
+    do {
+      c.getRandomValues(buf);
+      val = buf[0];
+    } while (val >= limit);
+    return val % max;
+  }
+
+  function pickWords(wordList, count, cryptoObj) {
+    var out = [];
+    for (var i = 0; i < count; i++) {
+      out.push(wordList[randomInt(wordList.length, cryptoObj)]);
+    }
+    return out;
+  }
+
+  function formatPassphrase(words, opts) {
+    var o = opts || {};
+    var keepAccents = o.accents !== false;
+    var capitalize = !!o.capitalize;
+    var sep = typeof o.separator === 'string' ? o.separator : '-';
+    var digit = typeof o.digit === 'number' ? String(o.digit) : '';
+
+    var transformed = words.map(function (w) {
+      var s = keepAccents ? w : stripAccents(w);
+      return capitalize ? capitalizeFirst(s) : s;
+    });
+
+    var joined = transformed.join(sep);
+    if (digit !== '') {
+      joined += (sep ? sep : '') + digit;
+    }
+    return joined;
+  }
+
+  function entropyBits(wordListLength, wordCount, hasDigit) {
+    var bits = wordCount * (Math.log(wordListLength) / Math.LN2);
+    if (hasDigit) bits += Math.log(10) / Math.LN2;
+    return Math.round(bits * 10) / 10;
+  }
+
+  function generatePassphrase(wordList, opts, cryptoObj) {
+    var o = opts || {};
+    var count = Math.max(3, Math.min(10, parseInt(o.wordCount, 10) || 6));
+    var words = pickWords(wordList, count, cryptoObj);
+    var digit = o.addDigit ? randomInt(10, cryptoObj) : undefined;
+    var text = formatPassphrase(words, {
+      accents: o.accents,
+      capitalize: o.capitalize,
+      separator: o.separator,
+      digit: digit
+    });
+    return {
+      words: words,
+      digit: digit,
+      passphrase: text,
+      bits: entropyBits(wordList.length, count, !!o.addDigit)
+    };
+  }
+
+  // Export for testing / reuse
+  var api = {
+    stripAccents: stripAccents,
+    capitalizeFirst: capitalizeFirst,
+    randomInt: randomInt,
+    pickWords: pickWords,
+    formatPassphrase: formatPassphrase,
+    entropyBits: entropyBits,
+    generatePassphrase: generatePassphrase
+  };
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = api;
+  }
+  if (root) {
+    root.NormaklubPwGen = api;
+  }
+
+  function copyToClipboard(text, onDone) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).then(function () { onDone(true); }, function () {
+        fallbackCopy(text, onDone);
+      });
+    } else {
+      fallbackCopy(text, onDone);
+    }
+  }
+
+  function fallbackCopy(text, onDone) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      onDone(!!ok);
+    } catch (e) {
+      onDone(false);
+    }
+  }
+
+  function mount() {
+    if (typeof document === 'undefined') return;
+    var host = document.getElementById('passphrase-generator');
+    if (!host || host.dataset.mounted) return;
+    host.dataset.mounted = 'true';
+
+    var wordList = root && root.NORMAKLUB_HU_WORDS;
+    if (!wordList || !wordList.length) {
+      host.textContent = 'A magyar szójegyzék nem töltődött be.';
+      return;
+    }
+    if (!getCrypto()) {
+      host.textContent = 'A böngésződ nem támogatja a biztonságos véletlenszám-generálást (Web Crypto API).';
+      return;
+    }
+
+    host.className = 'pwgen-box';
+    host.innerHTML =
+      '<div class="pwgen-header">' +
+        '<strong>Magyar jelmondat-generátor</strong>' +
+        '<span class="pwgen-badge" id="pwgen-entropy"></span>' +
+      '</div>' +
+      '<div class="pwgen-output-row">' +
+        '<output id="pwgen-output" class="pwgen-output" aria-live="polite"></output>' +
+        '<div class="pwgen-actions">' +
+          '<button type="button" id="pwgen-new" class="pwgen-btn pwgen-btn-primary">Új jelmondat</button>' +
+          '<button type="button" id="pwgen-copy" class="pwgen-btn">Másolás</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pwgen-controls">' +
+        '<label class="pwgen-field">' +
+          '<span>Szavak száma</span>' +
+          '<select id="pwgen-count">' +
+            '<option value="4" selected>4 szó</option>' +
+            '<option value="5">5 szó</option>' +
+            '<option value="6">6 szó (ajánlott)</option>' +
+            '<option value="7">7 szó</option>' +
+            '<option value="8">8 szó</option>' +
+          '</select>' +
+        '</label>' +
+        '<label class="pwgen-field">' +
+          '<span>Elválasztó</span>' +
+          '<select id="pwgen-sep">' +
+            '<option value="-">Kötőjel (-)</option>' +
+            '<option value=" ">Szóköz</option>' +
+            '<option value=".">Pont (.)</option>' +
+            '<option value="_">Aláhúzás (_)</option>' +
+            '<option value="" selected>Nincs</option>' +
+          '</select>' +
+        '</label>' +
+        '<label class="pwgen-check">' +
+          '<input type="checkbox" id="pwgen-accents" checked>' +
+          '<span>Ékezetek használata (kikapcsolva: á→a, í→i, ő→o, ű→u)</span>' +
+        '</label>' +
+        '<label class="pwgen-check">' +
+          '<input type="checkbox" id="pwgen-cap" checked>' +
+          '<span>Nagy kezdőbetűk</span>' +
+        '</label>' +
+        '<label class="pwgen-check">' +
+          '<input type="checkbox" id="pwgen-digit">' +
+          '<span>Véletlen szám hozzáadása</span>' +
+        '</label>' +
+      '</div>' +
+      '<p class="pwgen-note">Helyben, a böngésződben generál (' + wordList.length + ' szavas magyar szójegyzék, <code>crypto.getRandomValues</code>) – semmi nem hagyja el az eszközödet.</p>';
+
+    var outEl = document.getElementById('pwgen-output');
+    var entEl = document.getElementById('pwgen-entropy');
+    var countEl = document.getElementById('pwgen-count');
+    var sepEl = document.getElementById('pwgen-sep');
+    var accEl = document.getElementById('pwgen-accents');
+    var capEl = document.getElementById('pwgen-cap');
+    var digEl = document.getElementById('pwgen-digit');
+    var newBtn = document.getElementById('pwgen-new');
+    var copyBtn = document.getElementById('pwgen-copy');
+
+    var currentWords = [];
+    var currentDigit;
+
+    function render() {
+      var addDigit = digEl.checked;
+      if (addDigit && typeof currentDigit !== 'number') {
+        currentDigit = randomInt(10);
+      }
+      var text = formatPassphrase(currentWords, {
+        accents: accEl.checked,
+        capitalize: capEl.checked,
+        separator: sepEl.value,
+        digit: addDigit ? currentDigit : undefined
+      });
+      var bits = entropyBits(wordList.length, currentWords.length, addDigit);
+      var label = bits >= 65 ? 'Nagyon erős' : (bits >= 55 ? 'Erős' : 'Közepes');
+      outEl.textContent = text;
+      entEl.textContent = bits + ' bit entrópia · ' + label;
+    }
+
+    function regenerate() {
+      var count = parseInt(countEl.value, 10) || 6;
+      currentWords = pickWords(wordList, count);
+      currentDigit = digEl.checked ? randomInt(10) : undefined;
+      render();
+    }
+
+    newBtn.addEventListener('click', regenerate);
+    countEl.addEventListener('change', regenerate);
+    sepEl.addEventListener('change', render);
+    accEl.addEventListener('change', render);
+    capEl.addEventListener('change', render);
+    digEl.addEventListener('change', render);
+
+    copyBtn.addEventListener('click', function () {
+      var val = outEl.textContent || '';
+      if (!val) return;
+      copyToClipboard(val, function (ok) {
+        copyBtn.textContent = ok ? 'Másolva!' : 'Nem sikerült';
+        setTimeout(function () { copyBtn.textContent = 'Másolás'; }, 1600);
+      });
+    });
+
+    regenerate();
+  }
+
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', mount);
+    } else {
+      mount();
+    }
+  }
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
   </body>
 </html>

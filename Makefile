@@ -43,7 +43,9 @@ SIDEBAR_IE   := templates/toc-sidebar/css/ie10-viewport-bug-workaround.css
 SIDEBAR_JQ   := templates/toc-sidebar/js/jquery.min.js
 SIDEBAR_BJS  := templates/toc-sidebar/js/bootstrap.min.js
 SIDEBAR_IEJS := templates/toc-sidebar/js/ie10-viewport-bug-workaround.js
-HTMLASSETS   := $(HTMLNAV) $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_CUSTOM) $(SIDEBAR_IE) $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS)
+SIDEBAR_HUW  := templates/toc-sidebar/js/hu-words.js
+SIDEBAR_PWG  := templates/toc-sidebar/js/passphrase-gen.js
+HTMLASSETS   := $(HTMLNAV) $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_CUSTOM) $(SIDEBAR_IE) $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS) $(SIDEBAR_HUW) $(SIDEBAR_PWG)
 
 # lualatex handles Hungarian hyphenation (babel magyar + hyph-hu).
 PDFENGINE ?= lualatex
@@ -98,7 +100,7 @@ site: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
 	  -o $(BUILD)/web $(CHAPTERS)
 	@mkdir -p $(BUILD)/web/css $(BUILD)/web/js
 	@cp $(SIDEBAR_BOOT) $(SIDEBAR_DASH) $(SIDEBAR_CUSTOM) $(SIDEBAR_IE) $(BUILD)/web/css/
-	@cp $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS) $(BUILD)/web/js/
+	@cp $(SIDEBAR_JQ) $(SIDEBAR_BJS) $(SIDEBAR_IEJS) $(SIDEBAR_HUW) $(SIDEBAR_PWG) $(BUILD)/web/js/
 	@if [ -d figures ]; then mkdir -p $(BUILD)/web/figures && cp figures/*.svg $(BUILD)/web/figures/ 2>/dev/null || true; fi
 	@echo "Multi-page site: $(BUILD)/web/index.html (pandoc-toc-sidebar)"
 

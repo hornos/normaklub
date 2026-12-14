@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="820" height="470" fill="#ffffff"/>
+  <text x="410" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Miért erősebb a jelmondat a trükkös jelszónál?</text>
+
+  <!-- Left panel: complicated short password -->
+  <g>
+    <rect x="26" y="64" width="372" height="330" rx="10" fill="#fdf4f4" stroke="#c04848" stroke-width="2"/>
+    <text x="212" y="96" font-size="17" font-weight="bold" text-anchor="middle" fill="#9a2c2c">Bonyolult, de rövid jelszó</text>
+
+    <rect x="52" y="114" width="320" height="44" rx="6" fill="#ffffff" stroke="#d9a0a0" stroke-width="1.5"/>
+    <text x="212" y="143" font-size="21" font-family="Menlo, Consolas, monospace" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Tr0ub4dor&amp;3</text>
+
+    <g font-size="14" fill="#2c2c2c">
+      <text x="48" y="188">• Egy ismert szó + tipikus cserék (o→0, a→4)</text>
+      <text x="48" y="212">• Egy írásjel és egy szám a végén</text>
+      <text x="48" y="236">• Kiszámítható minta: kb. 28 bit entrópia</text>
+    </g>
+
+    <rect x="52" y="260" width="320" height="66" rx="8" fill="#fbe4e4" stroke="#d97b7b" stroke-width="1.5"/>
+    <text x="212" y="288" font-size="16" font-weight="bold" text-anchor="middle" fill="#8a2f2f">Feltörhető: kb. 3 nap alatt</text>
+    <text x="212" y="311" font-size="13" text-anchor="middle" fill="#6b2b2b">(1 000 próbálkozás / másodperc mellett)</text>
+
+    <text x="212" y="358" font-size="14" font-weight="bold" text-anchor="middle" fill="#8a2f2f">Embernek: nehéz megjegyezni,</text>
+    <text x="212" y="378" font-size="14" text-anchor="middle" fill="#555">gépnek: könnyű kitalálni.</text>
+  </g>
+
+  <!-- Right panel: random multi-word passphrase -->
+  <g>
+    <rect x="422" y="64" width="372" height="330" rx="10" fill="#f2f9f4" stroke="#1b6b3a" stroke-width="2"/>
+    <text x="608" y="96" font-size="17" font-weight="bold" text-anchor="middle" fill="#1b6b3a">Négy véletlen hétköznapi szó</text>
+
+    <rect x="448" y="114" width="320" height="44" rx="6" fill="#ffffff" stroke="#9ac9a7" stroke-width="1.5"/>
+    <text x="608" y="143" font-size="18" font-family="Menlo, Consolas, monospace" font-weight="bold" text-anchor="middle" fill="#1b1b1b">helyes ló elem tűzőgép</text>
+
+    <g font-size="14" fill="#2c2c2c">
+      <text x="444" y="188">• 4 véletlen szó (2 048-as szójegyzékből)</text>
+      <text x="444" y="212">• Egyszerű betűk, mégis hosszú (22 karakter)</text>
+      <text x="444" y="236">• Kb. 44 bit entrópia (5–6 szóval: 55–66+ bit)</text>
+    </g>
+
+    <rect x="448" y="260" width="320" height="66" rx="8" fill="#e2f3e4" stroke="#79c083" stroke-width="1.5"/>
+    <text x="608" y="288" font-size="16" font-weight="bold" text-anchor="middle" fill="#225728">Feltörhető: kb. 550 év alatt</text>
+    <text x="608" y="311" font-size="13" text-anchor="middle" fill="#2e6b34">(1 000 próbálkozás / másodperc mellett)</text>
+
+    <text x="608" y="358" font-size="14" font-weight="bold" text-anchor="middle" fill="#225728">Embernek: könnyű képpé összekötni,</text>
+    <text x="608" y="378" font-size="14" text-anchor="middle" fill="#555">gépnek: szinte lehetetlen kitalálni.</text>
+  </g>
+
+  <text x="410" y="426" font-size="14" text-anchor="middle" fill="#444">A hosszúság és a valódi véletlenszerűség többet ér a trükkös karaktercseréknél.</text>
+  <text x="410" y="450" font-size="12" text-anchor="middle" fill="#666">Az xkcd #936 („Password Strength”, Randall Munroe) és a correcthorse.pw gondolatmenete alapján.</text>
+</svg>
