@@ -274,6 +274,22 @@ Két kérdés, amelyet már ma este átgondolhattok:
 [^7]: Nemzeti Média- és Hírközlési Hatóság, Internet Hotline:
     https://nmhh.hu/internethotline/ (megtekintve: 2026. december 4.).
 
+## Hasznos eszközök és dokumentumok
+
+- **Családi digitális terv – egy oldalas kalauz** ([PDF, nyomtatható](csaladi-digitalis-terv.pdf)): a
+  hat kérdés ábrája és a teendőlista, pipálós formában. Nyomtasd ki, és tedd ki
+  a hűtőre – ez vezessen végig az első estén.
+- **Beépített felügyeleti eszközök** – mind ingyenesek: Android *Family Link*,
+  iPhone *Képernyőidő / Szülői felügyelet*, a router szűrői. A 2. fejezet
+  lépésről lépésre végigvezzi a beállításukat.
+- **Jelszókezelő** – a telefon beépített jelszókezelője vagy egy ingyenes, nyílt
+  forráskódú app (Bitwarden, KeePassXC). Részletek a 3. fejezetben.
+- **Követés-gátló a böngészőbe** – az EFF ingyenes Privacy Badger kiegészítője.
+- **Családi médiaszabályok lapja** – írjatok le egy A4-et arról, mi szabad és mi
+  nem (eszközönként, életkoronként), és írjátok alá együtt.
+- **Naptár** – a háromhavinti felülvizsgálat időpontját jegyezzétek be ma, még
+  az este folyamán.
+
 <div class="chapter-attribution">
 
 *A fejezet az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának

@@ -1,6 +1,7 @@
 # generated output
 build/
 *.pdf
+!docs/*.pdf
 *.epub
 *.docx
 *.oepub

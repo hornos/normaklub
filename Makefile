@@ -67,7 +67,7 @@ LATEXBASE := --pdf-engine=$(PDFENGINE) \
         -V colorlinks=true -V urlcolor=NavyBlue \
         -V toc-title="Tartalomjegyzék"
 
-.PHONY: all html site pdf pdf-large epub docx figures sample check clean
+.PHONY: all html site pdf pdf-large epub docx figures onepager sample check clean
 
 all: html site pdf pdf-large epub docx
 	@echo "Done. Output is in $(BUILD)/"
@@ -142,6 +142,17 @@ sample: $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
 
 check:
 	@bash scripts/check.sh
+
+# One-page A4 family plan handout, from the chapter-1 figure and checklist.
+# Committed to docs/ (like index.html) so links resolve on GitHub Pages;
+# lualatex runs inside $(BUILD) so figures/01-csaladi-terv.pdf resolves there.
+docs/csaladi-digitalis-terv.pdf: templates/one-pager.tex $(FIGPDF) | $(BUILD)
+	cd $(BUILD) && lualatex -interaction=nonstopmode -jobname csaladi-digitalis-terv ../templates/one-pager.tex >/dev/null
+	@mkdir -p docs
+	@mv $(BUILD)/csaladi-digitalis-terv.pdf $@
+	@echo "One-pager: $@"
+
+onepager: docs/csaladi-digitalis-terv.pdf
 
 clean:
 	rm -rf $(BUILD)

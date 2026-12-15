@@ -87,7 +87,7 @@ links() {
     esac
     target="${target%%#*}"
     [ -z "$target" ] && continue
-    if [ ! -e "$target" ] && [ ! -e "chapters/$target" ]; then
+    if [ ! -e "$target" ] && [ ! -e "chapters/$target" ] && [ ! -e "docs/$target" ]; then
       printf '  ERROR: dead link: %s\n' "$target"
       ERRORS=$((ERRORS+1))
     fi
