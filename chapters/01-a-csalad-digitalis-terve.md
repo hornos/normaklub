@@ -55,7 +55,7 @@ de egy családban ugyanúgy használható.
 
 Válassz egy konkrét helyzetet, és menj végig rajtuk:
 
-| Kérdés | Példa egy tizenegy évesnél |
+| Kérdés | Példa egy tinédzsernél (13–14 éves) |
 |------------------------------|----------------------------------------------------------------------|
 | **Mit védünk?** | A gyerek nyugalmát, magánéletét és alvását: este pihenjen, ne költsön el pénzt feleslegesen, és ne beszélgessen idegenekkel. |
 | **Kitől vagy mitől?** | Ismeretlen játékosoktól a chaten, a játékon belüli bolttól, az adatgyűjtő reklámcégektől, és magának a játéknak a felépítésétől, amely minél tovább bent akarja tartani. |
@@ -68,6 +68,13 @@ Ezt a hat kérdést nem elég egyszer megválaszolni, aztán eltenni a fiókba. 
 hatévesnél, az tízévesen már kevés, tizenöt évesen pedig már inkább árt. Érdemes időről időre
 újra elővenni – már csak azért is, mert közben kialakul a bizalom, és a gyerek hamarabb
 szól, ha valami furcsával találkozik.
+
+> **Tipp:** Saját okoseszközt addig érdemes kitolni, ameddig csak lehet – ideális esetben
+> 13–14 éves korig –, és a technikai beállításokat mindig előzze meg a felkészítés. A
+> digitális biztonság nem az első saját telefonnál kezdődik: már alsó tagozatban
+> (legkésőbb 3. osztálytól, a digitális kultúra tantárgy megjelenésekor, de akár 1.
+> osztálytól is) el lehet kezdeni közösen, életkornak megfelelően beszélgetni az online
+> világról.
 
 ## Mire jó a szülői felügyelet, és mire nem
 
@@ -132,8 +139,9 @@ ki ezeket a menüket.
    érdemes kikapcsolni.[^1]
 2. **Alkalmazás-engedélyek átnézése.** Fényképek, mikrofon, kamera, helyadatok. A legtöbb
    alkalmazásnak nincs szüksége rájuk a működéshez, a helyadatokra pedig szinte sosem.
-3. **Követésblokkoló** a böngészőbe, például az EFF ingyenes *Privacy Badger*
-   kiterjesztése.[^1]
+3. **Követésblokkoló a böngészőbe** (egy ingyenes böngésző-kiegészítő, amely megakadályozza,
+   hogy a hirdetők és külső cégek észrevétlenül megfigyeljék, milyen oldalakat látogatsz –
+   például az EFF *Privacy Badger* kiegészítője).[^1]
 4. **Automatikus lejátszás kikapcsolása** a videós oldalakon. Ez nem biztonsági, hanem
    alvásvédelmi lépés: tíz percnek indult, egy óra lett belőle.
 5. **Értesítések ritkítása**, este pedig „Ne zavarjanak” (csendes) mód beállítása.
@@ -142,9 +150,10 @@ ki ezeket a menüket.
 
 ## Ami nem a te kezedben van
 
-Az iskolai tablet, a napközis alkalmazás vagy a tantermi rendszer nem a ti választásotok.
-Ezeknél egyetlen alapelv a legfontosabb: **azt az eszközt más is láthatja.** A gyerek ne
-lépjen be rajta a saját e-mail-fiókjába, és ne tároljon rajta privát fotókat.
+Az iskolai tablet vagy laptop, illetve a tantermi rendszer (például a KRÉTA, a Google
+Classroom vagy a Microsoft Teams) nem a ti választásotok. Ezeknél egyetlen alapelv a
+legfontosabb: **azt az eszközt vagy fiókot más is láthatja.** A gyerek ne lépjen be rajta
+a saját privát e-mail-fiókjába, és ne tároljon rajta személyes fotókat.
 
 Ha nem világos, milyen figyelő- vagy felügyeleti szoftver fut az iskolai eszközön,
 kérdezzetek rá. Szülőként teljes joggal érdeklődhettek. Ha több szülő kérdez egyszerre,
@@ -195,6 +204,12 @@ Ha közvetlenül akarsz beszélgetést indítani, ezek a kérdések általában 
 - Mi segítene abban, hogy bátran kérj segítséget, ha valami kellemetlen történik?
 - Honnan tudod eldönteni, hogy ami az interneten szembejön, az igaz-e?
 
+Kisebbekkel (6–12 éves korban) sokszor könnyebb közös olvasmányon keresztül beszélgetést
+indítani, mint direkt kérdésekkel. Jó alap ehhez például Jantek Gyöngyvér *Pisztrángok,
+szevasztok!* című könyve (akár könyvtárból is kikölcsönözve), amelynek történetei és
+beszélgetésindító kérdései segítenek abban, hogy később, kamaszkorban is nyíltan tudjatok
+beszélni az online élményekről.
+
 > **Szülőknek:** Az a gyerek, akit nem ellenőriznek, hanem aki mellett ott vannak, sokkal
 > hamarabb szól, ha baj van. Ha ebből a fejezetből csak egy mondat marad meg, ez legyen az.
 
@@ -219,6 +234,12 @@ Két kérdés, amelyet már ma este átgondolhattok:
 - Melyik az az egyetlen beállítás, amelyet ma este el tudtok végezni?
 - Ki az a felnőtt, akit a gyerek először megkeresne, ha valami furcsa történik vele? Ha
   nem te vagy az, az nem baj – de jó tudni, kihez fordulna.
+
+> **Tipp:** Soknak és átláthatatlannak tűnik ez az egész? Úgy érzed, ezzel nem fogsz tudni
+> megbirkózni? Van egy jó hírünk: minél tovább sikerül kitolni a saját okoseszköz
+> használatát, annál több időd marad felkészülni – és a gyereket is felkészíteni. Arról
+> nem is beszélve, hogy az óriási digitális zajban addig is teremthetsz neki egy kis
+> csöndet, mielőtt aktívan belép ebbe a világba.
 
 ## Hova fordulhatsz?
 
@@ -281,14 +302,17 @@ Két kérdés, amelyet már ma este átgondolhattok:
   a hűtőre – ez vezessen végig az első estén.
 - **Beépített felügyeleti eszközök** – mind ingyenesek: Android *Family Link*,
   iPhone *Képernyőidő / Szülői felügyelet*, a router szűrői. A 2. fejezet
-  lépésről lépésre végigvezzi a beállításukat.
+  lépésről lépésre bemutatja a beállításukat.
 - **Jelszókezelő** – a telefon beépített jelszókezelője vagy egy ingyenes, nyílt
   forráskódú app (Bitwarden, KeePassXC). Részletek a 3. fejezetben.
-- **Követés-gátló a böngészőbe** – az EFF ingyenes Privacy Badger kiegészítője.
+- **Követésblokkoló a böngészőbe** – az EFF ingyenes *Privacy Badger* kiegészítője,
+  amely megakadályozza, hogy a hirdetők észrevétlenül kövessék a böngészésedet.
+- **Közös olvasmány kisebbeknek (6–12 év)** – például Jantek Gyöngyvér *Pisztrángok,
+  szevasztok!* című könyve, beszélgetésindító történetekkel és kérdésekkel.
 - **Családi médiaszabályok lapja** – írjatok le egy A4-et arról, mi szabad és mi
   nem (eszközönként, életkoronként), és írjátok alá együtt.
-- **Naptár** – a háromhavinti felülvizsgálat időpontját jegyezzétek be ma, még
-  az este folyamán.
+- **Naptár** – a három hónap múlva esedékes felülvizsgálat időpontját jegyezzétek be ma,
+  még az este folyamán.
 
 <div class="chapter-attribution">
 
