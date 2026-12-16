@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" font-family="Helvetica, Arial, sans-serif">
+  <rect width="820" height="450" fill="#ffffff"/>
+  <text x="410" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Az otthoni hálózat rétegei</text>
+
+  <!-- Internet -->
+  <rect x="290" y="54" width="240" height="48" rx="24" fill="#eef4f8" stroke="#0b4f6c" stroke-width="2"/>
+  <text x="410" y="83" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b4f6c">Internet (szolgáltató)</text>
+
+  <!-- Arrow down -->
+  <line x1="410" y1="102" x2="410" y2="128" stroke="#0b4f6c" stroke-width="2"/>
+  <polygon points="404,124 416,124 410,134" fill="#0b4f6c"/>
+
+  <!-- Router + DNS -->
+  <rect x="150" y="136" width="520" height="68" rx="10" fill="#f4f4f2" stroke="#0b4f6c" stroke-width="2.2"/>
+  <text x="410" y="162" font-size="17" font-weight="bold" text-anchor="middle" fill="#0b4f6c">Router (az otthon kapuőre)</text>
+  <text x="410" y="186" font-size="13.5" text-anchor="middle" fill="#333">Egyedi admin jelszó · Frissített firmware · Biztonságos DNS · WPA2/WPA3</text>
+
+  <!-- Branches down -->
+  <line x1="410" y1="204" x2="410" y2="224" stroke="#555" stroke-width="1.8"/>
+  <line x1="146" y1="224" x2="674" y2="224" stroke="#555" stroke-width="1.8"/>
+
+  <line x1="146" y1="224" x2="146" y2="246" stroke="#1b6b3a" stroke-width="2"/>
+  <polygon points="140,242 152,242 146,252" fill="#1b6b3a"/>
+
+  <line x1="410" y1="224" x2="410" y2="246" stroke="#b87a00" stroke-width="2"/>
+  <polygon points="404,242 416,242 410,252" fill="#b87a00"/>
+
+  <line x1="674" y1="224" x2="674" y2="246" stroke="#0b4f6c" stroke-width="2"/>
+  <polygon points="668,242 680,242 674,252" fill="#0b4f6c"/>
+
+  <!-- Zone 1: Main family Wi-Fi -->
+  <rect x="26" y="254" width="240" height="132" rx="10" fill="#f2f9f4" stroke="#1b6b3a" stroke-width="2"/>
+  <text x="146" y="280" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#1b6b3a">Családi fő Wi-Fi</text>
+  <text x="146" y="304" font-size="13.5" text-anchor="middle" fill="#222">telefonok, laptopok,</text>
+  <text x="146" y="324" font-size="13.5" text-anchor="middle" fill="#222">tabletek, nyomtató</text>
+  <text x="146" y="352" font-size="12.5" text-anchor="middle" fill="#2e6b34">Erős jelmondat, gyerekeknél</text>
+  <text x="146" y="370" font-size="12.5" text-anchor="middle" fill="#2e6b34">eszköz- és DNS-szűréssel</text>
+
+  <!-- Zone 2: Guest & IoT Wi-Fi -->
+  <rect x="290" y="254" width="240" height="132" rx="10" fill="#fdf8e6" stroke="#c98a00" stroke-width="2"/>
+  <text x="410" y="280" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#8a5d00">Vendég- és IoT-hálózat</text>
+  <text x="410" y="304" font-size="13.5" text-anchor="middle" fill="#222">vendégek telefonjai,</text>
+  <text x="410" y="324" font-size="13.5" text-anchor="middle" fill="#222">okosizzó, porszívó, érzékelők</text>
+  <text x="410" y="352" font-size="12.5" text-anchor="middle" fill="#7d5600">Elkülönítve: nem látja</text>
+  <text x="410" y="370" font-size="12.5" text-anchor="middle" fill="#7d5600">a családi gépeket és fájlokat</text>
+
+  <!-- Zone 3: Wired / Switch -->
+  <rect x="554" y="254" width="240" height="132" rx="10" fill="#eef4f8" stroke="#0b4f6c" stroke-width="2"/>
+  <text x="674" y="280" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#0b4f6c">Vezetékes (kábel / switch)</text>
+  <text x="674" y="304" font-size="13.5" text-anchor="middle" fill="#222">asztali gép, munkalaptop,</text>
+  <text x="674" y="324" font-size="13.5" text-anchor="middle" fill="#222">okostévé, játékkonzol</text>
+  <text x="674" y="352" font-size="12.5" text-anchor="middle" fill="#0b4f6c">Gyorsabb, stabilabb,</text>
+  <text x="674" y="370" font-size="12.5" text-anchor="middle" fill="#0b4f6c">kisebb rádiós terhelés</text>
+
+  <!-- Footer -->
+  <text x="410" y="424" font-size="13.5" text-anchor="middle" fill="#555">A külön hálózatok megakadályozzák, hogy egyetlen gyenge eszközről minden más elérhető legyen.</text>
+</svg>

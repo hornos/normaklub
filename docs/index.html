@@ -332,7 +332,9 @@ color: #555;
 #hogyan-működnek-az-online-platformok table th:first-child,
 #hogyan-működnek-az-online-platformok table td:first-child,
 #hat-kérdés table th:first-child,
-#hat-kérdés table td:first-child {
+#hat-kérdés table td:first-child,
+#hogyan-épül-fel-az-otthoni-hálózat table th:first-child,
+#hogyan-épül-fel-az-otthoni-hálózat table td:first-child {
 width: 30%;
 font-weight: 700;
 }
@@ -810,6 +812,26 @@ max-height: 82vh;
           <li><a href="#biometria-ujjlenyomat-és-arcfelismerés" id="toc-biometria-ujjlenyomat-és-arcfelismerés"><span class="toc-section-number">3.7</span> Biometria: ujjlenyomat és arcfelismerés</a></li>
           <li><a href="#mit-tegyél-2" id="toc-mit-tegyél-2"><span class="toc-section-number">3.8</span> Mit tegyél?</a></li>
           <li><a href="#források-2" id="toc-források-2"><span class="toc-section-number">3.9</span> Források</a></li>
+          </ul></li>
+          <li><a href="#az-otthoni-hálózat-biztonsága" id="toc-az-otthoni-hálózat-biztonsága"><span class="toc-section-number">4</span> Az otthoni hálózat biztonsága</a>
+          <ul>
+          <li><a href="#hogyan-épül-fel-az-otthoni-hálózat" id="toc-hogyan-épül-fel-az-otthoni-hálózat"><span class="toc-section-number">4.1</span> Hogyan épül fel az otthoni hálózat?</a></li>
+          <li><a href="#a-router-az-otthon-kapuőre" id="toc-a-router-az-otthon-kapuőre"><span class="toc-section-number">4.2</span> A router: az otthon kapuőre</a>
+          <ul>
+          <li><a href="#milyen-routert-érdemes-választani" id="toc-milyen-routert-érdemes-választani"><span class="toc-section-number">4.2.1</span> Milyen routert érdemes választani?</a></li>
+          </ul></li>
+          <li><a href="#a-wi-fi-beállításai" id="toc-a-wi-fi-beállításai"><span class="toc-section-number">4.3</span> A Wi-Fi beállításai</a>
+          <ul>
+          <li><a href="#elhelyezés-és-wi-fi-csatornák-társasházban" id="toc-elhelyezés-és-wi-fi-csatornák-társasházban"><span class="toc-section-number">4.3.1</span> Elhelyezés és Wi-Fi-csatornák társasházban</a></li>
+          </ul></li>
+          <li><a href="#vezetékes-hálózat-és-switch" id="toc-vezetékes-hálózat-és-switch"><span class="toc-section-number">4.4</span> Vezetékes hálózat és switch</a></li>
+          <li><a href="#okoseszközök-iot-okostévék-és-játékkonzolok" id="toc-okoseszközök-iot-okostévék-és-játékkonzolok"><span class="toc-section-number">4.5</span> Okoseszközök (IoT), okostévék és játékkonzolok</a></li>
+          <li><a href="#biztonságos-dns-beállítása" id="toc-biztonságos-dns-beállítása"><span class="toc-section-number">4.6</span> Biztonságos DNS beállítása</a></li>
+          <li><a href="#vendéghálózat-biztonságos-hozzáférés-vendégeknek" id="toc-vendéghálózat-biztonságos-hozzáférés-vendégeknek"><span class="toc-section-number">4.7</span> Vendéghálózat: biztonságos hozzáférés vendégeknek</a></li>
+          <li><a href="#hálózat-beállítása-gyerekeknek" id="toc-hálózat-beállítása-gyerekeknek"><span class="toc-section-number">4.8</span> Hálózat beállítása gyerekeknek</a></li>
+          <li><a href="#ha-valami-gyanús-gyors-ellenőrzés" id="toc-ha-valami-gyanús-gyors-ellenőrzés"><span class="toc-section-number">4.9</span> Ha valami gyanús: gyors ellenőrzés</a></li>
+          <li><a href="#mit-tegyél-3" id="toc-mit-tegyél-3"><span class="toc-section-number">4.10</span> Mit tegyél?</a></li>
+          <li><a href="#források-3" id="toc-források-3"><span class="toc-section-number">4.11</span> Források</a></li>
           </ul></li>
           </ul>
         </div>
@@ -1494,6 +1516,200 @@ max-height: 82vh;
 </div>
 </section>
 </section>
+<section id="az-otthoni-hálózat-biztonsága" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Az otthoni hálózat biztonsága</h1>
+<p>Egy átlagos lakásban ma már nem csak két telefon és egy laptop lóg az interneten. Ugyanarra a Wi-Fi-re csatlakozik az okostévé, a robotporszívó, a játékkonzol, néhány okosizzó, a kamerás kapucsengő – és hétvégén a vendégek telefonjai is. Ha mindez egyetlen közös hálózaton van, egyetlen elavult, sosem frissített kütyü is kockázatot jelenthet a családi gépekre.</p>
+<p>Nem kell hálózati mérnöknek lenned ahhoz, hogy rendet tegyél. Egy óra alatt megvan a legtöbb alapbeállítás, és onnantól sokkal nyugodtabban működik minden.</p>
+<section id="hogyan-épül-fel-az-otthoni-hálózat" class="level2" data-number="4.1">
+<h2 data-number="4.1"><span class="header-section-number">4.1</span> Hogyan épül fel az otthoni hálózat?</h2>
+<p>Mielőtt belépsz a router menüjébe, érdemes tisztázni hat alapfogalmat – ezekkel fogsz találkozni a beállításokban.</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 70%" />
+</colgroup>
+<thead>
+<tr>
+<th>Fogalom</th>
+<th>Rövid leírás</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Router</strong></td>
+<td>Az otthoni hálózat kapuőre: összeköti a lakás eszközeit az internettel, és szabályozza, mi mehet be és ki.</td>
+</tr>
+<tr>
+<td><strong>Switch (hálózati elosztó)</strong></td>
+<td>Egyszerű doboz, amely egyetlen hálózati kábelből több vezetékes csatlakozót csinál – például a tévéhez és az asztali géphez.</td>
+</tr>
+<tr>
+<td><strong>Wi-Fi (SSID)</strong></td>
+<td>A vezeték nélküli hálózat és annak látható neve (SSID). Egy modern router több külön Wi-Fi nevet is tud sugározni.</td>
+</tr>
+<tr>
+<td><strong>IP-cím</strong></td>
+<td>Az egyes eszközök „házszáma” a hálózaton, amely alapján a router tudja, kinek küldje az adatokat.</td>
+</tr>
+<tr>
+<td><strong>DNS (névfeloldó)</strong></td>
+<td>Az internet telefonkönyve: a webcímeket (pl. <code>normaklub.hu</code>) alakítja át számokká. Itt lehet a legkönnyebben kártékony vagy nem kívánt oldalakat szűrni.</td>
+</tr>
+<tr>
+<td><strong>IoT (okoseszközök)</strong></td>
+<td>Minden internetre kötött „kütyü” a telefonokon és számítógépeken kívül: okostévé, érzékelők, kamerák, okoskonnektor, robotporszívó.</td>
+</tr>
+</tbody>
+</table>
+<p><img role="img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDUwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+CiAgPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSI0NTAiIGZpbGw9IiNmZmZmZmYiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjM0IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiMWIxYiI+QXogb3R0aG9uaSBow6Fsw7N6YXQgcsOpdGVnZWk8L3RleHQ+CgogIDwhLS0gSW50ZXJuZXQgLS0+CiAgPHJlY3QgeD0iMjkwIiB5PSI1NCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSI0OCIgcng9IjI0IiBmaWxsPSIjZWVmNGY4IiBzdHJva2U9IiMwYjRmNmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iODMiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMGI0ZjZjIj5JbnRlcm5ldCAoc3pvbGfDoWx0YXTDsyk8L3RleHQ+CgogIDwhLS0gQXJyb3cgZG93biAtLT4KICA8bGluZSB4MT0iNDEwIiB5MT0iMTAyIiB4Mj0iNDEwIiB5Mj0iMTI4IiBzdHJva2U9IiMwYjRmNmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNDA0LDEyNCA0MTYsMTI0IDQxMCwxMzQiIGZpbGw9IiMwYjRmNmMiLz4KCiAgPCEtLSBSb3V0ZXIgKyBETlMgLS0+CiAgPHJlY3QgeD0iMTUwIiB5PSIxMzYiIHdpZHRoPSI1MjAiIGhlaWdodD0iNjgiIHJ4PSIxMCIgZmlsbD0iI2Y0ZjRmMiIgc3Ryb2tlPSIjMGI0ZjZjIiBzdHJva2Utd2lkdGg9IjIuMiIvPgogIDx0ZXh0IHg9IjQxMCIgeT0iMTYyIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBiNGY2YyI+Um91dGVyIChheiBvdHRob24ga2FwdcWRcmUpPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMTg2IiBmb250LXNpemU9IjEzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzMzMiPkVneWVkaSBhZG1pbiBqZWxzesOzIMK3IEZyaXNzw610ZXR0IGZpcm13YXJlIMK3IEJpenRvbnPDoWdvcyBETlMgwrcgV1BBMi9XUEEzPC90ZXh0PgoKICA8IS0tIEJyYW5jaGVzIGRvd24gLS0+CiAgPGxpbmUgeDE9IjQxMCIgeTE9IjIwNCIgeDI9IjQxMCIgeTI9IjIyNCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuOCIvPgogIDxsaW5lIHgxPSIxNDYiIHkxPSIyMjQiIHgyPSI2NzQiIHkyPSIyMjQiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KCiAgPGxpbmUgeDE9IjE0NiIgeTE9IjIyNCIgeDI9IjE0NiIgeTI9IjI0NiIgc3Ryb2tlPSIjMWI2YjNhIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cG9seWdvbiBwb2ludHM9IjE0MCwyNDIgMTUyLDI0MiAxNDYsMjUyIiBmaWxsPSIjMWI2YjNhIi8+CgogIDxsaW5lIHgxPSI0MTAiIHkxPSIyMjQiIHgyPSI0MTAiIHkyPSIyNDYiIHN0cm9rZT0iI2I4N2EwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI0MDQsMjQyIDQxNiwyNDIgNDEwLDI1MiIgZmlsbD0iI2I4N2EwMCIvPgoKICA8bGluZSB4MT0iNjc0IiB5MT0iMjI0IiB4Mj0iNjc0IiB5Mj0iMjQ2IiBzdHJva2U9IiMwYjRmNmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNjY4LDI0MiA2ODAsMjQyIDY3NCwyNTIiIGZpbGw9IiMwYjRmNmMiLz4KCiAgPCEtLSBab25lIDE6IE1haW4gZmFtaWx5IFdpLUZpIC0tPgogIDxyZWN0IHg9IjI2IiB5PSIyNTQiIHdpZHRoPSIyNDAiIGhlaWdodD0iMTMyIiByeD0iMTAiIGZpbGw9IiNmMmY5ZjQiIHN0cm9rZT0iIzFiNmIzYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMTQ2IiB5PSIyODAiIGZvbnQtc2l6ZT0iMTUuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYjZiM2EiPkNzYWzDoWRpIGbFkSBXaS1GaTwvdGV4dD4KICA8dGV4dCB4PSIxNDYiIHk9IjMwNCIgZm9udC1zaXplPSIxMy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj50ZWxlZm9ub2ssIGxhcHRvcG9rLDwvdGV4dD4KICA8dGV4dCB4PSIxNDYiIHk9IjMyNCIgZm9udC1zaXplPSIxMy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj50YWJsZXRlaywgbnlvbXRhdMOzPC90ZXh0PgogIDx0ZXh0IHg9IjE0NiIgeT0iMzUyIiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyZTZiMzQiPkVyxZFzIGplbG1vbmRhdCwgZ3llcmVrZWtuw6lsPC90ZXh0PgogIDx0ZXh0IHg9IjE0NiIgeT0iMzcwIiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyZTZiMzQiPmVzemvDtnotIMOpcyBETlMtc3rFsXLDqXNzZWw8L3RleHQ+CgogIDwhLS0gWm9uZSAyOiBHdWVzdCAmIElvVCBXaS1GaSAtLT4KICA8cmVjdCB4PSIyOTAiIHk9IjI1NCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxMzIiIHJ4PSIxMCIgZmlsbD0iI2ZkZjhlNiIgc3Ryb2tlPSIjYzk4YTAwIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjI4MCIgZm9udC1zaXplPSIxNS41IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzhhNWQwMCI+VmVuZMOpZy0gw6lzIElvVC1ow6Fsw7N6YXQ8L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIzMDQiIGZvbnQtc2l6ZT0iMTMuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+dmVuZMOpZ2VrIHRlbGVmb25qYWksPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMzI0IiBmb250LXNpemU9IjEzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPm9rb3NpenrDsywgcG9yc3rDrXbDsywgw6lyesOpa2VsxZFrPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMzUyIiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM3ZDU2MDAiPkVsa8O8bMO2bsOtdHZlOiBuZW0gbMOhdGphPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMzcwIiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM3ZDU2MDAiPmEgY3NhbMOhZGkgZ8OpcGVrZXQgw6lzIGbDoWpsb2thdDwvdGV4dD4KCiAgPCEtLSBab25lIDM6IFdpcmVkIC8gU3dpdGNoIC0tPgogIDxyZWN0IHg9IjU1NCIgeT0iMjU0IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjEzMiIgcng9IjEwIiBmaWxsPSIjZWVmNGY4IiBzdHJva2U9IiMwYjRmNmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjY3NCIgeT0iMjgwIiBmb250LXNpemU9IjE1LjUiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMGI0ZjZjIj5WZXpldMOpa2VzIChrw6FiZWwgLyBzd2l0Y2gpPC90ZXh0PgogIDx0ZXh0IHg9IjY3NCIgeT0iMzA0IiBmb250LXNpemU9IjEzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPmFzenRhbGkgZ8OpcCwgbXVua2FsYXB0b3AsPC90ZXh0PgogIDx0ZXh0IHg9IjY3NCIgeT0iMzI0IiBmb250LXNpemU9IjEzLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPm9rb3N0w6l2w6ksIGrDoXTDqWtrb256b2w8L3RleHQ+CiAgPHRleHQgeD0iNjc0IiB5PSIzNTIiIGZvbnQtc2l6ZT0iMTIuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBiNGY2YyI+R3lvcnNhYmIsIHN0YWJpbGFiYiw8L3RleHQ+CiAgPHRleHQgeD0iNjc0IiB5PSIzNzAiIGZvbnQtc2l6ZT0iMTIuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBiNGY2YyI+a2lzZWJiIHLDoWRpw7NzIHRlcmhlbMOpczwvdGV4dD4KCiAgPCEtLSBGb290ZXIgLS0+CiAgPHRleHQgeD0iNDEwIiB5PSI0MjQiIGZvbnQtc2l6ZT0iMTMuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzU1NSI+QSBrw7xsw7ZuIGjDoWzDs3phdG9rIG1lZ2FrYWTDoWx5b3p6w6FrLCBob2d5IGVneWV0bGVuIGd5ZW5nZSBlc3prw7Z6csWRbCBtaW5kZW4gbcOhcyBlbMOpcmhldMWRIGxlZ3llbi48L3RleHQ+Cjwvc3ZnPgo=" /></p>
+<p>A cél az, hogy ne egyetlen nagy „közös szobába” engedj be minden eszközt, hanem válaszd szét, aminek nem kell egymást látnia.<a href="#fn60" class="footnote-ref" id="fnref60" role="doc-noteref"><sup>60</sup></a></p>
+</section>
+<section id="a-router-az-otthon-kapuőre" class="level2" data-number="4.2">
+<h2 data-number="4.2"><span class="header-section-number">4.2</span> A router: az otthon kapuőre</h2>
+<p>A router a hálózat legfontosabb darabja. Ha ezt jól állítod be, az egész lakás védettebb lesz.<a href="#fn61" class="footnote-ref" id="fnref61" role="doc-noteref"><sup>61</sup></a></p>
+<ul>
+<li><strong>Cseréld le a gyári admin jelszót.</strong> A router alján lévő matricán sokszor gyári belépési adat szerepel (vagy a hírhedt <code>admin / admin</code>). Használj erős, egyedi jelmondatot (lásd a 3. fejezetet), és mentsd el a jelszókezelőbe.</li>
+<li><strong>Kapcsold be a firmware-frissítést.</strong> A router belső szoftvere (<em>firmware</em>) ugyanúgy kap biztonsági javításokat, mint a telefonod. Ha van automatikus frissítés, kapcsold be; ha nincs, negyedévente nézz rá.</li>
+<li><strong>Kapcsold ki a felesleges kiskapukat:</strong>
+<ul>
+<li><strong>Távoli kezelés</strong> (<em>Remote Management</em>): kívülről, az internet felől ne lehessen belépni a routeredbe.</li>
+<li><strong>WPS:</strong> a gombnyomásos csatlakozás kényelmes, de régóta ismert gyenge pont – érdemes kikapcsolni.</li>
+<li><strong>UPnP:</strong> lehetővé teszi, hogy bármelyik belső eszköz önállóan nyisson portokat az internet felé. Ha egy játékkonzol kifejezetten nem igényli, jobb kikapcsolva tartani.</li>
+</ul></li>
+<li><strong>Tűzfal (<em>firewall</em>):</strong> a legtöbb routerben alapból be van kapcsolva – ellenőrizd, hogy így is maradt-e.</li>
+</ul>
+<div class="callout-gyakori-hiba">
+<blockquote>
+<p><strong>Gyakori hiba:</strong> A szolgáltatótól kapott routerhez sokan sosem nyúlnak hozzá, mert „működik”. Ha a szolgáltatói eszköz menüje túlságosan korlátozott vagy elavult, érdemes megkérdezni a szolgáltatót, van-e újabb modell, vagy saját routert kötni mögé (a szolgáltatói dobozt <em>bridge</em> módba állítva).</p>
+</blockquote>
+</div>
+<section id="milyen-routert-érdemes-választani" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1"><span class="header-section-number">4.2.1</span> Milyen routert érdemes választani?</h3>
+<p>Ha a szolgáltatótól kapott router elavult, vagy nem tud külön vendég- és IoT-hálózatot kezelni, már egy középkategóriás, 20–40 ezer forintos saját router is látványos előrelépés. Nem kell a legdrágább csúcsmodell – ezekre az alapfunkciókra figyelj vásárláskor:</p>
+<ul>
+<li><strong>WPA3 és legalább Wi-Fi 6 támogatás.</strong> Ez ma a biztonságos és időtálló alap.</li>
+<li><strong>Beépített vendég- és IoT-hálózat.</strong> Sok modern otthoni routerben már két külön kapcsolóval létrehozható a vendéghálózat és egy elszigetelt, 2,4 GHz-es IoT-hálózat – nem kell hozzá kézzel <em>VLAN</em>-t állítgatni.</li>
+<li><strong>Rendszeres, automatikus firmware-frissítés.</strong> Olyan, Magyarországon is elterjedt, hazai támogatással rendelkező gyártót válassz, amely több éven át ad biztonsági javításokat (például <strong>TP-Link</strong>, <strong>ASUS</strong> vagy <strong>Netgear</strong> – a lényeg nem a márka, hanem az aktív frissítési támogatás).</li>
+<li><strong>Alapfunkciók havi díj nélkül.</strong> Vásárlás előtt nézd meg, hogy a vendéghálózat, az eszközlista és az egyszerű Wi-Fi-időzítés előfizetés nélkül is működik-e. Több gyártó a szülői felügyelet egy részét fizetős csomagba teszi.</li>
+<li><strong>Nagyobb lakáshoz vagy több szinthez: mesh rendszer.</strong> Egy két-három egységből álló <em>mesh</em> szett megbízhatóbb, mint az olcsó fali jelerősítők, és az egész lakásban egyetlen felületen kezeli a külön hálózatokat.</li>
+</ul>
+<p><strong>Érdemes telefonos alkalmazással kezelhető routert venni?</strong></p>
+<p>A legtöbb családnak <strong>igen.</strong> Egy jól átlátható telefonos alkalmazásban sokkal valószínűbb, hogy tényleg ránézel a csatlakoztatott eszközökre, elindítod a frissítést, vagy egy érintéssel ki- és bekapcsolod a vendéghálózatot, mint egy bonyolult böngészős menüben.</p>
+<p>Egy dologra viszont figyelj: a telefonos alkalmazás általában gyártói felhőfiókon keresztül működik. Ezért ahhoz a fiókhoz <strong>mindenképp állíts be egyedi, erős jelszót és kétfaktoros bejelentkezést</strong> (lásd a 3. fejezetet). Ha pedig egyáltalán nem szeretnél felhős elérést, sok routerben a telefonos felhőkapcsolat kikapcsolható, és a készülék kizárólag otthonról, böngészőből is kezelhető.</p>
+</section>
+</section>
+<section id="a-wi-fi-beállításai" class="level2" data-number="4.3">
+<h2 data-number="4.3"><span class="header-section-number">4.3</span> A Wi-Fi beállításai</h2>
+<p>A vezeték nélküli hálózatot a szomszédok és az utcáról elhaladók is látják, ezért itt a titkosítás és a jelszó a legfontosabb.<a href="#fn62" class="footnote-ref" id="fnref62" role="doc-noteref"><sup>62</sup></a></p>
+<ul>
+<li><strong>Titkosítás:</strong> állítsd <strong>WPA3</strong> vagy <strong>WPA2/WPA3 vegyes</strong> módra. A régi WEP és sima WPA már feltörhető, azokat ne használd.</li>
+<li><strong>Erős Wi-Fi-jelszó:</strong> a gyári, matricáról leolvasható jelszó helyett adj meg egy hosszú, legalább 16–20 karakteres jelmondatot (például négy–öt véletlen szóból).</li>
+<li><strong>Hálózatnév (SSID):</strong> ne szerepeljen benne a családneved, a lakcímed vagy a router pontos típusa (tehát ne <code>KovacsCsalad_TPLink_3em</code> legyen, hanem valami semleges).</li>
+<li><strong>Frekvenciasávok:</strong> a 2,4 GHz messzebbre elér (az okosizzók és érzékelők általában ezt kérik), az 5 GHz gyorsabb és kevésbé zsúfolt. A legtöbb mai router automatikusan kezeli mindkettőt.</li>
+</ul>
+<section id="elhelyezés-és-wi-fi-csatornák-társasházban" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1"><span class="header-section-number">4.3.1</span> Elhelyezés és Wi-Fi-csatornák társasházban</h3>
+<p>A legjobb router is gyengén teljesít, ha rossz helyre kerül:</p>
+<ul>
+<li><strong>Hová tedd a routert?</strong> Lehetőleg a lakás közepére, <strong>szabadon és magasabbra</strong> (például egy polc tetejére). Ne zárd be szekrénybe, ne tedd a padlóra, a tévé mögé vagy a fém elektromos elosztódobozba. A vasbeton fal, a nagy tükör, a mikrohullámú sütő és az akvárium erősen gyengíti a jelet.</li>
+<li><strong>Társasházban sok a szomszédos Wi-Fi:</strong> a 2,4 GHz-es sávban csak három egymást nem átfedő csatorna létezik: az <strong>1-es, a 6-os és a 11-es</strong>. Ha kézzel állítod, kizárólag ezek közül válaszd a legkevésbé zsúfoltat – a köztes csatornákon mindkét szomszédos sáv zavarni fog.</li>
+<li><strong>Gyors mérés:</strong> az automatikus csatornaválasztás (<em>Auto</em>) sokszor elég, de ha akadozik a net, egy ingyenes telefonos Wi-Fi-elemző alkalmazással (pl. <em>WiFiman</em> vagy Androidon <em>WiFi Analyzer</em>) két perc alatt látható, melyik csatorna szabadabb.</li>
+<li><strong>Használd az 5 GHz-et:</strong> a telefonok és laptopok számára az 5 GHz-es (vagy 6 GHz-es) sáv társasházban sokkal tisztább, mert több benne a csatorna, és a falak jobban megfogják a szomszédok jelét.</li>
+</ul>
+</section>
+</section>
+<section id="vezetékes-hálózat-és-switch" class="level2" data-number="4.4">
+<h2 data-number="4.4"><span class="header-section-number">4.4</span> Vezetékes hálózat és switch</h2>
+<p>Amit nem viszel magaddal szobáról szobára – asztali számítógép, munkalaptop dokkolóval, okostévé, játékkonzol –, azt érdemes hálózati kábellel (<em>Ethernet</em>) bekötni.</p>
+<p>Miért jó ez?</p>
+<ul>
+<li><strong>Gyorsabb és stabilabb</strong>, nem szakad meg a videóhívás vagy a letöltés.</li>
+<li><strong>Tehermentesíti a Wi-Fi-t</strong> a telefonok és tabletek számára.</li>
+<li><strong>Kevésbé támadható rádiós úton</strong>, hiszen a kábelhez fizikai hozzáférés kell.</li>
+</ul>
+<p>Ha kevés a csatlakozó a router hátulján, egy olcsó, nem menedzselt <strong>switch</strong> (<em>hálózati elosztó</em>) bőven elég egy átlagos családnak: csak bedugod a routerből jövő kábelt, és máris van 5–8 új csatlakozód, külön beállítás nélkül. A fejlettebb, menedzselt switchek és a <em>VLAN</em>-ok (virtuális alhálózatok) csak akkor kellenek, ha kifejezetten sok hálózati szegmenst akarsz finoman elválasztani.</p>
+</section>
+<section id="okoseszközök-iot-okostévék-és-játékkonzolok" class="level2" data-number="4.5">
+<h2 data-number="4.5"><span class="header-section-number">4.5</span> Okoseszközök (IoT), okostévék és játékkonzolok</h2>
+<p>Az okoseszközök (érzékelők, okosizzók, robotporszívó, kamerák, okosóra-bázisok) közös gyenge pontja, hogy a gyártók sokszor csak 1–2 évig frissítik őket, utána pedig védtelenül maradnak a hálózaton.<a href="#fn63" class="footnote-ref" id="fnref63" role="doc-noteref"><sup>63</sup></a></p>
+<p>Négy alapszabály, amely szinte minden kütyüre igaz:</p>
+<ol type="1">
+<li><strong>Tedd őket külön hálózatra.</strong> Ha a routered támogatja a vendéghálózatot vagy külön IoT Wi-Fi-t, az érzékelőket, okosizzókat és kamerákat oda kösd. Így ha egy olcsó eszköz megsérül, nem fér hozzá a családi laptopokhoz.</li>
+<li><strong>Gyártói fiók és kétfaktoros bejelentkezés.</strong> Ha egy kamera vagy okosotthon-központ saját alkalmazást használ, adj neki egyedi jelszót, és kapcsold be a kétfaktoros bejelentkezést (lásd a 3. fejezetet).</li>
+<li><strong>Adatgyűjtés és mikrofonok.</strong> Az okostévék alapértelmezetten sokszor figyelik, mit nézel (<em>ACR – automatikus tartalomfelismerés</em>). A tévé adatvédelmi menüjében kapcsold ki a nézési szokások megosztását és a célzott hirdetéseket. A kamerák és okoshangszórók mikrofonját pedig ott tartsd bekapcsolva, ahol tényleg használod.</li>
+<li><strong>Játékkonzolok (PlayStation, Xbox, Nintendo Switch).</strong> Mindhárom rendszerben van beépített családi és gyerekfiók. Kapcsold ki a vásárlást jelszó/PIN nélkül, korlátozd az idegenekkel való hangchatet, és a böngészőt se hagyd nyitva felügyelet nélkül.</li>
+</ol>
+<div class="callout-figyelem">
+<blockquote>
+<p><strong>Figyelem:</strong> Ha egy ismeretlen márkájú, nagyon olcsó beltéri kamera csak akkor működik, ha külföldi felhőbe tölti a képet, és nem ad biztonsági frissítéseket, inkább ne tedd hálószobába vagy gyerekszobába.</p>
+</blockquote>
+</div>
+</section>
+<section id="biztonságos-dns-beállítása" class="level2" data-number="4.6">
+<h2 data-number="4.6"><span class="header-section-number">4.6</span> Biztonságos DNS beállítása</h2>
+<p>Amikor beírsz egy webcímet, az eszközöd először egy DNS-szervertől kérdezi meg, hol található az oldal. Alapértelmezésben ez az internetszolgáltatód szervere – de egyetlen beállítással átválthatsz biztonságosabb, szűrt DNS-re a routerben, így <strong>az otthoni hálózat minden eszköze automatikusan védett lesz</strong>.</p>
+<p>Milyen ingyenes, megbízható megoldások léteznek? <em>(Az alábbiak nem márkaajánlások, csak elterjedt, ingyenesen is használható példák.)</em></p>
+<ul>
+<li><strong>Kártevők és adathalászat ellen:</strong>
+<ul>
+<li><strong>Quad9</strong> (<code>9.9.9.9</code> és <code>149.112.112.112</code>) – nonprofit, svájci hátterű szolgáltatás, blokkolja az ismert kártevőket és adathalász oldalakat, nem tárol felhasználói profilt.<a href="#fn64" class="footnote-ref" id="fnref64" role="doc-noteref"><sup>64</sup></a></li>
+</ul></li>
+<li><strong>Kártevők + felnőtteknek szóló tartalmak szűrése (családoknak):</strong>
+<ul>
+<li><strong>Cloudflare for Families</strong> (<code>1.1.1.3</code> és <code>1.0.0.3</code>) – a kártevők mellett a felnőtteknek szóló oldalakat is szűri.<a href="#fn65" class="footnote-ref" id="fnref65" role="doc-noteref"><sup>65</sup></a></li>
+<li><strong>Testre szabható szűrők (pl. NextDNS, AdGuard DNS):</strong> ingyenes csomagban is finoman állíthatók (reklámblokkolás, közösségi média időzítés, SafeSearch kikényszerítése).</li>
+</ul></li>
+</ul>
+<p>A telefonokon és böngészőkben külön is bekapcsolható a <strong>titkosított DNS</strong> (<em>DNS over HTTPS – DoH</em> vagy <em>Private DNS</em> Androidon). Ez azért hasznos, mert akkor is működik, amikor a gyerek elmegy otthonról, és mobilnetre vagy nyilvános Wi-Fi-re csatlakozik.</p>
+</section>
+<section id="vendéghálózat-biztonságos-hozzáférés-vendégeknek" class="level2" data-number="4.7">
+<h2 data-number="4.7"><span class="header-section-number">4.7</span> Vendéghálózat: biztonságos hozzáférés vendégeknek</h2>
+<p>Amikor rokonok, barátok vagy a gyerek osztálytársai átjönnek, természetes, hogy kérik a Wi-Fi-jelszót. Nem kell megadni a fő hálózat jelszavát: erre való a <strong>vendéghálózat</strong> (<em>Guest Wi-Fi</em>).<a href="#fn66" class="footnote-ref" id="fnref66" role="doc-noteref"><sup>66</sup></a></p>
+<ul>
+<li><strong>Elkülönítés (<em>client isolation</em>):</strong> a vendéghálózatra csatlakozó eszközök csak az internetet érik el – nem látják a családi számítógépeket, a megosztott mappákat, a nyomtatót és a router admin felületét sem.</li>
+<li><strong>Külön, egyszerűbb jelszó:</strong> nyomtathatsz belőle egy kis <strong>QR-kódot</strong> a nappaliba vagy az előszobába, így nem kell betűzni, és néhány havonta egy mozdulattal lecserélheted.</li>
+<li>Ha a vendéghálózatot csak alkalomszerűen használjátok, a router alkalmazásából egy érintéssel ki- és bekapcsolható.</li>
+</ul>
+</section>
+<section id="hálózat-beállítása-gyerekeknek" class="level2" data-number="4.8">
+<h2 data-number="4.8"><span class="header-section-number">4.8</span> Hálózat beállítása gyerekeknek</h2>
+<p>A gyerekek eszközeit általában a fő hálózaton érdemes tartani (vagy ha a routered támogat külön gyerekprofilt, abban a csoportban), és két egyszerű réteget adni hozzá:</p>
+<ol type="1">
+<li><strong>Szűrt DNS</strong> a routeren (vagy kifejezetten a gyerek eszközén, <em>Private DNS</em> beállítással), amely megfogja a kártevőket és a felnőtteknek szóló oldalak nagy részét.</li>
+<li><strong>Időbeosztás (esti szünet):</strong> sok modern router alkalmazásában eszközönként beállítható, hogy este (például 21:00 vagy 22:00 után) szüneteljen a Wi-Fi a gyerek telefonján vagy konzolján. Ez különösen hasznos alvásvédelmi lépés – de mindig beszéljétek meg előre, ne meglepetésként kapcsoljon ki a net.</li>
+</ol>
+<div class="callout-szuloknek">
+<blockquote>
+<p><strong>Szülőknek:</strong> A hálózati szűrésnek két komoly korlátja van, amelyet már az 1. fejezetben is említettünk: a mobilnetre nem hat, és a telefonok véletlenszerű hálózati címe (<em>MAC-cím</em>) miatt a router időnként elveszíti, melyik eszköz kié.<a href="#fn67" class="footnote-ref" id="fnref67" role="doc-noteref"><sup>67</sup></a> Ezért a router nem helyettesíti az eszközszintű beállításokat (Family Link, Képernyőidő) és a közös megállapodást.</p>
+</blockquote>
+</div>
+</section>
+<section id="ha-valami-gyanús-gyors-ellenőrzés" class="level2" data-number="4.9">
+<h2 data-number="4.9"><span class="header-section-number">4.9</span> Ha valami gyanús: gyors ellenőrzés</h2>
+<p>Negyedévente egyszer szánj öt percet a router alkalmazására:</p>
+<ul>
+<li><strong>Nézd meg a csatlakoztatott eszközök listáját.</strong> Minden eszközt felismersz? Érdemes a családi készülékeket átnevezni a listában (pl. <code>Apa telefon</code>, <code>Nappali TV</code>), így rögtön feltűnik, ha ismeretlen eszköz jelenik meg.</li>
+<li><strong>Ellenőrizd a firmware-t:</strong> van-e új biztonsági frissítés?</li>
+<li>Ha ismeretlen eszközt látsz, tiltsd le a routerben, és <strong>cseréld le a Wi-Fi-jelszót</strong>.</li>
+</ul>
+</section>
+<section id="mit-tegyél-3" class="level2" data-number="4.10">
+<h2 data-number="4.10"><span class="header-section-number">4.10</span> Mit tegyél?</h2>
+<p>Egy óra alatt rendbe teheted az otthoni hálózatot:</p>
+<ol type="1">
+<li><strong>Lépj be a routerbe</strong>, és cseréld le a gyári admin jelszót egy erős, egyedi jelmondatra.</li>
+<li><strong>Frissítsd a router firmware-jét</strong>, és kapcsold be az automatikus frissítést, ha elérhető.</li>
+<li><strong>Kapcsold ki a távoli kezelést, a WPS-t és a felesleges UPnP-t.</strong></li>
+<li><strong>Állítsd a Wi-Fi-t WPA2/WPA3 titkosításra</strong>, adj neki semleges nevet és erős jelmondatot.</li>
+<li><strong>Kapcsold be a vendéghálózatot</strong>, és költöztesd át oda a vendégek eszközeit, valamint az okosotthon-kütyüket (érzékelők, okosizzók, kamerák).</li>
+<li><strong>Állíts be biztonságos DNS-t</strong> a routeren (például Quad9 vagy Cloudflare for Families).</li>
+<li><strong>Nézd át a csatlakoztatott eszközök listáját</strong>, és az okostévé, illetve a játékkonzol adatvédelmi és gyerekfiók-beállításait.</li>
+</ol>
+</section>
+<section id="források-3" class="level2" data-number="4.11">
+<h2 data-number="4.11"><span class="header-section-number">4.11</span> Források</h2>
+</section>
+</section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr />
 <ol>
@@ -1556,6 +1772,14 @@ max-height: 82vh;
 <li id="fn57"><p>FIDO Alliance, <em>Passkeys (Passkey Authentication)</em>: https://fidoalliance.org/passkeys/ (megtekintve: 2026. december 14.).<a href="#fnref57" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn58"><p>FIDO Alliance, <em>Passkeys (Passkey Authentication)</em>: https://fidoalliance.org/passkeys/ (megtekintve: 2026. december 14.).<a href="#fnref58" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn59"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Creating Strong Passwords</em>, utolsó felülvizsgálat: 2023. augusztus 18., https://ssd.eff.org/module/creating-strong-passwords (megtekintve: 2026. december 14.). A fejezet szerkezete és a jelszókezelőkről, dobókockás jelmondatokról, biztonsági kérdésekről, kétfaktoros bejelentkezésről és kényszerített feloldásról szóló részek ebből a modulból származnak, az EFF CC BY engedélye alapján átdolgozva.<a href="#fnref59" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn60"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref60" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn61"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref61" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn62"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref62" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn63"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref63" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn64"><p>Quad9, <em>Security and Privacy DNS</em>: https://www.quad9.net/ (megtekintve: 2026. december 16.).<a href="#fnref64" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn65"><p>Cloudflare Docs, <em>1.1.1.1 for Families – Setup</em>: https://developers.cloudflare.com/1.1.1.1/setup/ (megtekintve: 2026. december 16.).<a href="#fnref65" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn66"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref66" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn67"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Online Privacy for Parents and Youth</em>, utolsó felülvizsgálat: 2026. október 21., https://ssd.eff.org/module/online-privacy-for-parents-and-youth (megtekintve: 2026. december 16.).<a href="#fnref67" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
         </div>

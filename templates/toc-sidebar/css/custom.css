@@ -233,7 +233,9 @@ section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
 #hogyan-működnek-az-online-platformok table th:first-child,
 #hogyan-működnek-az-online-platformok table td:first-child,
 #hat-kérdés table th:first-child,
-#hat-kérdés table td:first-child {
+#hat-kérdés table td:first-child,
+#hogyan-épül-fel-az-otthoni-hálózat table th:first-child,
+#hogyan-épül-fel-az-otthoni-hálózat table td:first-child {
   width: 30%;
   font-weight: 700;
 }
