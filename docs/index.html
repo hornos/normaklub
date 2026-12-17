@@ -833,6 +833,31 @@ max-height: 82vh;
           <li><a href="#mit-tegyél-3" id="toc-mit-tegyél-3"><span class="toc-section-number">4.10</span> Mit tegyél?</a></li>
           <li><a href="#források-3" id="toc-források-3"><span class="toc-section-number">4.11</span> Források</a></li>
           </ul></li>
+          <li><a href="#adatvédelem-és-titkosítás" id="toc-adatvédelem-és-titkosítás"><span class="toc-section-number">5</span> Adatvédelem és titkosítás</a>
+          <ul>
+          <li><a href="#mit-és-hogyan-érdemes-védeni" id="toc-mit-és-hogyan-érdemes-védeni"><span class="toc-section-number">5.1</span> Mit és hogyan érdemes védeni?</a></li>
+          <li><a href="#eszközök-védelme-teljes-lemeztitkosítás-és-biztonsági-chipek" id="toc-eszközök-védelme-teljes-lemeztitkosítás-és-biztonsági-chipek"><span class="toc-section-number">5.2</span> Eszközök védelme: teljes lemeztitkosítás és biztonsági chipek</a>
+          <ul>
+          <li><a href="#mit-csinál-a-tpm-és-a-secure-enclave" id="toc-mit-csinál-a-tpm-és-a-secure-enclave"><span class="toc-section-number">5.2.1</span> Mit csinál a TPM és a Secure Enclave?</a></li>
+          <li><a href="#hogyan-ellenőrizd-és-kapcsold-be" id="toc-hogyan-ellenőrizd-és-kapcsold-be"><span class="toc-section-number">5.2.2</span> Hogyan ellenőrizd és kapcsold be?</a></li>
+          </ul></li>
+          <li><a href="#titkosítás-átvitel-közben-hogyan-működik-a-https" id="toc-titkosítás-átvitel-közben-hogyan-működik-a-https"><span class="toc-section-number">5.3</span> Titkosítás átvitel közben: hogyan működik a HTTPS?</a>
+          <ul>
+          <li><a href="#hogyan-működik-a-tanúsítvány-és-hogyan-ellenőrizd" id="toc-hogyan-működik-a-tanúsítvány-és-hogyan-ellenőrizd"><span class="toc-section-number">5.3.1</span> Hogyan működik a tanúsítvány, és hogyan ellenőrizd?</a></li>
+          </ul></li>
+          <li><a href="#biztonságos-kommunikáció-chat-és-e-mail" id="toc-biztonságos-kommunikáció-chat-és-e-mail"><span class="toc-section-number">5.4</span> Biztonságos kommunikáció: chat és e-mail</a></li>
+          <li><a href="#nyilvános-kulcsú-titkosítás-és-pgp" id="toc-nyilvános-kulcsú-titkosítás-és-pgp"><span class="toc-section-number">5.5</span> Nyilvános kulcsú titkosítás és PGP</a>
+          <ul>
+          <li><a href="#pgp-és-az-e-mailek-titkosítása" id="toc-pgp-és-az-e-mailek-titkosítása"><span class="toc-section-number">5.5.1</span> PGP és az e-mailek titkosítása</a></li>
+          </ul></li>
+          <li><a href="#új-kihívások-mesterséges-intelligencia-és-posztkvantum-titkosítás" id="toc-új-kihívások-mesterséges-intelligencia-és-posztkvantum-titkosítás"><span class="toc-section-number">5.6</span> Új kihívások: mesterséges intelligencia és posztkvantum titkosítás</a>
+          <ul>
+          <li><a href="#mesterséges-intelligencia-nem-a-matematikát-az-embert-töri-fel" id="toc-mesterséges-intelligencia-nem-a-matematikát-az-embert-töri-fel"><span class="toc-section-number">5.6.1</span> Mesterséges intelligencia: nem a matematikát, az embert töri fel</a></li>
+          <li><a href="#posztkvantum-titkosítás-hogyan-készüljünk-fel" id="toc-posztkvantum-titkosítás-hogyan-készüljünk-fel"><span class="toc-section-number">5.6.2</span> Posztkvantum titkosítás: hogyan készüljünk fel?</a></li>
+          </ul></li>
+          <li><a href="#mit-tegyél-4" id="toc-mit-tegyél-4"><span class="toc-section-number">5.7</span> Mit tegyél?</a></li>
+          <li><a href="#források-4" id="toc-források-4"><span class="toc-section-number">5.8</span> Források</a></li>
+          </ul></li>
           </ul>
         </div>
         <div class="col-sm-9 col-sm-offset-3 col-md-10 col-md-offset-2 main">
@@ -1710,6 +1735,212 @@ max-height: 82vh;
 <h2 data-number="4.11"><span class="header-section-number">4.11</span> Források</h2>
 </section>
 </section>
+<section id="adatvédelem-és-titkosítás" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Adatvédelem és titkosítás</h1>
+<p>Egy villamoson felejtett telefon, egy kávézóban használt nyilvános Wi-Fi, vagy egy privát családi üzenet – mindhárom helyzetben ugyanaz a kérdés: ki férhet hozzá az adataidhoz, ha útközben vagy fizikailag rossz kézbe kerülnek?</p>
+<p>A <strong>titkosítás</strong> (<em>encryption</em>) röviden annyi, hogy egy matematikai eljárással olvashatatlanná tesszük az adatot mindenki számára, akinek nincs meg hozzá a megfelelő kulcsa.<a href="#fn68" class="footnote-ref" id="fnref68" role="doc-noteref"><sup>68</sup></a> Ma már nem kell informatikusnak lenned ahhoz, hogy használd: a legtöbb telefonban és számítógépben eleve ott van – csak ellenőrizni kell, hogy valóban be van-e kapcsolva.</p>
+<section id="mit-és-hogyan-érdemes-védeni" class="level2" data-number="5.1">
+<h2 data-number="5.1"><span class="header-section-number">5.1</span> Mit és hogyan érdemes védeni?</h2>
+<p>A telefonjainkon és gépeinken hatalmas mennyiségű személyes adat gyűlik össze: családi fotók, egészségügyi leletek, banki és adóügyi iratok, jelszavak, privát üzenetek.<a href="#fn69" class="footnote-ref" id="fnref69" role="doc-noteref"><sup>69</sup></a></p>
+<p>A titkosítás két nagy területen véd:<a href="#fn70" class="footnote-ref" id="fnref70" role="doc-noteref"><sup>70</sup></a></p>
+<ul>
+<li><strong>Nyugvó adatok</strong> (<em>data at rest</em>): minden, ami a telefonodon, laptopodon, külső merevlemezeden vagy felhőmentésedben tárolódik.</li>
+<li><strong>Átvitel alatti adatok</strong> (<em>data in transit</em>): minden, ami éppen utazik a hálózaton – weboldalak, chatek, e-mailek, videóhívások.</li>
+</ul>
+<p><img role="img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MjAgNDMwIiBmb250LWZhbWlseT0iSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+CiAgPHJlY3Qgd2lkdGg9IjgyMCIgaGVpZ2h0PSI0MzAiIGZpbGw9IiNmZmZmZmYiLz4KICA8dGV4dCB4PSI0MTAiIHk9IjM2IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiMWIxYiI+QSB0aXRrb3PDrXTDoXMgaMOhcm9tIHLDqXRlZ2U8L3RleHQ+CgogIDwhLS0gUGlsbGFyIDE6IERhdGEgYXQgcmVzdCAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjI2IiB5PSI2NCIgd2lkdGg9IjI0MiIgaGVpZ2h0PSIyOTYiIHJ4PSIxMCIgZmlsbD0iI2VlZjRmOCIgc3Ryb2tlPSIjMGI0ZjZjIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE0NyIgeT0iOTQiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMGI0ZjZjIj4xLiBOeXVndsOzIGFkYXRvazwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NyIgeT0iMTE0IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNDQ2Njc3Ij4oZGF0YSBhdCByZXN0KTwvdGV4dD4KCiAgICA8cmVjdCB4PSI0NCIgeT0iMTMyIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjU4IiByeD0iNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjOGZiM2M0IiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHRleHQgeD0iMTQ3IiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYjFiMWIiPlRlbGplcyBsZW1lenRpdGtvc8OtdMOhczwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NyIgeT0iMTc2IiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM0NDQiPkJpdExvY2tlciDCtyBGaWxlVmF1bHQgwrcgTFVLUzwvdGV4dD4KCiAgICA8cmVjdCB4PSI0NCIgeT0iMjAyIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjU4IiByeD0iNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjOGZiM2M0IiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHRleHQgeD0iMTQ3IiB5PSIyMjYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYjFiMWIiPkJpenRvbnPDoWdpIGNoaXA8L3RleHQ+CiAgICA8dGV4dCB4PSIxNDciIHk9IjI0NiIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNDQ0Ij5UUE0gwrcgQXBwbGUgU2VjdXJlIEVuY2xhdmU8L3RleHQ+CgogICAgPHRleHQgeD0iMTQ3IiB5PSIyOTQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMGI0ZjZjIj5NaSBlbGxlbiB2w6lkPzwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NyIgeT0iMzE0IiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzMzMiPkVsdmVzemV0dCB2YWd5IGVsbG9wb3R0PC90ZXh0PgogICAgPHRleHQgeD0iMTQ3IiB5PSIzMzIiIGZvbnQtc2l6ZT0iMTIuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzMzMyI+dGVsZWZvbiwgbGFwdG9wLCBwZW5kcml2ZTwvdGV4dD4KICA8L2c+CgogIDwhLS0gUGlsbGFyIDI6IFRyYW5zcG9ydCBsYXllciAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjI4OSIgeT0iNjQiIHdpZHRoPSIyNDIiIGhlaWdodD0iMjk2IiByeD0iMTAiIGZpbGw9IiNmZGY4ZTYiIHN0cm9rZT0iI2M5OGEwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSI0MTAiIHk9Ijk0IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzhhNWQwMCI+Mi4gw4F0dml0ZWxpIHRpdGtvc8OtdMOhczwvdGV4dD4KICAgIDx0ZXh0IHg9IjQxMCIgeT0iMTE0IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjN2Q1NjAwIj4oSFRUUFMgLyBUTFMpPC90ZXh0PgoKICAgIDxyZWN0IHg9IjMwNyIgeT0iMTMyIiB3aWR0aD0iMjA2IiBoZWlnaHQ9IjU4IiByeD0iNiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZGZjMTc4IiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHRleHQgeD0iNDEwIiB5PSIxNTYiIGZvbnQtc2l6ZT0iMTMuNSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYjFiMWIiPkVzemvDtnog4oaUIFN6ZXJ2ZXI8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjE3NiIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNDQ0Ij7DmnRrw7Z6YmVuIHRpdGtvc8OtdG90dDwvdGV4dD4KCiAgICA8cmVjdCB4PSIzMDciIHk9IjIwMiIgd2lkdGg9IjIwNiIgaGVpZ2h0PSI1OCIgcng9IjYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmYzE3OCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDx0ZXh0IHg9IjQxMCIgeT0iMjI2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWIxYjFiIj5Lb3Jsw6F0amE8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjI0NiIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNDQ0Ij5BIHN6b2xnw6FsdGF0w7Mgc3plcnZlcmUgbMOhdGphPC90ZXh0PgoKICAgIDx0ZXh0IHg9IjQxMCIgeT0iMjk0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzhhNWQwMCI+TWkgZWxsZW4gdsOpZD88L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjMxNCIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzMzIj5OeWlsdsOhbm9zIFdpLUZpIGxlaGFsbGdhdMOhcyw8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjMzMiIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzMzIj5ow6Fsw7N6YXRpIGJlbGVoYWxsZ2F0w6FzPC90ZXh0PgogIDwvZz4KCiAgPCEtLSBQaWxsYXIgMzogRW5kLXRvLWVuZCAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjU1MiIgeT0iNjQiIHdpZHRoPSIyNDIiIGhlaWdodD0iMjk2IiByeD0iMTAiIGZpbGw9IiNmMmY5ZjQiIHN0cm9rZT0iIzFiNmIzYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSI2NzMiIHk9Ijk0IiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiNmIzYSI+My4gVsOpZ3BvbnR0w7NsIHbDqWdwb250aWc8L3RleHQ+CiAgICA8dGV4dCB4PSI2NzMiIHk9IjExNCIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzJlNmIzNCI+KEUyRUU6IFNpZ25hbCwgUEdQKTwvdGV4dD4KCiAgICA8cmVjdCB4PSI1NzAiIHk9IjEzMiIgd2lkdGg9IjIwNiIgaGVpZ2h0PSI1OCIgcng9IjYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzlhYzlhNyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDx0ZXh0IHg9IjY3MyIgeT0iMTU2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWIxYjFiIj5GZWxhZMOzIOKGlCBDw61temV0dDwvdGV4dD4KICAgIDx0ZXh0IHg9IjY3MyIgeT0iMTc2IiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM0NDQiPkNzYWsgYSBrw6l0IGbDqWwga3VsY3NhIG55aXRqYTwvdGV4dD4KCiAgICA8cmVjdCB4PSI1NzAiIHk9IjIwMiIgd2lkdGg9IjIwNiIgaGVpZ2h0PSI1OCIgcng9IjYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzlhYzlhNyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDx0ZXh0IHg9IjY3MyIgeT0iMjI2IiBmb250LXNpemU9IjEzLjUiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWIxYjFiIj5Nw6lnIGEgc3plcnZlciBzZW0gbMOhdGphPC90ZXh0PgogICAgPHRleHQgeD0iNjczIiB5PSIyNDYiIGZvbnQtc2l6ZT0iMTIuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzQ0NCI+RGUgYSBtZXRhYWRhdG9rIG1hcmFkbmFrPC90ZXh0PgoKICAgIDx0ZXh0IHg9IjY3MyIgeT0iMjk0IiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFiNmIzYSI+TWkgZWxsZW4gdsOpZD88L3RleHQ+CiAgICA8dGV4dCB4PSI2NzMiIHk9IjMxNCIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzMzIj5Tem9sZ8OhbHRhdMOzaSBhZGF0c3ppdsOhcmfDoXMsPC90ZXh0PgogICAgPHRleHQgeD0iNjczIiB5PSIzMzIiIGZvbnQtc2l6ZT0iMTIuNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzMzMyI+a8O2enRlcyBtZWdmaWd5ZWzDqXM8L3RleHQ+CiAgPC9nPgoKICA8dGV4dCB4PSI0MTAiIHk9IjM5NiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzQ0NCI+VmFsw7NkaSB2w6lkZWxtZXQgYSByw6l0ZWdlayBlZ3nDvHR0IGFkbmFrOiB0aXRrb3PDrXRvdHQgZXN6a8O2eiArIHRpdGtvc8OtdG90dCDDoXR2aXRlbCArIG5hcHJha8Opc3ogc3pvZnR2ZXIuPC90ZXh0Pgo8L3N2Zz4K" /></p>
+<p>A kettő együtt ad valódi védelmet (<em>mélységi védelem / defense in depth</em>).<a href="#fn71" class="footnote-ref" id="fnref71" role="doc-noteref"><sup>71</sup></a> Hiába küldesz titkosított üzenetet, ha az ellopott telefonod háttértára nincs titkosítva; és hiába titkosított a laptopod, ha nyilvános Wi-Fi-n titkosítatlan csatornán küldöd el az adataidat.</p>
+</section>
+<section id="eszközök-védelme-teljes-lemeztitkosítás-és-biztonsági-chipek" class="level2" data-number="5.2">
+<h2 data-number="5.2"><span class="header-section-number">5.2</span> Eszközök védelme: teljes lemeztitkosítás és biztonsági chipek</h2>
+<p>Sokan azt hiszik, hogy a bejelentkezési jelszó vagy képernyőzár önmagában megvédi az adatokat. Ez nem mindig igaz: ha a háttértár nincs titkosítva, a lemezt kivéve és egy másik gépbe téve a fájlok jelszó nélkül is elolvashatók.<a href="#fn72" class="footnote-ref" id="fnref72" role="doc-noteref"><sup>72</sup></a></p>
+<p>Erre való a <strong>teljes lemeztitkosítás</strong> (<em>full-disk encryption</em>), amely a gép teljes tartalmát – az operációs rendszertől a családi fotókig – titkosítva tárolja.<a href="#fn73" class="footnote-ref" id="fnref73" role="doc-noteref"><sup>73</sup></a> <a href="#fn74" class="footnote-ref" id="fnref74" role="doc-noteref"><sup>74</sup></a></p>
+<section id="mit-csinál-a-tpm-és-a-secure-enclave" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1"><span class="header-section-number">5.2.1</span> Mit csinál a TPM és a Secure Enclave?</h3>
+<p>A modern számítógépekben és telefonokban külön hardveres biztonsági chip őrzi a titkosítási kulcsokat:</p>
+<ul>
+<li><strong>TPM (<em>Trusted Platform Module</em>):</strong> a mai Windows és Linux PC-kben található biztonsági chip. Elzárva tárolja a lemeztitkosítás kulcsait, ellenőrzi, hogy nem módosították-e az induló rendszert, és megnehezíti a jelszó-találgatást.</li>
+<li><strong>Apple Secure Enclave:</strong> az iPhone-okban, iPadekben és modern Macekben lévő elkülönített biztonsági processzor. A fő operációs rendszertől függetlenül kezeli a titkosítási kulcsokat, a <em>Touch ID</em> és <em>Face ID</em> adatait, és minden sikertelen PIN-próbálkozás után egyre hosszabb várakozást kényszerít ki.</li>
+</ul>
+</section>
+<section id="hogyan-ellenőrizd-és-kapcsold-be" class="level3" data-number="5.2.2">
+<h3 data-number="5.2.2"><span class="header-section-number">5.2.2</span> Hogyan ellenőrizd és kapcsold be?</h3>
+<ul>
+<li><strong>Windows:</strong> nyisd meg a <strong>Gépház → Adatvédelem és biztonság → Eszköztitkosítás</strong> (vagy Pro verziónál a <strong>BitLocker</strong>) menüt, és ellenőrizd, hogy be van-e kapcsolva.<a href="#fn75" class="footnote-ref" id="fnref75" role="doc-noteref"><sup>75</sup></a> A TPM állapotát a <strong>Windows biztonság → Eszközbiztonság → Biztonsági processzor</strong> alatt (vagy a <code>tpm.msc</code> paranccsal) tudod megnézni. A BitLocker <strong>helyreállító kulcsát</strong> nyomtasd ki vagy mentsd el a jelszókezelődbe.</li>
+<li><strong>macOS:</strong> <strong>Rendszerbeállítások → Adatvédelem és biztonság → FileVault</strong> – kapcsold be, és a helyreállító kulcsot őrizd meg biztonságos helyen.</li>
+<li><strong>iPhone és iPad:</strong> amint erős jelkódot állítasz be, a készülék titkosítása (<em>Adatvédelem</em>) automatikusan bekapcsol. Ha az iCloud-mentéseidet is végponttól végpontig titkosítani szeretnéd, a fiókbeállításokban kapcsold be a <strong>Speciális adatvédelmet</strong> (<em>Advanced Data Protection</em>).<a href="#fn76" class="footnote-ref" id="fnref76" role="doc-noteref"><sup>76</sup></a></li>
+<li><strong>Android:</strong> a modern Android telefonok alapértelmezésben titkosítva indulnak; a <strong>Beállítások → Biztonság</strong> menüben ellenőrizheted, hogy aktív-e, és állíts be legalább 6 számjegyű PIN-t vagy jelmondatot.<a href="#fn77" class="footnote-ref" id="fnref77" role="doc-noteref"><sup>77</sup></a></li>
+<li><strong>Linux és külső meghajtók:</strong> Linux telepítésekor válaszd a <strong>LUKS</strong> lemeztitkosítást. Pendrive-okhoz, külső merevlemezekhez vagy külön érzékeny mappákhoz ingyenes, nyílt forráskódú megoldás a <strong>VeraCrypt</strong>.<a href="#fn78" class="footnote-ref" id="fnref78" role="doc-noteref"><sup>78</sup></a></li>
+</ul>
+<div class="callout-figyelem">
+<blockquote>
+<p><strong>Figyelem:</strong> A lemeztitkosítás csak olyan erős, amilyen erős a feloldó jelmondatod – legalább 6 véletlen szó (lásd a 3. fejezetet). Mindig készíts <strong>titkosított biztonsági mentést</strong> is egy külön helyre: ha a gép elromlik és elveszik a kulcs, a titkosított adatokat senki nem tudja visszaállítani.<a href="#fn79" class="footnote-ref" id="fnref79" role="doc-noteref"><sup>79</sup></a></p>
+</blockquote>
+</div>
+</section>
+</section>
+<section id="titkosítás-átvitel-közben-hogyan-működik-a-https" class="level2" data-number="5.3">
+<h2 data-number="5.3"><span class="header-section-number">5.3</span> Titkosítás átvitel közben: hogyan működik a HTTPS?</h2>
+<p>Amikor böngészel, a weboldal és a böngésződ közötti kapcsolatot a <strong>HTTPS</strong> (a háttérben a <strong>TLS</strong> protokoll) védi.<a href="#fn80" class="footnote-ref" id="fnref80" role="doc-noteref"><sup>80</sup></a></p>
+<p>Mit véd a HTTPS, és mit nem?</p>
+<ul>
+<li><strong>Elrejti a tartalmat és a pontos aloldalt:</strong> egy kávézói Wi-Fi-n figyelő támadó vagy az internetszolgáltató legfeljebb azt látja, hogy a <code>normaklub.hu</code> címet nyitottad meg, de azt nem, melyik cikket olvasod („minden a perjel után”), és a begépelt jelszavaidat vagy bankkártya-adataidat sem látja.<a href="#fn81" class="footnote-ref" id="fnref81" role="doc-noteref"><sup>81</sup></a></li>
+<li><strong>A weboldal szervere látja az adatot:</strong> a HTTPS átviteli titkosítás (<em>transport-layer encryption</em>), tehát maga a meglátogatott oldal természetesen megkapja, amit beküldtél.</li>
+<li><strong>A lakat nem jelent megbízhatóságot:</strong> ma már szinte minden adathalász oldal is HTTPS-t használ.<a href="#fn82" class="footnote-ref" id="fnref82" role="doc-noteref"><sup>82</sup></a> A lakat csak azt igazolja, hogy a kapcsolat titkosított – azt nem, hogy az oldal tisztességes.</li>
+</ul>
+<section id="hogyan-működik-a-tanúsítvány-és-hogyan-ellenőrizd" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1"><span class="header-section-number">5.3.1</span> Hogyan működik a tanúsítvány, és hogyan ellenőrizd?</h3>
+<p>A HTTPS mögött <strong>digitális tanúsítványok</strong> (<em>certificate</em>) állnak. Egy hitelesítésszolgáltató (<em>CA</em>) aláírásával igazolja a böngésződnek, hogy a szerver valóban az a domain, aminek kiadja magát – így senki nem tud észrevétlenül közbeékelődni.</p>
+<p>A böngészőben két kattintással ellenőrizheted a kapcsolatot:</p>
+<ol type="1">
+<li>Kattints a címsor bal szélén lévő ikonra (lakat vagy a webhely beállításai ikon).</li>
+<li>Válaszd a <strong>A kapcsolat biztonságos</strong> → <strong>A tanúsítvány érvényes</strong> pontot.</li>
+<li>Itt láthatod, pontosan melyik webcímre állították ki a tanúsítványt, ki bocsátotta ki, és meddig érvényes.</li>
+</ol>
+<div class="callout-gyakori-hiba">
+<blockquote>
+<p><strong>Gyakori hiba:</strong> Ha a böngésző piros vagy teljes képernyős figyelmeztetést mutat (<em>„A kapcsolat nem privát”</em> / <em>tanúsítványhiba</em>), <strong>ne kattints a „Tovább a nem biztonságos oldalra” gombra</strong> – különösen nyilvános Wi-Fi-n vagy banki belépésnél. Ilyenkor vagy lejárt az oldal tanúsítványa, vagy valaki megpróbál közbeékelődni.</p>
+</blockquote>
+</div>
+<p>Egy gyors szó a <strong>VPN</strong>-ről (<em>Virtual Private Network</em>): a VPN az egész eszközöd forgalmát egy titkosított csatornán át küldi el a VPN-szolgáltató szerveréig, így az internetszolgáltatód vagy a helyi Wi-Fi üzemeltetője nem látja, milyen oldalakat látogatsz. Cserébe viszont maga a VPN-szolgáltató látja a forgalmadat – a bizalmat tehát egyszerűen áthelyezed az internetszolgáltatóról a VPN-re.<a href="#fn83" class="footnote-ref" id="fnref83" role="doc-noteref"><sup>83</sup></a></p>
+</section>
+</section>
+<section id="biztonságos-kommunikáció-chat-és-e-mail" class="level2" data-number="5.4">
+<h2 data-number="5.4"><span class="header-section-number">5.4</span> Biztonságos kommunikáció: chat és e-mail</h2>
+<p>A hagyományos mobilhívás és az <strong>SMS egyáltalán nem végponttól végpontig titkosított</strong> – a távközlési szolgáltató és bárki, aki hozzáfér a rendszeréhez, elolvashatja az SMS-eket.<a href="#fn84" class="footnote-ref" id="fnref84" role="doc-noteref"><sup>84</sup></a></p>
+<p>Ha privát beszélgetést szeretnél, válassz <strong>végponttól végpontig titkosított</strong> (<em>end-to-end encrypted</em>, E2EE) alkalmazást. Itt az üzenetet a te készüléked zárja le, és kizárólag a címzett készüléke tudja kinyitni – még az alkalmazás üzemeltetője sem fér hozzá a tartalomhoz.<a href="#fn85" class="footnote-ref" id="fnref85" role="doc-noteref"><sup>85</sup></a></p>
+<table>
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 41%" />
+<col style="width: 41%" />
+</colgroup>
+<thead>
+<tr>
+<th>Eszköz / alkalmazás</th>
+<th>Titkosítás módja</th>
+<th>Mire figyelj?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Signal</strong></td>
+<td>Alapértelmezett, nyílt forráskódú végponttól végpontig titkosítás (csoportos hang- és videóhívásoknál is).</td>
+<td>Minimális metaadatot gyűjt; jó választás privát és családi beszélgetésekre, csoporthívásokra is.<a href="#fn86" class="footnote-ref" id="fnref86" role="doc-noteref"><sup>86</sup></a></td>
+</tr>
+<tr>
+<td><strong>WhatsApp</strong></td>
+<td>Alapértelmezett végponttól végpontig titkosítás (Signal-protokoll, csoporthívásoknál is).</td>
+<td>A Meta sok metaadatot gyűjt. A beállításokban kapcsold be a <strong>titkosított felhőmentést</strong>, különben a mentett csevegések nincsenek E2EE-vel védve.<a href="#fn87" class="footnote-ref" id="fnref87" role="doc-noteref"><sup>87</sup></a> <a href="#fn88" class="footnote-ref" id="fnref88" role="doc-noteref"><sup>88</sup></a></td>
+</tr>
+<tr>
+<td><strong>Facebook Messenger</strong></td>
+<td>1-az-1 elleni és privát csoportos csevegéseknél, hívásoknál támogatja a végponttól végpontig titkosítást.</td>
+<td>Sok metaadatot gyűjt; üzleti/Marketplace beszélgetések nem E2EE-k, a mentett előzmények védelméhez külön PIN-kód szükséges.</td>
+</tr>
+<tr>
+<td><strong>Jitsi Meet</strong></td>
+<td>Nyílt forráskódú, böngészős videóhívás; csoporthívásoknál is bekapcsolható végponttól végpontig titkosítás.</td>
+<td>Fiók nélkül is használható, de az E2EE-t a szoba biztonsági menüjében kézzel kell bekapcsolni (közös jelszóval); ilyenkor a felvétel és a telefonos betárcsázás nem működik.</td>
+</tr>
+<tr>
+<td><strong>iMessage / FaceTime</strong></td>
+<td>Végponttól végpontig titkosított (a FaceTime csoporthívásoknál is).</td>
+<td>Az iMessage csak Apple-eszközök között E2EE; Androidos féllel SMS-re vagy nem feltétlenül E2EE RCS-re esik vissza.<a href="#fn89" class="footnote-ref" id="fnref89" role="doc-noteref"><sup>89</sup></a></td>
+</tr>
+<tr>
+<td><strong>Telegram</strong></td>
+<td>Alapból csak átviteli titkosítás (a szerver látja).</td>
+<td>Csak a külön elindított <strong>Titkos csevegés</strong> és az 1-az-1 hívás E2EE – a csoportos chatek és csoportos hívások nem.<a href="#fn90" class="footnote-ref" id="fnref90" role="doc-noteref"><sup>90</sup></a></td>
+</tr>
+<tr>
+<td><strong>Google Chat</strong></td>
+<td>Átviteli és szerveroldali titkosítás – lakossági fiókoknál <strong>nincs</strong> valódi E2EE.</td>
+<td>A Google szerverei hozzáférnek az üzenetekhez (kliensoldali titkosítás csak fizetős nagyvállalati csomagban létezik).</td>
+</tr>
+<tr>
+<td><strong>SMS, Discord, Slack</strong></td>
+<td>Nincs végponttól végpontig titkosítás.</td>
+<td>A szolgáltató látja és tárolhatja az üzeneteket; érzékeny adatot (pl. jelszót, igazolványfotót) ne küldj itt.<a href="#fn91" class="footnote-ref" id="fnref91" role="doc-noteref"><sup>91</sup></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Melyik szolgáltatás tud végponttól végpontig titkosított csoporthívást?</strong> Ha családi vagy baráti csoportos hang- és videóhívásnál is fontos az E2EE, a <strong>Signal</strong>, a <strong>WhatsApp</strong>, az Apple <strong>FaceTime</strong> és a <strong>Facebook Messenger</strong> alapból támogatja, böngészőből (regisztráció nélkül) pedig a <strong>Jitsi Meet</strong> képes rá, ha a szobában bekapcsoljátok a végponttól végpontig titkosítást. A <strong>Telegram</strong> csoportos hívásai és a lakossági <strong>Google Chat</strong> nem végponttól végpontig titkosítottak.</p>
+<div class="callout-szuloknek">
+<blockquote>
+<p><strong>Szülőknek:</strong> A titkosítás sem mindenható. Egyetlen alkalmazás sem véd meg attól, hogy a másik fél <strong>képernyőképet</strong> készítsen, vagy hogy egy feltört telefonon elolvassák a már megnyitott üzeneteket. Ráadásul a <strong>metaadatok</strong> – kivel, mikor és milyen gyakran beszéltél – a titkosított alkalmazások nagy részénél is keletkeznek.<a href="#fn92" class="footnote-ref" id="fnref92" role="doc-noteref"><sup>92</sup></a> <a href="#fn93" class="footnote-ref" id="fnref93" role="doc-noteref"><sup>93</sup></a></p>
+</blockquote>
+</div>
+</section>
+<section id="nyilvános-kulcsú-titkosítás-és-pgp" class="level2" data-number="5.5">
+<h2 data-number="5.5"><span class="header-section-number">5.5</span> Nyilvános kulcsú titkosítás és PGP</h2>
+<p>Honnan tudja két ember az interneten titkosítani az üzeneteit anélkül, hogy korábban személyesen átadtak volna egymásnak egy közös kulcsot? Ezt oldja meg a <strong>nyilvános kulcsú titkosítás</strong> (<em>public-key cryptography</em>).<a href="#fn94" class="footnote-ref" id="fnref94" role="doc-noteref"><sup>94</sup></a></p>
+<p>Képzeld el egy lakatként:</p>
+<ul>
+<li>Mindenkinek van egy <strong>nyilvános kulcsa</strong> (<em>public key</em>) – olyan, mint egy nyitott lakat, amelyet bárkinek odaadhatsz. Aki üzenetet akar küldeni neked, beleteszi egy dobozba, és rázárja a te lakatodat.</li>
+<li>És mindenkinek van egy <strong>privát kulcsa</strong> (<em>private key</em>) – ez a lakathoz tartozó egyetlen kulcs, amelyet soha nem adsz ki senkinek. Ha megérkezik a lezárt doboz, csak te tudod kinyitni.</li>
+</ul>
+<p>Ugyanez fordítva is működik: ha a saját privát kulcsoddal „aláírsz” egy üzenetet (<em>digitális aláírás</em>), bárki ellenőrizheti a nyilvános kulcsoddal, hogy az üzenetet tényleg te küldted, és útközben senki nem módosította.</p>
+<section id="pgp-és-az-e-mailek-titkosítása" class="level3" data-number="5.5.1">
+<h3 data-number="5.5.1"><span class="header-section-number">5.5.1</span> PGP és az e-mailek titkosítása</h3>
+<p>A hagyományos e-mail (Gmail, Freemail, munkahelyi levelező) alapértelmezésben olyan, mint egy <strong>képeslap</strong>: a levelezőszerverek között legtöbbször TLS-sel utazik, de a szolgáltatók szerverein olvasható formában fekszik.</p>
+<p>Ha valóban titkosított e-mailt szeretnél, két járható út van:</p>
+<ol type="1">
+<li><strong>PGP (<em>Pretty Good Privacy</em> / OpenPGP):</strong> a klasszikus nyilvános kulcsú e-mail-titkosítás. Asztali gépen például az ingyenes <strong>Thunderbird</strong> levelezőprogram már beépítve kezeli az OpenPGP-t. Mindkét félnek létre kell hoznia a saját kulcspárját, és ki kell cserélniük a nyilvános kulcsokat. Fontos korlát: a PGP a levél szövegét és mellékleteit titkosítja, de a feladót, a címzettet és sokszor a <strong>tárgy mezőt</strong> nem.</li>
+<li><strong>Végponttól végpontig titkosított levelezőszolgáltatók</strong> (pl. <em>Proton Mail</em>, <em>Tuta</em>): egymás között automatikusan, kulcskezelés nélkül titkosítják a leveleket, és kívülállók felé is lehet jelszóval védett levelet küldeni.</li>
+</ol>
+<p>A legtöbb hétköznapi helyzetben viszont egyszerűbb és biztonságosabb a levelezés helyett végponttól végpontig titkosított chatet (pl. Signalt) használni.<a href="#fn95" class="footnote-ref" id="fnref95" role="doc-noteref"><sup>95</sup></a></p>
+</section>
+</section>
+<section id="új-kihívások-mesterséges-intelligencia-és-posztkvantum-titkosítás" class="level2" data-number="5.6">
+<h2 data-number="5.6"><span class="header-section-number">5.6</span> Új kihívások: mesterséges intelligencia és posztkvantum titkosítás</h2>
+<p>A titkosítás világa nem állt meg: 2026-ban két új jelenségre érdemes külön odafigyelni.</p>
+<section id="mesterséges-intelligencia-nem-a-matematikát-az-embert-töri-fel" class="level3" data-number="5.6.1">
+<h3 data-number="5.6.1"><span class="header-section-number">5.6.1</span> Mesterséges intelligencia: nem a matematikát, az embert töri fel</h3>
+<p>A korszerű titkosítási algoritmusokat (például az AES-256-ot) a mesterséges intelligencia nem tudja varázsütésre feltörni. Ahol viszont látványosan erősödött, az az <strong>emberi és fizikai gyengeségek</strong> kihasználása:</p>
+<ul>
+<li><strong>Gyorsabb jelszótalálgatás:</strong> a nyelvi modellek sokkal pontosabban megjósolják az emberi szokásokból épülő jelszavakat, mint a régi szótáras támadások. Ezért kell valóban véletlenszerű jelmondat vagy jelszókezelő (3. fejezet).</li>
+<li><strong>Kézmozgásból és szemben tükröződő képből olvasott jelszavak:</strong> 2026 végén nagy figyelmet kaptak azok a kísérletek (többek között az OpenAI <strong>GPT-6.3 Astra</strong> multimodális modelljével), amelyekben a modell egy webkamerás videón látható <strong>kéz- és hüvelykujj-mozdulatokból</strong> 5-ből 4 alkalommal kitalálta a lezárt képernyőn beütött telefonos PIN-kódot, más tesztekben pedig a <strong>szemben tükröződő képernyőből</strong> próbált szöveget visszaolvasni.<a href="#fn96" class="footnote-ref" id="fnref96" role="doc-noteref"><sup>96</sup></a> <a href="#fn97" class="footnote-ref" id="fnref97" role="doc-noteref"><sup>97</sup></a></li>
+</ul>
+<p>Ebből egy nagyon gyakorlati szabály következik: <strong>videóhívás, kamera vagy nyilvános térfigyelő előtt ne gépeld be kézzel a PIN-kódodat vagy jelszavadat.</strong> Ha jelszókezelőt (automatikus kitöltés), jelszókulcsot (<em>passkey</em>) vagy helyi biometriát használsz, egyszerűen nincs olyan kézmozdulat, amelyet egy kamera leolvashatna. A nem használt webkamerát pedig érdemes letakarni.</p>
+</section>
+<section id="posztkvantum-titkosítás-hogyan-készüljünk-fel" class="level3" data-number="5.6.2">
+<h3 data-number="5.6.2"><span class="header-section-number">5.6.2</span> Posztkvantum titkosítás: hogyan készüljünk fel?</h3>
+<p>A ma használt nyilvános kulcsú titkosítások (RSA, ECC) biztonsága olyan matematikai feladatokra épül, amelyeket a hagyományos számítógépek nem tudnak belátható időn belül megoldani – egy jövőbeli, nagy méretű <strong>kvantumszámítógép</strong> azonban igen.</p>
+<p>Bár ilyen gép ma még nincs a gyakorlatban, létezik az úgynevezett <strong>„gyűjtsd most, fejtsd vissza később”</strong> (<em>harvest now, decrypt later</em>) kockázat: ha valaki ma lementi a titkosított forgalmat, évekkel később visszafejtheti.</p>
+<p>A válasz erre a <strong>posztkvantum titkosítás</strong> (<em>Post-Quantum Cryptography</em>, PQC). A NIST 2024-ben véglegesítette az első posztkvantum szabványokat (<strong>FIPS 203 / ML-KEM</strong> a kulcscserére, <strong>FIPS 204 / ML-DSA</strong> és <strong>FIPS 205 / SLH-DSA</strong> a digitális aláírásra), és 2026-ra a nagy böngészők (Chrome, Firefox, Safari), a Signal, az iMessage és a modern hálózati protokollok is átálltak vagy átállnak hibrid (klasszikus + posztkvantum) kulcscserére.<a href="#fn98" class="footnote-ref" id="fnref98" role="doc-noteref"><sup>98</sup></a></p>
+<p><strong>Mit kell tenned felhasználóként az átálláshoz?</strong></p>
+<ul>
+<li><strong>Tartsd naprakészen a rendszereidet.</strong> A posztkvantum védelem a böngésző, az operációs rendszer és a chatalkalmazások frissítéseivel érkezik meg automatikusan.</li>
+<li><strong>Használj aktívan karbantartott, modern üzenetküldőt</strong> (pl. Signal vagy iMessage), amely már támogatja a posztkvantum kulcscserét.</li>
+<li><strong>Hosszú távra elrakott, érzékeny fájloknál</strong> (pl. családi iratok, mentések) használj erős szimmetrikus titkosítást (pl. <strong>AES-256</strong>, VeraCrypt), amely a kvantumszámítógépekkel szemben is ellenálló marad.</li>
+</ul>
+<div class="callout-tipp">
+<blockquote>
+<p><strong>Tipp:</strong> Ha egy régebbi eszköz vagy alkalmazás évek óta nem kap biztonsági frissítést, az nemcsak a mai támadásokkal szemben sebezhető, hanem a posztkvantum átállásból is kimarad.</p>
+</blockquote>
+</div>
+</section>
+</section>
+<section id="mit-tegyél-4" class="level2" data-number="5.7">
+<h2 data-number="5.7"><span class="header-section-number">5.7</span> Mit tegyél?</h2>
+<p>Fél óra alatt megvan a legfontosabb adatvédelmi alap:</p>
+<ol type="1">
+<li><strong>Ellenőrizd a teljes lemeztitkosítást</strong> a laptopodon (BitLocker / FileVault / LUKS) és a telefonodon, és mentsd el biztonságos helyre a helyreállító kulcsot.</li>
+<li><strong>Készíts titkosított biztonsági mentést</strong> a fontos családi fotókról és iratokról egy külön meghajtóra vagy titkosított felhőbe.</li>
+<li><strong>Nézd meg a chatalkalmazásaidat:</strong> privát beszélgetésekhez használj alapból végponttól végpontig titkosított appot (pl. Signal), WhatsAppon pedig kapcsold be a titkosított felhőmentést.</li>
+<li><strong>Soha ne hagyj figyelmen kívül böngészős tanúsítvány-figyelmeztetést</strong>, és ne küldj jelszót vagy iratfotót sima SMS-ben.</li>
+<li><strong>Használj jelszókezelőt, jelszókulcsot vagy biometriát</strong> nyilvános helyen és kamera előtt – ne gépeld be láthatóan a PIN-kódodat.</li>
+<li><strong>Kapcsold be az automatikus frissítéseket</strong> a böngészőben, a telefonon és a számítógépen, hogy a posztkvantum védelem is automatikusan megérkezzen.</li>
+<li><strong>Érzékeny külső pendrive-okra</strong> tegyél titkosítást (pl. BitLocker, FileVault vagy VeraCrypt), mielőtt adatot másolsz rájuk.</li>
+</ol>
+</section>
+<section id="források-4" class="level2" data-number="5.8">
+<h2 data-number="5.8"><span class="header-section-number">5.8</span> Források</h2>
+<div class="chapter-attribution">
+<p><em>A fejezet nyugvó és átviteli titkosításról, valamint a biztonságos kommunikációról szóló részei az Electronic Frontier Foundation Surveillance Self-Defense útmutatójának „Keeping Your Data Safe”, „What Should I Know About Encryption?” és „Communicating With Others” moduljai alapján készültek, azok CC BY licence szerint átdolgozva, hardveres biztonsági chipekkel, posztkvantum titkosítással és 2026-os MI-kockázatokkal kiegészítve.</em></p>
+</div>
+</section>
+</section>
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr />
 <ol>
@@ -1780,6 +2011,37 @@ max-height: 82vh;
 <li id="fn65"><p>Cloudflare Docs, <em>1.1.1.1 for Families – Setup</em>: https://developers.cloudflare.com/1.1.1.1/setup/ (megtekintve: 2026. december 16.).<a href="#fnref65" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn66"><p>Cybersecurity and Infrastructure Security Agency (CISA), <em>Securing Your Home Network</em>: https://www.cisa.gov/resources-tools/resources/securing-your-home-network (megtekintve: 2026. december 16.).<a href="#fnref66" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn67"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Online Privacy for Parents and Youth</em>, utolsó felülvizsgálat: 2026. október 21., https://ssd.eff.org/module/online-privacy-for-parents-and-youth (megtekintve: 2026. december 16.).<a href="#fnref67" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn68"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref68" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn69"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref69" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn70"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref70" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn71"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref71" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn72"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref72" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn73"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref73" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn74"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref74" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn75"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref75" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn76"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref76" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn77"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref77" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn78"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref78" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn79"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Keeping Your Data Safe</em>, utolsó felülvizsgálat: 2024. július 22., https://ssd.eff.org/module/keeping-your-data-safe (megtekintve: 2026. december 17.).<a href="#fnref79" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn80"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref80" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn81"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref81" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn82"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref82" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn83"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref83" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn84"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref84" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn85"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref85" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn86"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref86" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn87"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref87" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn88"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref88" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn89"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref89" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn90"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref90" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn91"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref91" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn92"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>What Should I Know About Encryption?</em>, utolsó felülvizsgálat: 2025. január 1., https://ssd.eff.org/module/what-should-i-know-about-encryption (megtekintve: 2026. december 17.).<a href="#fnref92" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn93"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref93" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn94"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref94" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn95"><p>Electronic Frontier Foundation, Surveillance Self-Defense: <em>Communicating With Others</em>, utolsó felülvizsgálat: 2024. augusztus 6., https://ssd.eff.org/module/communicating-others (megtekintve: 2026. december 17.).<a href="#fnref95" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn96"><p>TomsHardware, <em>GPT-6.3 Astra model can guess a smartphone password by watching secret video input</em>: https://tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam (megtekintve: 2026. december 17.).<a href="#fnref96" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn97"><p>TechTimes, <em>GPT-6.3 Astra Sparks Privacy Fears After Viral Experiment Suggests AI Can Read Passwords From Eye Reflections</em>: https://techtimes.co.uk/tests-challenge-gpt-63-astra-password-eye-reflections-1811161 (megtekintve: 2026. december 17.).<a href="#fnref97" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn98"><p>National Institute of Standards and Technology (NIST), <em>Post-Quantum Cryptography</em> (FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA és átállási útmutatók): https://csrc.nist.gov/projects/post-quantum-cryptography (megtekintve: 2026. december 17.).<a href="#fnref98" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
         </div>

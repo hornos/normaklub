@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="820" height="430" fill="#ffffff"/>
+  <text x="410" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">A titkosítás három rétege</text>
+
+  <!-- Pillar 1: Data at rest -->
+  <g>
+    <rect x="26" y="64" width="242" height="296" rx="10" fill="#eef4f8" stroke="#0b4f6c" stroke-width="2"/>
+    <text x="147" y="94" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b4f6c">1. Nyugvó adatok</text>
+    <text x="147" y="114" font-size="13" text-anchor="middle" fill="#446677">(data at rest)</text>
+
+    <rect x="44" y="132" width="206" height="58" rx="6" fill="#ffffff" stroke="#8fb3c4" stroke-width="1.4"/>
+    <text x="147" y="156" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Teljes lemeztitkosítás</text>
+    <text x="147" y="176" font-size="12.5" text-anchor="middle" fill="#444">BitLocker · FileVault · LUKS</text>
+
+    <rect x="44" y="202" width="206" height="58" rx="6" fill="#ffffff" stroke="#8fb3c4" stroke-width="1.4"/>
+    <text x="147" y="226" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Biztonsági chip</text>
+    <text x="147" y="246" font-size="12.5" text-anchor="middle" fill="#444">TPM · Apple Secure Enclave</text>
+
+    <text x="147" y="294" font-size="13" font-weight="bold" text-anchor="middle" fill="#0b4f6c">Mi ellen véd?</text>
+    <text x="147" y="314" font-size="12.5" text-anchor="middle" fill="#333">Elveszett vagy ellopott</text>
+    <text x="147" y="332" font-size="12.5" text-anchor="middle" fill="#333">telefon, laptop, pendrive</text>
+  </g>
+
+  <!-- Pillar 2: Transport layer -->
+  <g>
+    <rect x="289" y="64" width="242" height="296" rx="10" fill="#fdf8e6" stroke="#c98a00" stroke-width="2"/>
+    <text x="410" y="94" font-size="16" font-weight="bold" text-anchor="middle" fill="#8a5d00">2. Átviteli titkosítás</text>
+    <text x="410" y="114" font-size="13" text-anchor="middle" fill="#7d5600">(HTTPS / TLS)</text>
+
+    <rect x="307" y="132" width="206" height="58" rx="6" fill="#ffffff" stroke="#dfc178" stroke-width="1.4"/>
+    <text x="410" y="156" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Eszköz ↔ Szerver</text>
+    <text x="410" y="176" font-size="12.5" text-anchor="middle" fill="#444">Útközben titkosított</text>
+
+    <rect x="307" y="202" width="206" height="58" rx="6" fill="#ffffff" stroke="#dfc178" stroke-width="1.4"/>
+    <text x="410" y="226" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Korlátja</text>
+    <text x="410" y="246" font-size="12.5" text-anchor="middle" fill="#444">A szolgáltató szervere látja</text>
+
+    <text x="410" y="294" font-size="13" font-weight="bold" text-anchor="middle" fill="#8a5d00">Mi ellen véd?</text>
+    <text x="410" y="314" font-size="12.5" text-anchor="middle" fill="#333">Nyilvános Wi-Fi lehallgatás,</text>
+    <text x="410" y="332" font-size="12.5" text-anchor="middle" fill="#333">hálózati belehallgatás</text>
+  </g>
+
+  <!-- Pillar 3: End-to-end -->
+  <g>
+    <rect x="552" y="64" width="242" height="296" rx="10" fill="#f2f9f4" stroke="#1b6b3a" stroke-width="2"/>
+    <text x="673" y="94" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b6b3a">3. Végponttól végpontig</text>
+    <text x="673" y="114" font-size="13" text-anchor="middle" fill="#2e6b34">(E2EE: Signal, PGP)</text>
+
+    <rect x="570" y="132" width="206" height="58" rx="6" fill="#ffffff" stroke="#9ac9a7" stroke-width="1.4"/>
+    <text x="673" y="156" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Feladó ↔ Címzett</text>
+    <text x="673" y="176" font-size="12.5" text-anchor="middle" fill="#444">Csak a két fél kulcsa nyitja</text>
+
+    <rect x="570" y="202" width="206" height="58" rx="6" fill="#ffffff" stroke="#9ac9a7" stroke-width="1.4"/>
+    <text x="673" y="226" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#1b1b1b">Még a szerver sem látja</text>
+    <text x="673" y="246" font-size="12.5" text-anchor="middle" fill="#444">De a metaadatok maradnak</text>
+
+    <text x="673" y="294" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b6b3a">Mi ellen véd?</text>
+    <text x="673" y="314" font-size="12.5" text-anchor="middle" fill="#333">Szolgáltatói adatszivárgás,</text>
+    <text x="673" y="332" font-size="12.5" text-anchor="middle" fill="#333">köztes megfigyelés</text>
+  </g>
+
+  <text x="410" y="396" font-size="14" text-anchor="middle" fill="#444">Valódi védelmet a rétegek együtt adnak: titkosított eszköz + titkosított átvitel + naprakész szoftver.</text>
+</svg>
