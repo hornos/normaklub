@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="820" height="420" fill="#ffffff"/>
+  <text x="410" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b1b1b">A biztonságos családi böngészés négy rétege</text>
+
+  <g font-size="14" fill="#1b1b1b">
+    <!-- Layer 1 -->
+    <rect x="26" y="66" width="372" height="134" rx="10" fill="#eef4f8" stroke="#0b4f6c" stroke-width="2"/>
+    <text x="212" y="96" font-size="16" font-weight="bold" text-anchor="middle" fill="#0b4f6c">1. Külön profilok</text>
+    <text x="212" y="124" text-anchor="middle">Szülői, munkahelyi és gyerekprofil</text>
+    <text x="212" y="146" text-anchor="middle">különválasztva (saját könyvjelzők,</text>
+    <text x="212" y="168" text-anchor="middle">előzmények és jelszavak)</text>
+
+    <!-- Layer 2 -->
+    <rect x="422" y="66" width="372" height="134" rx="10" fill="#f2f9f4" stroke="#1b6b3a" stroke-width="2"/>
+    <text x="608" y="96" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b6b3a">2. Beépített védelem</text>
+    <text x="608" y="124" text-anchor="middle">Automatikus frissítés, harmadik feles</text>
+    <text x="608" y="146" text-anchor="middle">sütik tiltása, szigorú követésvédelem,</text>
+    <text x="608" y="168" text-anchor="middle">HTTPS-only mód és titkosított DNS</text>
+
+    <!-- Layer 3 -->
+    <rect x="26" y="220" width="372" height="134" rx="10" fill="#fdf8e6" stroke="#c98a00" stroke-width="2"/>
+    <text x="212" y="250" font-size="16" font-weight="bold" text-anchor="middle" fill="#8a5d00">3. Kevés, megbízható kiegészítő</text>
+    <text x="212" y="278" text-anchor="middle">EFF Privacy Badger (követésblokkolás)</text>
+    <text x="212" y="300" text-anchor="middle">és/vagy uBlock Origin (Lite) +</text>
+    <text x="212" y="322" text-anchor="middle">jelszókezelő – felesleges plugin nélkül</text>
+
+    <!-- Layer 4 -->
+    <rect x="422" y="220" width="372" height="134" rx="10" fill="#fdf4f4" stroke="#c04848" stroke-width="2"/>
+    <text x="608" y="250" font-size="16" font-weight="bold" text-anchor="middle" fill="#9a2c2c">4. Tudatos lábnyom</text>
+    <text x="608" y="278" text-anchor="middle">Évente egyszer névre keresés,</text>
+    <text x="608" y="300" text-anchor="middle">régi fiókok törlése, kevesebb</text>
+    <text x="608" y="322" text-anchor="middle">nyilvános adat és alias e-mail</text>
+  </g>
+
+  <text x="410" y="392" font-size="14" text-anchor="middle" fill="#444">A böngésző a kapu az internethez: néhány perces beállítással drasztikusan csökkenthető a követés.</text>
+</svg>
