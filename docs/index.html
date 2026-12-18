@@ -287,7 +287,11 @@ border-color: #79a9d1;
 box-shadow: none;
 }
 
-section.footnotes,
+section.footnotes {
+font-size: 70%;
+
+max-width: min(103ch, 100%);
+}
 section[id^="források"].level2 {
 font-size: 80%;
 }
@@ -325,7 +329,9 @@ display: none !important;
 
 .chapter-attribution {
 margin-top: 1.5rem;
-font-size: 90%;
+font-size: 60%;
+
+max-width: min(120ch, 100%);
 color: #555;
 }
 
@@ -2441,7 +2447,8 @@ this.activeTarget=b,this.clear();var c=this.selector+'[data-target="'+b+'"],'+th
             if (mainEl && attributions.length) {
                 var wrap = document.createElement('div');
                 wrap.className = 'chapter-attributions';
-                wrap.style.maxWidth = '72ch';
+                /* No inline max-width: .main > * (72ch) governs the wrapper;
+                   .chapter-attribution's own min(120ch,100%) matches it at 60% font. */
                 wrap.style.marginTop = '1rem';
                 for (var k = 0; k < attributions.length; k++) {
                     var attr = attributions[k];

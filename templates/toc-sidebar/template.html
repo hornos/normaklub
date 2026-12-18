@@ -299,7 +299,8 @@ $body$
             if (mainEl && attributions.length) {
                 var wrap = document.createElement('div');
                 wrap.className = 'chapter-attributions';
-                wrap.style.maxWidth = '72ch';
+                /* No inline max-width: .main > * (72ch) governs the wrapper;
+                   .chapter-attribution's own min(120ch,100%) matches it at 60% font. */
                 wrap.style.marginTop = '1rem';
                 for (var k = 0; k < attributions.length; k++) {
                     var attr = attributions[k];

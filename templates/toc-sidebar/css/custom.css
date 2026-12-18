@@ -186,7 +186,12 @@ body.lightbox-open {
 }
 
 /* Footnotes / Források: smaller and collapsible (collapsed by default). */
-section.footnotes,
+section.footnotes {
+  font-size: 70%;
+  /* ch scales with the 70% font: 103ch * 0.7 = 72.1ch of the parent text,
+     capped at the content column so it never exceeds .main > * visually. */
+  max-width: min(103ch, 100%);
+}
 section[id^="források"].level2 {
   font-size: 80%;
 }
@@ -225,7 +230,10 @@ section.footnotes.collapsible-collapsed > :not(.footnotes-toggle) {
 /* Chapter attribution note at the very bottom (kept outside collapsible source blocks). */
 .chapter-attribution {
   margin-top: 1.5rem;
-  font-size: 90%;
+  font-size: 60%;
+  /* ch scales with the 60% font: 120ch * 0.6 = 72ch of the parent text,
+     capped at 100% so it never exceeds the content column. */
+  max-width: min(120ch, 100%);
   color: #555;
 }
 
