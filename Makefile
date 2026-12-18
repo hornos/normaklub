@@ -87,7 +87,7 @@ $(BUILD)/figures/%.png: figures/%.svg | $(BUILD)
 figures: $(FIGPDF) $(FIGPNG)
 
 html: $(CHAPTERS) $(HTMLTEMPLATE) $(HTMLASSETS) $(SVG) | $(BUILD)
-	pandoc $(BASE) --number-sections --toc --toc-depth=3 --section-divs \
+	pandoc $(BASE) --number-sections --toc --toc-depth=2 --section-divs \
 	  --template=$(HTMLTEMPLATE) -B $(HTMLNAV) --embed-resources \
 	  -o $(BUILD)/index.html $(CHAPTERS)
 	@echo "Web: $(BUILD)/index.html — pandoc-toc-sidebar, embedded, opens offline"
