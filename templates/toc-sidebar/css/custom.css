@@ -77,6 +77,23 @@ body {
 }
 .main .callout-tipp blockquote strong { color: #2e6b34; }
 
+/* PEGI/ESRB rating & game icons inside tables. */
+.main table img.pegi-icon,
+.main table img.game-icon {
+  height: 44px;
+  width: auto;
+  max-width: none;
+  vertical-align: middle;
+  margin-right: 8px;
+  cursor: default;
+}
+.main table img.game-icon {
+  border-radius: 8px;
+}
+.main table td {
+  vertical-align: middle;
+}
+
 /* Clickable images: a minimal, dependency-free lightbox.
    Clicking a content image shows it centred and larger; click, X or Esc closes. */
 .main figure img,
