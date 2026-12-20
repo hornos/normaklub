@@ -163,9 +163,9 @@ Az alábbi válogatás olyan offline vagy helyben, ismerősökkel játszható j�
 | **OpenTTD** | PEGI 3 | PC, mobil | Ingyenes, nyílt forráskódú közlekedésépítő – tervezés, türelem, logika; internet nélkül is fut. |
 | **Machinarium** | PEGI 3–7 | PC, telefon, tablet | Kézzel rajzolt logikai kaland, beszéd nélküli történet; a feladványok önállóan is megoldhatók. |
 | **Monument Valley 1–2** | PEGI 3 | Telefon, tablet | Festményszerű térbeli fejtörő, egy-egy pálya 15 perc; zene, türelem, térlátás. |
-| **Portal 2** | PEGI 12 | PC, konzol | Fizikai-logikai feladványok; a kétfős (*co-op*) mód ismerőssel kiváló közös feladat. |
+| **Astro Bot** | PEGI 7 | PlayStation 5 | Kreatív, vidám platformjáték rengeteg felfedezéssel, chat és játékon belüli vásárlás nélkül. |
 | **LEGO-játékok** (Star Wars, Batman) | PEGI 7 | Minden konzol, PC | Rajzfilmes, vér nélküli akció; két fővel is játszható egy képernyőn. |
-| **Unpacking** | PEGI 3 | PC, konzol | Nyugodt, kirakós-rendezgetős történet költözésekről, időnyomás és vereség nélkül. |
+| **Super Mario Kart** *(és Mario Kart 8 Deluxe)* | PEGI 3 | Nintendo Switch / Switch 2 | Klasszikus, akár 4 fős családi versenyjáték egy képernyőn, internet nélkül is szuper közös program. |
 | **Townscaper** | PEGI 3 | PC, telefon, konzol | Szabad városépítgetés, célok, időzítők és beépített bolt nélkül. |
 | **Minecraft** (helyi világban) | PEGI 7 | Minden platform | Kreatív építkezés – nyilvános szerver nélkül, helyi világban, egyedül vagy baráttal. |
 
